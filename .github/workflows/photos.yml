@@ -1,0 +1,24 @@
+name: fetch-photos
+on:
+  push:
+    paths: ["photo_requests/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: photos, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow requests
+      - run: python tools/fetch_photos_gh.py
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      - run: |
+          git config user.name "15WHY Photo Bot"
+          git config user.email "photos@zoa.agency"
+          git add photos photo_requests
+          git diff --cached --quiet || (git commit -m "Photos for pending requests" && git push)
