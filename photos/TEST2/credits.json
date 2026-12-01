@@ -1,0 +1,35 @@
+{
+ "id": "TEST2",
+ "items": [
+  {
+   "slot": "hero",
+   "file": "hero.jpg",
+   "query": "lemon fruit",
+   "url": "https://cdn.stocksnap.io/img-thumbs/960w/W28QPZPAK6.jpg",
+   "author": "Lauren Mancke",
+   "source": "stocksnap",
+   "page": "https://stocksnap.io/photo/lemons-fruits-W28QPZPAK6",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "step0",
+   "file": "step0.jpg",
+   "query": "red cabbage",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Abstrakte_Fotografie_001_2012_10_16.jpg/1920px-Abstrakte_Fotografie_001_2012_10_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Friedrich Haag",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Abstrakte_Fotografie_001_2012_10_16.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "step1",
+   "file": "step1.jpg",
+   "query": "purple cabbage juice glass",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/DFC_2242_Chilled_glass_noodle_salad_tossed_with_shrimp_fresh_herbs_crunchy_cabbage_and_a_zesty_chili-lime_dressing.jpg/1920px-DFC_2242_Chilled_glass_noodle_salad_tossed_with_shrimp_fresh_herbs_crunchy_cabbage_and_a_zesty_chili-lime_dressing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "PattayaPatrol",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:DFC_2242_Chilled_glass_noodle_salad_tossed_with_shrimp_fresh_herbs_crunchy_cabbage_and_a_zesty_chili-lime_dressing.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
