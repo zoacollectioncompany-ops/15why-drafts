@@ -1,0 +1,21 @@
+{
+ "id": "TEST",
+ "items": [
+  {
+   "slot": "hero",
+   "file": "hero.jpg",
+   "query": "lemon fruit",
+   "url": "https://cdn.stocksnap.io/img-thumbs/960w/W28QPZPAK6.jpg",
+   "author": "Lauren Mancke",
+   "source": "stocksnap",
+   "page": "https://stocksnap.io/photo/lemons-fruits-W28QPZPAK6",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "step0",
+   "file": null,
+   "query": "red cabbage",
+   "error": "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/52677592791_2a954a1956_b.jpg"
+  }
+ ]
+}
