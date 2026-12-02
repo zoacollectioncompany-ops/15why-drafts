@@ -1,0 +1,9 @@
+import sys, json, os, numpy as np, soundfile as sf
+from kokoro_onnx import Kokoro
+D=os.path.expanduser('~/tts_models')
+k=Kokoro(D+'/kokoro-v1.0.onnx', D+'/voices-v1.0.bin')
+ep=json.load(open(sys.argv[1])); out=sys.argv[2]; os.makedirs(out,exist_ok=True)
+for i,l in enumerate(ep['lines']):
+    s,sr=k.create(l['text'], voice=l['voice'], speed=l.get('speed',1.0), lang='es')
+    sf.write(f"{out}/l{i:02d}.wav", s, sr)
+    print(i, l['voice'], round(len(s)/sr,2), l['text'])

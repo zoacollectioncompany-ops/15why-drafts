@@ -1,0 +1,11 @@
+{"id":"CL_20261203_manos","title":"¡Oh, no! Lumi no quiere lavarse las manos",
+ "lines":[
+ {"scene":"dirty","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Oh, no! ¡Mis manos están muy sucias!"},
+ {"scene":"cookie","who":"lumi","voice":"ef_dora","speed":0.9,"text":"No importa. ¡Quiero mi galleta!"},
+ {"scene":"pompa","who":"pompa","voice":"em_alex","speed":0.85,"text":"¡Espera, Lumi! Primero, a lavarse las manos."},
+ {"scene":"water","who":"pompa","voice":"em_alex","speed":0.85,"text":"Uno: agua. Dos: jabón."},
+ {"scene":"scrub","who":"pompa","voice":"em_alex","speed":0.85,"text":"Tres: frota, frota, frota. ¡Cuenta hasta veinte!"},
+ {"scene":"rinse","who":"pompa","voice":"em_alex","speed":0.85,"text":"Enjuaga y seca muy bien."},
+ {"scene":"clean","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Manos limpias! ¡Ahora sí, mi galleta!"},
+ {"scene":"clean","who":"pompa","voice":"em_alex","speed":0.85,"text":"¡Agua, jabón y frota, frota, frota!"}
+ ]}
