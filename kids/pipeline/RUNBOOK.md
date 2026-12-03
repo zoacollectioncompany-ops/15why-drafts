@@ -1,7 +1,7 @@
 # Casa Lumi — üretim ve yayın el kitabı
 
 Kanal: YouTube "Casa Lumi" (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ`). İspanyolca, 2–6 yaş, 30–45 sn dikey çizgi film kısası; her bölüm TEK iyi alışkanlık.
-Kadro (özgün): Lumi (gece lambası, ses `ef_dora` hız 0.9), Pompa (sabun köpüğü, `em_alex` hız 0.85), Don Tic (çalar saat), Bruno (çöp kovası).
+Kadro (özgün): Lumi (gece lambası, ses `ef_dora` hız 0.9), Pompa (sabun köpüğü, `em_alex` hız 0.85), Don Tic (çalar saat, ses `em_santa` hız 0.8), Bruno (çöp kovası). Karakter sayfaları: `kids/pipeline/characters.md`.
 Günde 2 bölüm: Slot A ve Slot B ayrı görevlerdir; her görev YALNIZCA 1 bölüm üretir.
 
 ## 0. Kurulum
@@ -24,7 +24,7 @@ Depo: add_repo(owner `zoacollectioncompany-ops`, repo `15why-drafts`, access `pu
 render.py bölüm 1'e özeldir (sahne adları, PRE/POST süreleri, CAM, arka plan = banyo, kurabiye, su, sayaçlar). Her yeni bölüm için:
 1. `kids/episodes/<id>.json` yaz (lines: scene, who, voice, speed, text).
 2. `cp kids/pipeline/render.py kids/episodes/<id>.py` ve bölüme özel kısımları YENİDEN yaz: sahne adları + PRE/POST, CAM, `background()` (yeni mekân), sahne nesneleri, `frame_svg` içindeki sahne dalları, el/kol durumları, müzik melodisi (her bölümde farklı nota dizisi/tempo). Karakter çizim fonksiyonlarını (göz, ağız, gövde oranları, renkler) DEĞİŞTİRME; yalnızca poz/ifade parametrelerini kullan. Don Tic ve Bruno ilk kez gerekiyorsa aynı çizim dilinde (iri göz, yuvarlak hat, düz canlı renk, lacivert kontur) çiz ve characters.md'ye kaydet.
-3. `python3 kids/pipeline/tts.py kids/episodes/<id>.json out` → `python3 kids/episodes/<id>.py kids/episodes/<id>.json out --frame <her sahneden 1-2 an>` → kareleri Read ile AÇ ve bak → düzelt → tam render (`python3 kids/episodes/<id>.py kids/episodes/<id>.json out`).
+3. `python3 kids/pipeline/tts.py kids/episodes/<id>.json out/vo` (renderer sesleri `out/vo/lNN.wav` yolundan okur) → `python3 kids/episodes/<id>.py kids/episodes/<id>.json out --frame <her sahneden 1-2 an>` → kareleri Read ile AÇ ve bak → düzelt → tam render (`python3 kids/episodes/<id>.py kids/episodes/<id>.json out`).
 4. Genel bir iyileştirme yaptıysan (hata düzeltmesi, yeni yardımcı fonksiyon) render.py'ye de işle ve commit et.
 
 Şablon yasağı: mekân, kanca tipi, kamera düzeni, müzik ve hikâye kurgusu son 3 bölümden farklı olmalı; aynı niş arka arkaya iki bölümde kullanılmaz (Slot A/B dahil). YouTube birbirinin kopyası videolarla dolu kanalların gelirini kapatıyor.

@@ -2,14 +2,14 @@
  "habit":"Pedir las cosas con 'por favor' y dar las 'gracias'","niche":"Görgü","hook":"Yanlış yapma","place":"Mutfak",
  "lines":[
  {"scene":"grita","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Dame jugo! ¡Dame, dame, dame!"},
- {"scene":"ring","who":"dontic","voice":"em_santa","speed":0.9,"text":"¡Ay, ay, ay! ¡Mis campanas!"},
- {"scene":"nada","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¿Y mi jugo?"},
- {"scene":"magia","who":"dontic","voice":"em_santa","speed":0.9,"text":"Lumi, con gritos no. Usa las palabras mágicas."},
- {"scene":"porfavor","who":"dontic","voice":"em_santa","speed":0.9,"text":"Primero: por favor."},
+ {"scene":"ring","who":"dontic","voice":"em_santa","speed":0.8,"text":"¡Ay, ay, ay! ¡Mis campanas!"},
+ {"scene":"nada","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¿Dónde está mi jugo?"},
+ {"scene":"magia","who":"dontic","voice":"em_santa","speed":0.8,"text":"Lumi, con gritos no. Usa las palabras mágicas."},
+ {"scene":"porfavor","who":"dontic","voice":"em_santa","speed":0.8,"text":"Primero, se dice: por favor."},
  {"scene":"porfavor","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¿Me das jugo, por favor?"},
- {"scene":"da","who":"dontic","voice":"em_santa","speed":0.9,"text":"¡Claro que sí! Aquí tienes."},
- {"scene":"gracias","who":"dontic","voice":"em_santa","speed":0.9,"text":"Después: gracias."},
+ {"scene":"da","who":"dontic","voice":"em_santa","speed":0.8,"text":"¡Claro que sí! Toma tu jugo."},
+ {"scene":"gracias","who":"dontic","voice":"em_santa","speed":0.8,"text":"Y después, se dice: gracias."},
  {"scene":"gracias","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Gracias, Don Tic!"},
- {"scene":"final","who":"dontic","voice":"em_santa","speed":0.9,"text":"Por favor y gracias: ¡palabras mágicas!"},
+ {"scene":"final","who":"dontic","voice":"em_santa","speed":0.8,"text":"Por favor y gracias: ¡palabras mágicas!"},
  {"scene":"final","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¿Y otro jugo, por favor?"}
  ]}

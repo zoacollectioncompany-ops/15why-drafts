@@ -2,7 +2,7 @@
 """Casa Lumi renderer v1: SVG-per-frame 2D cartoon -> PNG frames -> ffmpeg.
 Usage: python3 pipeline/render.py ep01.json out  [--frame SECONDS  -> writes out/preview_<t>.png]
 Everything here is original: characters (Lumi the lamp, Pompa the bubble), drawings, synthesized music."""
-import sys, os, json, math, subprocess, wave
+import sys, os, json, math, subprocess, wave, itertools
 import numpy as np, soundfile as sf, cairosvg
 from multiprocessing import Pool
 
@@ -198,13 +198,22 @@ def badge(n, x, y, k):
     s = back(k * 3)
     return f'<g transform="translate({x},{y}) scale({s:.3f})"><circle r="92" fill="#ff5d73" stroke="#fff" stroke-width="12"/><text y="34" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="104" fill="#fff">{n}</text></g>'
 
+def wrap(text, limit=18):
+    """Balanced subtitle rows: fewest rows with every row <= limit chars, then the most even split."""
+    words = text.split(); best = None
+    for n in range(1, len(words) + 1):
+        for cuts in itertools.combinations(range(1, len(words)), n - 1):
+            rows = [" ".join(words[a:b]) for a, b in zip((0,) + cuts, cuts + (len(words),))]
+            if max(len(r) for r in rows) > limit and n < len(words): continue
+            score = max(len(r) for r in rows) - min(len(r) for r in rows)
+            if best is None or score < best[0]: best = (score, rows)
+        if best: return best[1]
+    return [text]
+
 def subtitle(t):
     l = line_at(t)
     if not l: return ""
-    words = l["text"].split(); rows = [""]
-    for w in words:
-        if len(rows[-1]) + len(w) > 17 and rows[-1]: rows.append("")
-        rows[-1] = (rows[-1] + " " + w).strip()
+    rows = wrap(l["text"])
     k = back((t - l["start"] + .05) * 6); s = f'<g transform="translate(540,1640) scale({k:.3f})">'
     col = "#fff3a0" if l["who"] == "lumi" else "#c9efff"
     for i, r in enumerate(rows):
@@ -286,11 +295,11 @@ if __name__ == "__main__":
         print("scenes", [(s["name"], round(s["start"], 2), round(s["end"], 2)) for s in scenes], "dur", round(DUR, 2))
         sys.exit()
     build_audio()
-    with Pool(2) as p:
+    with Pool(os.cpu_count() or 2) as p:
         for i in p.imap_unordered(render, range(NF), chunksize=8):
             if i % 150 == 0: print("frame", i, "/", NF, flush=True)
     name = ep["id"]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{OUT}/frames/f%05d.png", "-i", f"{OUT}/audio.wav",
-                    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "medium",
+                    "-af", "acompressor=threshold=-20dB:ratio=4:attack=4:release=90:makeup=7dB,alimiter=limit=0.8:level=false,loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "medium",
                     "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", f"{OUT}/{name}.mp4"], check=True)
     print("done", f"{OUT}/{name}.mp4", round(DUR, 2), "s")
