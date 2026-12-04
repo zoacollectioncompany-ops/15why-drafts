@@ -71,5 +71,5 @@ Supabase projesi `lygrgfjhtkrbkwdgnqjb`, `execute_sql`; yanıtlar birkaç sn son
 ## 8. Kayıt
 `toon/pipeline/LOG.csv` satırı ekle (başlık satırı: `date_utc,slot,episode,topic_no,topic,status,video_id,publish_at_utc,duration_s,hook_type,note`) ve commit + push (`toon/` altı). Çakışma olursa `git pull --rebase`.
 
-## 9. Rapor (SendUserMessage, Türkçe, kısa)
-"Slot N", başlık, konu, kanca (ilk cümle), süre, sahne sayısı, kaynak sayısı, QA sonucu, YouTube linki (https://youtube.com/shorts/<id>), doğrulanan kanal + `madeForKids=false` + yayın saati (UTC + Bangkok), sorunlar. Yüklenmediyse nedenini açıkça yaz. Videoyu SendUserFile ile gönder.
+## 9. Rapor YOK (kullanıcı 5 Aralık 2026: "zamanlamalardan rapor gelmesin, ben sorarsam gönder")
+Kullanıcıya mesaj ya da dosya GÖNDERME (SendUserMessage, SendUserFile kullanma). Sonucu LOG.csv'ye yaz: durum, video_id, yayın saati, süre ve sorun/neden `note` sütununda (hata, push_failed, rejected, failed dahil). Kullanıcı sorarsa LOG.csv ve `fw_yt_uploads`'tan raporlanır.
