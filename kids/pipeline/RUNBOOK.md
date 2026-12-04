@@ -1,7 +1,7 @@
 # Casa Lumi — üretim ve yayın el kitabı
 
 Kanal: YouTube "Casa Lumi" (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ`). İspanyolca, 2–6 yaş, 30–45 sn dikey çizgi film kısası; her bölüm TEK iyi alışkanlık.
-Kadro (özgün): Lumi (gece lambası, ses `ef_dora` hız 0.9), Pompa (sabun köpüğü, `em_alex` hız 0.85), Don Tic (çalar saat, ses `em_santa` hız 0.8), Bruno (çöp kovası). Karakter sayfaları: `kids/pipeline/characters.md`.
+Kadro (özgün): Lumi (gece lambası, ses `ef_dora` hız 0.9), Pompa (sabun köpüğü, `em_alex` hız 0.85), Don Tic (çalar saat, ses `em_santa` hız 0.8), Bruno (çöp kovası, ses `em_alex` hız 0.86 + senaryo satırında `"pitch": 0.84`). Karakter sayfaları: `kids/pipeline/characters.md`.
 Günde 2 bölüm: Slot A ve Slot B ayrı görevlerdir; her görev YALNIZCA 1 bölüm üretir.
 
 ## 0. Kurulum
@@ -14,7 +14,7 @@ Depo: add_repo(owner `zoacollectioncompany-ops`, repo `15why-drafts`, access `pu
 
 ## 1. Dosyalar
 - `kids/pipeline/render.py` — Bölüm 1'in (el yıkama) TAM çalışan renderer'ı; referans uygulama. Zaman çizelgesi seslendirme sürelerinden çıkar; sahne başına kamera (CAM), karakter çizimi (`eyes`, `mouth`, `hand`, `lumi`, `pompa`), ses zarfından dudak eşlemesi, `subtitle`, kodla sentezlenen müzik (`note`, `build_audio`), ffmpeg + loudnorm. `--frame t1 t2 ...` önizleme karesi yazar.
-- `kids/pipeline/tts.py` — Kokoro ile satır satır WAV (`out/vo/lNN.wav`).
+- `kids/pipeline/tts.py` — Kokoro ile satır satır WAV (`out/vo/lNN.wav`). Satırda isteğe bağlı `"pitch"` (ör. 0.84) sesi kalınlaştırır; konuşma hızı `speed` ile aynı kalır.
 - `kids/episodes/<id>.json` — senaryo (örnek: `CL_20261203_manos.json`).
 - `kids/episodes/<id>.py` — o bölümün renderer'ı (aşağıya bak).
 - `kids/pipeline/characters.md` — karakter sayfaları (renkler, oranlar). Yeni karakter çizdiysen buraya ekle; sonraki bölümlerde AYNI görünmeli.

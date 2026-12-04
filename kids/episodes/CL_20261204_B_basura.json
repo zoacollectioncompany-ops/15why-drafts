@@ -1,0 +1,16 @@
+{"id":"CL_20261204_B_basura","title":"¡Qué hambre! Bruno quiere la basura",
+ "habit":"Tirar la basura en el bote, no en el suelo","niche":"Temizlik","hook":"Karakter isteği","place":"Bahçe",
+ "lines":[
+ {"scene":"hambre","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"¡Ay, qué hambre tengo!"},
+ {"scene":"tira","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Listo! La cáscara, al suelo."},
+ {"scene":"tira","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"¡Al suelo no! ¡Es mi comida!"},
+ {"scene":"pide","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"La basura va aquí, en mi pancita."},
+ {"scene":"uno","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Toma, Bruno! La cáscara."},
+ {"scene":"uno","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"¡Mmm, qué rica!"},
+ {"scene":"dos","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Y el papel! ¡Y la cajita!"},
+ {"scene":"dos","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"¡Delicioso!"},
+ {"scene":"limpio","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡Mira! ¡El jardín quedó limpio!"},
+ {"scene":"final","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"La basura, ¿al suelo?"},
+ {"scene":"final","who":"lumi","voice":"ef_dora","speed":0.9,"text":"¡No! ¡Se la damos a Bruno!"},
+ {"scene":"otra","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"¡Uy! ¿Hay más?"}
+ ]}

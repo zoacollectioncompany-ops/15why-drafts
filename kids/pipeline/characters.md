@@ -21,5 +21,14 @@ Ortak çizim dili: iri gözler (`eyes`), yuvarlak hatlar, düz canlı renk, laci
 - Gözler: `eyes(0, -28, 38, 27, …)`; ağız: `mouth(0, 54, 40, …)`. Kısa bacaklar `#1f9f84`, ayaklar turuncu-altın elips `#ffb347`.
 - Kollar: lacivert 24 px + `#27c2a0` 12 px; eller: beyaz eldiven r=34. Toplam yükseklik ~330 (Lumi'den kısa); masa/raf üstünde durur.
 
-## Bruno (çöp kovası)
-- Ofis kaydına göre ilk kez `CL_20261203_A_juguetes` (Slot A, 3 Aralık) çalışmasında çizildi; o çalışmanın depoya yazma izni olmadığı için karakter sayfası ve kaynak dosyası depoda YOK (dosyalar kullanıcıya sohbetten gönderildi). Bruno'lu bir bölümden önce o kaynak depoya eklenmeli; yoksa aynı çizim diliyle çizilip buraya kaydedilmeli.
+## Bruno (çöp kovası) — huysuz ama sevimli, temizlik/çöp bölümlerinin tatlı kötüsü
+- Yayınlanan ilk bölüm: `CL_20261204_B_basura` → `kids/episodes/CL_20261204_B_basura.py` → `bruno()`. Bundan sonra Bruno BU sayfadaki gibi çizilir.
+- Ses: `em_alex`, hız 0.86, `"pitch": 0.84` (tts.py sesi kalınlaştırır; Pompa ile aynı model ama daha tok ve yavaş). Altyazı rengi `#e6dbff`.
+- Gövde: aşağı doğru daralan kova (üst yarı genişlik 150, alt 120, yükseklik 380), dolgu `#9b7bea`, lacivert kontur 9 px, solda `#c3aef7` parlama çizgisi. Alt bant `#7f5fd6`, önde altın pedal (`#ffc94d`, 88×32).
+- İmza ayrıntı: açık lila GÖBEK yaması (`#d9ccfc`, elips 86×56). Acıkınca göbek dalgalanır, yanında pembe yaylar ve "¡GRRR!" yazısı çıkar, kapak tıkırdar.
+- Kapak: kubbe `#7f5fd6`, üstünde altın topuz (`#ffc94d`, r=20); sağ menteşeden yukarı açılır (en çok ~64°). Açıkken içi koyu mor (`#43318f`). Çöp ÜSTTEN, kapaktan girer; yüzündeki ağız yalnızca konuşur. Bir şey yutunca kapak şak diye kapanır, gövde esneyip "çiğner".
+- Ağız kenarı (rim): `#7f5fd6` bant, 324×34.
+- Gözler: `eyes(0, -282, 56, 36, …)`; ağız: `mouth(0, -216, 44, …)` (koordinatlar taban merkezine göre). Yanaklar r=17.
+- Kaşlar (yalnızca "normal" ifadede): kalın lacivert çizgi; eğim +1 = huysuz, -1 = yalvaran. Mutluyken ve endişeliyken ek kaş çizilmez.
+- Kollar: lacivert 26 px + `#7f5fd6` 14 px; eller: açık lila eldiven r=36 (`#efe7ff`). Toplam yükseklik ~500 (Lumi'den kısa); yerde durur.
+- Not: 3 Aralık Slot A çalışmasının (`CL_20261203_A_juguetes`, yüklenmedi) Bruno çizimi depoda yok; o bölüm sonradan yüklenecekse Bruno bu sayfaya göre yeniden çizilmeli.
