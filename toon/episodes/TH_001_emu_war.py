@@ -6,17 +6,17 @@ import numpy as np, soundfile as sf, cairosvg
 from multiprocessing import Pool
 W, H, FPS, SR = 1080, 1920, 30, 24000
 OUT = sys.argv[1]; os.makedirs(OUT + "/vo", exist_ok=True); os.makedirs(OUT + "/frames", exist_ok=True)
-VOICE, SPEED, LANG = "bm_george", 1.12, "en-gb"
+VOICE, SPEED, LANG = "bm_george", 1.22, "en-gb"
 LINES = [
- ("hook",   "In 1932, Australia went to war with birds. And lost."),
- ("invade", "Twenty thousand emus stormed the wheat farms of Western Australia."),
- ("farmers","The farmers, war veterans, called in the army."),
+ ("hook",   "In 1932, Australia sent its army to fight birds. The birds won."),
+ ("invade", "Every year, emus migrate toward the coast. In 1932, twenty thousand found the wheat farms of Western Australia."),
+ ("farmers","The farmers, World War One veterans hit by the Great Depression, asked the army for help."),
  ("army",   "The army sent three soldiers, two machine guns, and ten thousand bullets."),
- ("fail",   "Easy win, right? Nope. The emus scattered. They even outran the truck."),
- ("jam",    "Then the gun jammed."),
- ("tanks",  "The commander said emus could face machine guns like tanks."),
- ("home",   "About a month later, the army went home. The emus stayed."),
- ("score",  "Final score: Emus one, Australia zero."),
+ ("fail",   "But emus sprint at fifty kilometres an hour, scatter in small groups, and even outran the army truck."),
+ ("jam",    "At one ambush, a thousand emus walked into range. The gun jammed after twelve."),
+ ("stats",  "A month later, the army claimed nine hundred eighty-six emus, for nearly ten thousand bullets. Ten per bird. The army withdrew."),
+ ("bounty", "What actually worked? A bounty. In six months of 1934, farmers claimed fifty-seven thousand emus."),
+ ("score",  "Final score: emus one, army zero."),
 ]
 if "tts" in sys.argv:
     from kokoro_onnx import Kokoro
@@ -150,21 +150,21 @@ def talk_amp(l, t):
 def scene(l, t):
     n = l["scene"]; lk = (t - l["start"]) / (l["end"] - l["start"]); tl = t - l["s0"]; s = ""
     if n == "hook":
-        lost = lk > .7
+        lost = lk > .66
         s += txt("1932", 540, 470, 230, "#ffd23f", 30) + ("" if lost else txt("AUSTRALIA vs. EMUS", 540, 610, 84, "#fff", 20))
         s += person(300, 1420, 1.2, t, mood="shock" if lost else "ok", major=True, arm="down" if lost else "salute")
         s += emu(800, 1430, 1.25, t, run=0, flip=True, mood="smug" if lost else "angry", bob=math.sin(t * 5) * 6)
-        s += burst("...AND LOST", 540, 650, lk - .7, 270, "#ff5d5d", 88, -6)
+        s += burst("...AND LOST", 540, 650, lk - .66, 270, "#ff5d5d", 88, -6)
     elif n == "invade":
         for i in range(8):
             sp = 520 + i * 37; x = W + 250 - ((tl * sp + i * 260) % (W + 560)); y = 1330 + (i * 53) % 190; sc = .62 + ((i * 53) % 190) / 190 * .5
             s += emu(x, y, sc, t, run=1 + i * .07, flip=True, mood="angry", ph=i * 1.3)
-        s += badge("20,000 EMUS", 540, 420, lk - .02, size=88) + badge("Western Australia", 540, 570, lk - .55, "#fff", 54)
+        s += badge("Every year: migration", 540, 400, lk - .03, "#fff", 58) + badge("20,000 EMUS", 540, 550, lk - .45, size=88) + badge("Western Australia, 1932", 540, 700, lk - .7, "#fff", 50)
     elif n == "farmers":
         s += person(330, 1430, 1.25, t, kind="farmer", mood="shock", arm="phone") + f'<rect x="388" y="1010" width="34" height="90" rx="14" fill="#222" stroke="{NAVY}" stroke-width="6"/>'
-        s += emu(820, 1440, 1.15, t, run=0, flip=True, mood="smug", bob=abs(math.sin(t * 7)) * 26) + badge("WWI veterans", 330, 800, lk - .3, "#fff", 52)
-        k = lk - .55
-        if k > 0: sc = back(k / .12); s += f'<g transform="translate(600,560) scale({sc:.3f})"><path d="M-250 -110 h500 q40 0 40 40 v120 q0 40 -40 40 h-330 l-70 80 l10 -80 h-110 q-40 0 -40 -40 v-120 q0 -40 40 -40Z" fill="#fff" stroke="{NAVY}" stroke-width="10" stroke-linejoin="round"/><text y="22" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="84" fill="#e23b3b">SEND HELP!</text></g>'
+        s += emu(820, 1440, 1.15, t, run=0, flip=True, mood="smug", bob=abs(math.sin(t * 7)) * 26) + badge("WWI veterans", 330, 800, lk - .1, "#fff", 52) + badge("Great Depression", 540, 370, lk - .4, "#ff8a5c", 60)
+        k = lk - .75
+        if k > 0: sc = back(k / .12); s += f'<g transform="translate(600,570) scale({sc:.3f})"><path d="M-250 -110 h500 q40 0 40 40 v120 q0 40 -40 40 h-330 l-70 80 l10 -80 h-110 q-40 0 -40 -40 v-120 q0 -40 40 -40Z" fill="#fff" stroke="{NAVY}" stroke-width="10" stroke-linejoin="round"/><text y="22" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="84" fill="#e23b3b">SEND HELP!</text></g>'
     elif n == "army":
         for i, (x, k0) in enumerate(((230, .02), (540, .08), (850, .14))):
             k = lk - k0
@@ -180,7 +180,7 @@ def scene(l, t):
             for i, (ex, ey, vx, vy) in enumerate(((560, 1330, 60, -150), (720, 1450, 230, -40), (880, 1340, 260, -120), (640, 1600, 150, 90), (930, 1560, 280, 60))):
                 zz = math.sin(t * 9 + i * 2) * 40 * min(1, d)
                 s += emu(ex + vx * d + zz, ey + vy * d * .5, .8 + (ey - 1330) / 900, t, run=1.2 if d > 0 else 0, flip=(i % 2 == 0 and d > .2), mood="smug" if d > 0 else "normal", ph=i)
-            s += burst("NOPE", 560, 640, min(lk - .24, .46 - lk + .12) if lk < .5 else 0, 230, "#ff5d5d", 150)
+            s += burst("50 KM/H", 560, 620, min(lk - .14, .46 - lk + .12) if lk < .5 else 0, 290, "#ff5d5d", 104)
         else:
             k = (lk - .62) / .38
             s += truck(-260 + k * 520, 1560, t)
@@ -188,21 +188,21 @@ def scene(l, t):
             s += badge("TOO FAST", 540, 520, lk - .7, "#fff", 84)
     elif n == "jam":
         s += person(170, 1480, 1.05, t, mood="sad", arm="face") + gun(360, 1610, 1.55, smoke=True, t=t)
-        s += emu(900, 1470, 1.2, t, run=0, flip=True, mood="normal", bob=math.sin(t * 4) * 8) + burst("JAM!", 560, 560, lk - .45, 260, "#ffb02e", 170)
-    elif n == "tanks":
-        s += person(250, 1460, 1.25, t, mood="sweat", major=True, talk=talk_amp(l, t), arm="point")
-        k = lk - .25
-        if k > 0:
-            sc = back(k / .14); s += f'<g transform="translate(700,720) scale({sc:.3f})"><circle cx="-330" cy="330" r="26" fill="#fff" stroke="{NAVY}" stroke-width="8"/><circle cx="-270" cy="270" r="40" fill="#fff" stroke="{NAVY}" stroke-width="8"/><ellipse rx="340" ry="330" fill="#fff" stroke="{NAVY}" stroke-width="10"/>' + emu(-30, 250, .82, t, tank=True, mood="angry") + '</g>'
-        s += badge("“invulnerability of tanks”", 540, 300, lk - .55, "#fff", 50) 
-    elif n == "home":
+        s += emu(900, 1470, 1.2, t, run=0, flip=True, mood="normal", bob=math.sin(t * 4) * 8) + badge("1,000 EMUS IN RANGE", 540, 330, lk - .22, "#fff", 62) + burst("JAM!", 560, 640, lk - .62, 250, "#ffb02e", 160) + badge("ONLY 12 HIT", 540, 930, lk - .82, "#ff8a5c", 62)
+    elif n == "stats":
+        s += person(230, 1470, 1.2, t, mood="sweat", major=True, talk=talk_amp(l, t)) + emu(830, 1480, 1.2, t, run=0, flip=True, mood="smug", bob=math.sin(t * 5) * 8)
+        s += badge("986 EMUS (claimed)", 540, 330, lk - .22, "#fff", 62) + badge("9,860 BULLETS", 540, 470, lk - .42, size=76) + badge("= 10 PER BIRD", 540, 610, lk - .6, "#ff8a5c", 76) + badge("DEC 1932: WITHDRAWN", 540, 750, lk - .82, "#fff", 58)
+    elif n == "bounty":
         k = (t - l["s0"]) / (l["s1"] - l["s0"])
-        for i in range(3): s += person(560 - k * 640 - i * 190, 1470 + (i % 2) * 40, .95, t, mood="sad", walk=1, flip=True, major=i == 0)
-        for i in range(4): s += emu(640 + i * 130, 1370 + (i % 2) * 120, .8 + (i % 2) * .25, t, run=0, flip=i % 2 == 0, mood="smug", bob=-abs(math.sin(t * 8 + i)) * 46)
-        s += badge("December 1932", 540, 420, lk - .05, "#fff", 66) + badge("ARMY WITHDRAWN", 540, 560, lk - .35, "#ff8a5c", 72)
+        for i in range(3): s += person(420 - k * 520 - i * 180, 1480 + (i % 2) * 40, .9, t, mood="sad", walk=1, flip=True, major=i == 0)
+        s += person(760, 1470, 1.25, t, kind="farmer", mood="ok", arm="up" if lk > .2 else "down")
+        for i in range(5):
+            kk = lk - .3 - i * .05
+            if kk > 0: s += f'<g transform="translate({600 + i * 80},{1010 - (i % 2) * 70}) scale({back(kk / .1):.3f})"><circle r="38" fill="#ffd23f" stroke="{NAVY}" stroke-width="8"/><text y="16" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="{NAVY}">$</text></g>'
+        s += badge("WHAT WORKED: BOUNTIES", 540, 400, lk - .2, size=60) + badge("57,034 EMUS", 540, 550, lk - .72, "#ff8a5c", 84) + badge("in 6 months of 1934", 540, 690, lk - .78, "#fff", 52)
     elif n == "score":
         s += f'<rect x="90" y="280" width="900" height="470" rx="44" fill="#1f5c3a" stroke="{NAVY}" stroke-width="14"/><rect x="118" y="308" width="844" height="414" rx="28" fill="none" stroke="#fff" stroke-width="5" opacity=".5"/>'
-        s += txt("EMUS", 150, 470, 120, "#fff", 0, anchor="start") + txt("AUSTRALIA", 150, 660, 96, "#fff", 0, anchor="start")
+        s += txt("EMUS", 150, 470, 120, "#fff", 0, anchor="start") + txt("ARMY", 150, 660, 120, "#fff", 0, anchor="start")
         if lk > .42: s += f'<g transform="translate(860,470) scale({back((lk - .42) / .12):.3f})">' + txt("1", 0, 0, 150, "#ffd23f", 0) + '</g>'
         if lk > .78: s += f'<g transform="translate(860,660) scale({back((lk - .78) / .12):.3f})">' + txt("0", 0, 0, 130, "#ff8a5c", 0) + '</g>'
         s += emu(500, 1640, 1.2, t, run=0, mood="smug", hat="crown", bob=-abs(math.sin(t * 7)) * 50)
@@ -227,7 +227,7 @@ def caption(l, t):
     return ""
 def frame_svg(t):
     l = cur(t); tl = t - l["s0"]; z = 1.10 - .10 * (1 if l["s0"] == 0 else ease(tl / .22)) + .03 * (tl / (l["s1"] - l["s0"])); 
-    world = (BG_SUNSET if l["scene"] in ("home",) else BG) + scene(l, t) + (FRONT_WHEAT if l["scene"] in ("invade", "home") else "")
+    world = (BG_SUNSET if l["scene"] in ("bounty",) else BG) + scene(l, t) + (FRONT_WHEAT if l["scene"] in ("invade", "bounty") else "")
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><rect width="{W}" height="{H}" fill="#d9703a"/><g transform="translate(540,1000) scale({z:.4f}) translate(-540,-1110)">{world}</g>{caption(l, t)}</svg>'
 def render(i):
     cairosvg.svg2png(bytestring=frame_svg(i / FPS).encode(), write_to=f"{OUT}/frames/f{i:05d}.png", output_width=W, output_height=H)
@@ -264,5 +264,5 @@ if __name__ == "__main__":
         print("DUR", round(DUR, 2), [(l["scene"], round(l["s0"], 2), round(l["start"], 2), round(l["end"], 2)) for l in lines]); sys.exit()
     build_audio()
     with Pool(2) as p: p.map(render, range(NF), chunksize=20)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{OUT}/frames/f%05d.png", "-i", f"{OUT}/audio.wav", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "medium", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart", f"{OUT}/TH_001_emu_war.mp4"], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{OUT}/frames/f%05d.png", "-i", f"{OUT}/audio.wav", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "medium", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart", f"{OUT}/TH_001_emu_war_v2.mp4"], check=True)
     print("done", DUR)
