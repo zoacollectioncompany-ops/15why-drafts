@@ -21,5 +21,5 @@ b += tower(330, 1000, .62) + tower(2250, 1000, .5)
 b += f'<g transform="translate(620,930) scale(.74)">{person(0, 0, 1, 0, mood="grin", arm="hold")}{case(170, -220, .8, -8)}</g>'
 b += f'<g transform="translate(1960,925) scale(.7)">{emu(0, 0, 1, 0, run=0, flip=True, mood="smug", hat="crown")}</g>'
 b += T("TRUETOON", 1280, 770, 190, "#ffd23f", 40) + T("True stories from history. Animated.", 1280, 880, 60, "#fff", 20)
-b += f'<g transform="translate(1280,566) rotate(-3)"><rect x="-150" y="-44" width="300" height="84" rx="16" fill="#fff" stroke="#e23b3b" stroke-width="10"/><text y="24" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="60" fill="#e23b3b">100% REAL</text></g></svg>'
+b += f'<g transform="translate(1280,566) rotate(-3)"><rect x="-185" y="-44" width="370" height="84" rx="16" fill="#fff" stroke="#e23b3b" stroke-width="10"/><text y="24" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="60" fill="#e23b3b">100% REAL</text></g></svg>'
 cairosvg.svg2png(bytestring=b.encode(), write_to="brand/truetoon-banner.png", output_width=W, output_height=H)
