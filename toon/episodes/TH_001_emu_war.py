@@ -198,7 +198,7 @@ def scene(l, t):
         s += person(760, 1470, 1.25, t, kind="farmer", mood="ok", arm="up" if lk > .2 else "down")
         for i in range(5):
             kk = lk - .3 - i * .05
-            if kk > 0: s += f'<g transform="translate({600 + i * 80},{1010 - (i % 2) * 70}) scale({back(kk / .1):.3f})"><circle r="38" fill="#ffd23f" stroke="{NAVY}" stroke-width="8"/><text y="16" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="{NAVY}">$</text></g>'
+            if kk > 0: s += f'<g transform="translate({(575, 610, 945, 910, 760)[i]},{(1090, 950, 1090, 950, 800)[i]}) scale({back(kk / .1):.3f})"><circle r="38" fill="#ffd23f" stroke="{NAVY}" stroke-width="8"/><text y="16" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="44" fill="{NAVY}">$</text></g>'
         s += badge("WHAT WORKED: BOUNTIES", 540, 400, lk - .2, size=60) + badge("57,034 EMUS", 540, 550, lk - .72, "#ff8a5c", 84) + badge("in 6 months of 1934", 540, 690, lk - .78, "#fff", 52)
     elif n == "score":
         s += f'<rect x="90" y="280" width="900" height="470" rx="44" fill="#1f5c3a" stroke="{NAVY}" stroke-width="14"/><rect x="118" y="308" width="844" height="414" rx="28" fill="none" stroke="#fff" stroke-width="5" opacity=".5"/>'
