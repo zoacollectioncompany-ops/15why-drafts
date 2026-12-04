@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Casa Lumi episode 5 (Slot B, 2026-12-04): "¡Qué hambre! Bruno quiere la basura".
+"""Casa Lumi episode 5 (Slot B, 2026-12-04): "¡Qué hambre tiene Bruno! La basura no va al suelo".
 Garden, Lumi + Bruno (the grumpy-but-sweet bin). Habit: litter goes in the bin, not on the ground.
 Usage: python3 kids/episodes/CL_20261204_B_basura.py kids/episodes/CL_20261204_B_basura.json out [--frame t1 t2 ...]
 Everything here is original: characters, drawings, synthesized music and sound effects.

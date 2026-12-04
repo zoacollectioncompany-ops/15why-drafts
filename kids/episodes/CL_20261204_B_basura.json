@@ -1,4 +1,4 @@
-{"id":"CL_20261204_B_basura","title":"¡Qué hambre! Bruno quiere la basura",
+{"id":"CL_20261204_B_basura","title":"¡Qué hambre tiene Bruno! La basura no va al suelo",
  "habit":"Tirar la basura en el bote, no en el suelo","niche":"Temizlik","hook":"Karakter isteği","place":"Bahçe",
  "lines":[
  {"scene":"hambre","who":"bruno","voice":"em_alex","speed":0.86,"pitch":0.84,"text":"¡Ay, qué hambre tengo!"},
