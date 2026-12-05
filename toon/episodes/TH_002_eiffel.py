@@ -168,6 +168,11 @@ def scene(l, t):
         s += DAY + tower(700, 1500, 1.0) + stamp("SOLD", 720, 860, 1, -14, 130) + person(260, 1570, 1.35, t, mood="grin", arm="hold") + case(450, 1330, .85, -8)
         sc = back((lk - e[0]) / .12) * (1 + .03 * math.sin(t * 7)); s += f'<g transform="translate(540,360) scale({sc:.3f})">' + txt("WOULD YOU", 0, -50, 118, "#fff", 24) + txt("FALL FOR IT?", 0, 90, 118, "#ffd23f", 24) + '</g>'
     return s
+try:
+    from PIL import ImageFont
+    _fp = subprocess.run(["fc-match", "-f", "%{file}", "Poppins:bold"], capture_output=True, text=True).stdout.strip(); _F = ImageFont.truetype(_fp, 92) if "Poppins" in _fp else None
+except Exception: _F = None
+def tw(w): return _F.getlength(w) if _F else len(w) * 92 * .655  # real glyph widths so caption words never touch
 def caption(l, t):
     if not (l["start"] - .03 <= t <= l["end"] + .2): return ""
     ws = l["text"].split(); ch = []; c = []
@@ -183,7 +188,7 @@ def caption(l, t):
             for w in g:
                 act = a2 <= p < a2 + len(w); a2 += len(w); sp.append((w.upper().strip(",.:"), "#ffd23f" if act else "#fff"))
             sc = 1 + .14 * (1 - ease((p - g0) / tot * (l["end"] - l["start"]) / .08))
-            ws_ = [len(w) * 92 * .655 for w, _ in sp]; totw = sum(ws_) + 34 * (len(sp) - 1); x0 = -totw / 2; o = ""
+            ws_ = [tw(w) for w, _ in sp]; totw = sum(ws_) + 34 * (len(sp) - 1); x0 = -totw / 2; o = ""
             for (w, c_), ww in zip(sp, ws_): o += txt(w, x0 + ww / 2, 0, 92, c_, 24); x0 += ww + 34
             return f'<g transform="translate(540,1640) scale({sc * min(1, 1000 / totw):.3f})">{o}</g>'
         acc += n
