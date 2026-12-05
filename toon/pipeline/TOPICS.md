@@ -13,7 +13,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 9. Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid
 10. Oxford University is older than the Aztec Empire
 11. Wojtek, the bear who served in the Polish army (WWII)
-12. Hedy Lamarr: movie star and inventor of frequency hopping
+12. Hedy Lamarr: movie star and inventor of frequency hopping — ZAMANLANDI (S3 2026-12-05)
 13. The Great Stink of London (1858)
 14. The 1904 Olympic marathon chaos
 15. Hiroo Onoda: the soldier who fought on until 1974
