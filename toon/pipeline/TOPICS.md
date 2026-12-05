@@ -7,7 +7,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 3. The Dancing Plague of 1518 (Strasbourg)
 4. Operation Mincemeat: a corpse fools the Nazis (1943)
 5. The Pig War (1859): a dead pig nearly starts a war
-6. Emperor Norton of San Francisco
+6. Emperor Norton of San Francisco — YAYINLANDI/ZAMANLANDI (S2 2026-12-05)
 7. The Cadaver Synod (897): a pope puts a dead pope on trial
 8. The War of the Bucket (Modena vs Bologna, 1325)
 9. Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid
