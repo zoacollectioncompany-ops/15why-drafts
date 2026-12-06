@@ -4,7 +4,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 
 1. The Great Emu War (Australia, 1932) — DONE v2, yayınlanmadı
 2. Victor Lustig sells the Eiffel Tower (1925) — YAYINLANDI
-3. The Dancing Plague of 1518 (Strasbourg)
+3. The Dancing Plague of 1518 (Strasbourg) — ZAMANLANDI (S1 2026-12-06)
 4. Operation Mincemeat: a corpse fools the Nazis (1943)
 5. The Pig War (1859): a dead pig nearly starts a war
 6. Emperor Norton of San Francisco — YAYINLANDI/ZAMANLANDI (S2 2026-12-05)
