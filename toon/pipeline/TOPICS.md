@@ -12,7 +12,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 8. The War of the Bucket (Modena vs Bologna, 1325) — REDDEDİLDİ (çoğunlukla efsane, 2026-12-06)
 9. Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid
 10. Oxford University is older than the Aztec Empire
-11. Wojtek, the bear who served in the Polish army (WWII)
+11. Wojtek, the bear who served in the Polish army (WWII) — ZAMANLANDI (S1 2026-12-07)
 12. Hedy Lamarr: movie star and inventor of frequency hopping — ZAMANLANDI (S3 2026-12-05)
 13. The Great Stink of London (1858)
 14. The 1904 Olympic marathon chaos — ZAMANLANDI (S3 2026-12-06)
