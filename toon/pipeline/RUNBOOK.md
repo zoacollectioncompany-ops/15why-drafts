@@ -57,6 +57,7 @@ Amaç: tutan hikâyeyi farklı kancayla yeniden denemek (TikTok/Shorts algoritma
 Veri: en iyi Truetoon videosu Eiffel dolandırıcısı (≈1.200 izlenme); tüm kanallarda videolar ilk test havuzunda kalıyor, paylaşım/yorum sıfır. Kural seti bunu kırmak için:
 - KONU FİLTRESİ: önce "bir kişi + inanılmaz yaptığı şey" (dolandırıcılar, sahtekârlar, tuhaf savaşlar, absürt yasalar, akıl almaz kaçışlar, şans eseri buluşlar). Tarihle, yıl sayısıyla ya da kavramla açılan soyut konular (antlaşma, ekonomi politikası) seçilmez.
 - KANCA (0. kare): kişi + yaptığı inanılmaz şey çizimde ve metinde aynı anda; izleyiciye "you" ile bağla. Örnek: "This man sold the Eiffel Tower. Twice." / "Would you buy a tower from this man?" Yıl ya da yer adıyla açılış ("In 1859…") YASAK; yıl en erken 2. sahnede.
+- İLK 2 SANİYE (7 Aralık 2026 analizi): kanca cümlesi en çok 7 kelime ve 2,0 sn'de biter; 1,0 sn'den önce ilk görsel olay (damga, zoom, karakter hareketi). Veri: kişi + inanılmaz eylem kancaları 800–1.270 izlenme aldı (Eiffel, Dancing, Bear corporal), yer/nesne ile açılanlar 6–104'te kaldı (Pig War, Radio trick, Marathon).
 - PAYLAŞIM ANI: son sahneden önce seslendirme + ekranda tek satır: "Send this to someone who ___." (konuya uygun; ör. "…who trusts everyone").
 - YORUM SORUSU: son soru 2 seçenekli ve tek kelimeyle cevaplanır (ör. "Genius or villain?"), ≤8 kelime.
 - DÖNGÜ: son cümle ilk kareye bağlansın (video başa sarınca anlam devam etsin).
