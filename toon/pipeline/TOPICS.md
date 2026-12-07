@@ -17,7 +17,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 13. The Great Stink of London (1858)
 14. The 1904 Olympic marathon chaos — ZAMANLANDI (S3 2026-12-06)
 15. Hiroo Onoda: the soldier who fought on until 1974
-16. The Year Without a Summer (1816) and how it led to Frankenstein
+16. The Year Without a Summer (1816) and how it led to Frankenstein — ZAMANLANDI (S3 2026-12-07)
 17. Ching Shih, the pirate queen who commanded 1,000+ ships
 18. Mansa Musa and the gold that shook Cairo's economy
 19. The Antikythera mechanism: an ancient computer
