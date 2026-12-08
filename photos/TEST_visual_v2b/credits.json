@@ -1,0 +1,12 @@
+{
+ "id": "TEST_visual_v2b",
+ "items": [
+  {
+   "slot": "house",
+   "file": "house.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  }
+ ]
+}
