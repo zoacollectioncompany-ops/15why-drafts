@@ -14,7 +14,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 10. Oxford University is older than the Aztec Empire
 11. Wojtek, the bear who served in the Polish army (WWII) — ZAMANLANDI (S1 2026-12-07)
 12. Hedy Lamarr: movie star and inventor of frequency hopping — ZAMANLANDI (S3 2026-12-05)
-13. The Great Stink of London (1858)
+13. The Great Stink of London (1858) — ZAMANLANDI (S1 2026-12-08)
 14. The 1904 Olympic marathon chaos — ZAMANLANDI (S3 2026-12-06)
 15. Hiroo Onoda: the soldier who fought on until 1974
 16. The Year Without a Summer (1816) and how it led to Frankenstein — ZAMANLANDI (S3 2026-12-07)
