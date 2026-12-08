@@ -1,0 +1,11 @@
+{
+ "id": "TEST_visual_v2c",
+ "assets": [
+  {
+   "name": "led",
+   "query": "LED christmas lights house night",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
