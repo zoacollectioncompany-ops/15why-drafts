@@ -16,9 +16,9 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 12. Hedy Lamarr: movie star and inventor of frequency hopping — ZAMANLANDI (S3 2026-12-05)
 13. The Great Stink of London (1858) — ZAMANLANDI (S1 2026-12-08)
 14. The 1904 Olympic marathon chaos — ZAMANLANDI (S3 2026-12-06)
-15. Hiroo Onoda: the soldier who fought on until 1974
+15. Hiroo Onoda: the soldier who fought on until 1974 — REDDEDİLDİ (ton: adalılarla silahlı çatışmalar, 2026-12-09)
 16. The Year Without a Summer (1816) and how it led to Frankenstein — ZAMANLANDI (S3 2026-12-07)
-17. Ching Shih, the pirate queen who commanded 1,000+ ships
+17. Ching Shih, the pirate queen who commanded 1,000+ ships — ZAMANLANDI (S1 2026-12-09)
 18. Mansa Musa and the gold that shook Cairo's economy — ZAMANLANDI (S3 2026-12-08)
 19. The Antikythera mechanism: an ancient computer
 20. The Christmas Truce of 1914
