@@ -1,0 +1,16 @@
+{
+ "id": "WHY_20261209_B2",
+ "assets": [
+  {
+   "name": "feet",
+   "query": "bare feet",
+   "orient": "portrait"
+  },
+  {
+   "name": "sitting",
+   "query": "sitting cross legged",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
