@@ -1,0 +1,38 @@
+{
+ "id": "TH_20261209_S2",
+ "items": [
+  {
+   "slot": "hero",
+   "file": null,
+   "errors": [
+    "No connection adapters were found for '\"https://export-download.canva.com/fabLQ/DAHdPRfabLQ/-1/0/0001-2551813918713214274.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X"
+   ]
+  },
+  {
+   "slot": "tower",
+   "file": null,
+   "query": "Eiffel Tower construction 1889 historic photograph",
+   "errors": []
+  },
+  {
+   "slot": "oldtower",
+   "file": "oldtower.jpg",
+   "query": "Tour Eiffel exposition universelle 1889",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAxL2xyL3JpamtzcnAtZi0yMDAxLTctNTI2LWltYWdlLmpwZw.jpg",
+   "author": "rijksmuseum",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/13758630/image-paper-book-airplane",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "crillon",
+   "file": "crillon.jpg",
+   "query": "Hotel de Crillon Paris",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/H%C3%B4tel_de_Crillon_25_08_2007_n3.jpg/1920px-H%C3%B4tel_de_Crillon_25_08_2007_n3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Claus",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Crillon_25_08_2007_n3.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
