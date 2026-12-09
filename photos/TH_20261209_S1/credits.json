@@ -1,0 +1,52 @@
+{
+ "id": "TH_20261209_S1",
+ "items": [
+  {
+   "slot": "c1",
+   "file": null,
+   "errors": [
+    "404 Client Error: Not Found for url: https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Ching_Shih.jpg&width=1600"
+   ]
+  },
+  {
+   "slot": "c2",
+   "file": null,
+   "errors": [
+    "404 Client Error: Not Found for url: https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Cheng_I_Sao.jpg&width=1600"
+   ]
+  },
+  {
+   "slot": "c3",
+   "file": null,
+   "errors": [
+    "404 Client Error: Not Found for url: https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/Zheng_Yi_Sao.jpg&width=1600"
+   ]
+  },
+  {
+   "slot": "engraving",
+   "file": null,
+   "query": "Ching Shih pirate engraving 1836",
+   "errors": []
+  },
+  {
+   "slot": "junk",
+   "file": "junk.jpg",
+   "query": "Chinese junk ship 19th century painting",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Edward Duncan",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "zys",
+   "file": "zys.jpg",
+   "query": "Zheng Yi Sao",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg/1920px-Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "オリエント出版社",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
