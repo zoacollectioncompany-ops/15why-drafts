@@ -1,0 +1,53 @@
+{
+ "id": "TH_20261209_S1b",
+ "items": [
+  {
+   "slot": "a",
+   "file": null,
+   "query": "Mistress Ching pirate",
+   "errors": []
+  },
+  {
+   "slot": "b",
+   "file": "b.jpg",
+   "query": "Cheng I Sao",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg/1920px-Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "オリエント出版社",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "c",
+   "file": "c.jpg",
+   "query": "Ching Shih pirate",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg/1920px-Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "オリエント出版社",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "d",
+   "file": null,
+   "query": "Pacifying the South China Sea scroll",
+   "errors": []
+  },
+  {
+   "slot": "e",
+   "file": null,
+   "query": "Chinese pirates junk 1800s engraving",
+   "errors": []
+  },
+  {
+   "slot": "f",
+   "file": "f.jpg",
+   "query": "Zheng Yi Sao pirate",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg/1920px-Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "オリエント出版社",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
