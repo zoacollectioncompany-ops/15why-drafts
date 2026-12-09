@@ -1,0 +1,22 @@
+{
+ "id": "TH_20261209_S3",
+ "assets": [
+  {
+   "name": "truce",
+   "query": "Christmas truce 1914 British German troops",
+   "orient": "portrait"
+  },
+  {
+   "name": "truce2",
+   "query": "Christmas truce 1914",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "hero": {
+   "url": "https://export-download.canva.com/J1Zh4/DAHdQzJ1Zh4/-1/0/0001-7144359665209565757.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T195445Z&X-Amz-Expires=88399&X-Amz-Signature=d85c83068717e9d189d32b70524673889cc4d2fc3b4a781bdc7b1b1009e638d5&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2020%3A28%3A04%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
