@@ -1,0 +1,25 @@
+{
+ "id": "WHY_20261209_B2",
+ "items": [
+  {
+   "slot": "feet",
+   "file": "feet.jpg",
+   "query": "bare feet",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Standing_male_feet.jpg/1920px-Standing_male_feet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Pure male feet",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Standing_male_feet.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "sitting",
+   "file": "sitting.jpg",
+   "query": "sitting cross legged",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA3L21pYTI1MTAtaW1hZ2UuanBn.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/7484420/photo-image-cross-public-domain-red",
+   "license": "CC0 1.0"
+  }
+ ]
+}
