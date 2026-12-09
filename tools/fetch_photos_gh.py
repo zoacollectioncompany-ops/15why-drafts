@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Runs in GitHub Actions. For every photo_requests/<ID>.json without photos/<ID>/credits.json,
+"""Runs in GitHub Actions. For every photo_requests/<ID>.json without photos/<ID>/credits.json
+(v2 adds "assets": [{"name","query","orient"}] and "urls": {name: url or {url,source,license}}),
 find real photos (Pexels if PEXELS_API_KEY, else Openverse CC0/PDM/CC-BY, else Wikimedia Commons),
 save photos/<ID>/hero.jpg, step0.jpg.. (max 1600px) and photos/<ID>/credits.json."""
 import json, os, io, pathlib, requests
@@ -38,15 +39,25 @@ def candidates(q, orient):
         except Exception as e:
             print("  !", q, e)
 
-def save(url, dest):
-    r = requests.get(url, headers=UA, timeout=40); r.raise_for_status()
-    im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((1600, 1600)); im.save(dest, "JPEG", quality=88)
+def save(url, dest, max_side=1600):
+    r = requests.get(url, headers=UA, timeout=60); r.raise_for_status()
+    im = Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((max_side, max_side)); im.save(dest, "JPEG", quality=90)
 
 for req in sorted((ROOT / "photo_requests").glob("*.json")):
     d = json.loads(req.read_text()); pid = d["id"]; out = ROOT / "photos" / pid
     if (out / "credits.json").exists(): continue
     out.mkdir(parents=True, exist_ok=True); credits = {"id": pid, "items": []}
     jobs = [("hero", d.get("hero"), "portrait")] + [(f"step{i}", q, "square") for i, q in enumerate(d.get("steps") or [])]
+    if not d.get("hero"): jobs = jobs[1:]
+    # v2 (VISUAL_STANDARD): named photo searches + direct URLs (e.g. Canva AI export links, which expire in ~12 h)
+    jobs += [(a["name"], a["query"], a.get("orient", "portrait")) for a in d.get("assets") or []]
+    for name, u in (d.get("urls") or {}).items():
+        try:
+            save(u["url"] if isinstance(u, dict) else u, out / f"{name}.jpg", 2400)
+            meta = u if isinstance(u, dict) else {}
+            credits["items"].append({"slot": name, "file": f"{name}.jpg", "source": meta.get("source", "direct URL"), "license": meta.get("license", "see request"), "author": meta.get("author", "")}); print("  + url", name)
+        except Exception as e:
+            credits["items"].append({"slot": name, "file": None, "errors": [str(e)[:160]]}); print("  - url", name, e)
     for name, q, orient in jobs:
         if not q: credits["items"].append({"slot": name, "file": None}); continue
         done = None; errs = []

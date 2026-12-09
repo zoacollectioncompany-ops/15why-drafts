@@ -68,11 +68,22 @@ Veri: en iyi Truetoon videosu Eiffel dolandırıcısı (≈1.200 izlenme); tüm 
 2. `python3 toon/episodes/<id>.py out tts` → sesler. `... out --frame <her sahneden 1–2 an ve 0.0>` → PNG'leri Read ile AÇ ve bak; düzelt. Sonra `python3 toon/episodes/<id>.py out` (render, birkaç dakika sürer; Pool(2)) → `toon/videos/<id>.mp4`.
 3. Genel iyileştirme yaptıysan (hata düzeltmesi) TH_002'ye de işle.
 
+## 5b. Görsel kalite v2 (kullanıcı 8 Aralık 2026: "3D animasyon, gerçek fotoğraf, Canva görselleri kullan, videolar daha ilgi çekici olsun") — ZORUNLU
+Depo kökündeki `VISUAL_STANDARD.md`'yi oku ve uygula; bu bölüm ile görev promptundaki "görüntü kodla çizilir / Canva üretimi yok" satırlarının yerine geçer (kişi + doğrulama + yayın kuralları aynen).
+- Kendi çizgi film renderer'ın (TH_002 tabanı) videonun omurgası ve 0. kare kaynağıdır. Render bittikten sonra en az 2 "vay" çekimi ekle (`tools/visual/`):
+  1. Hikâyenin GERÇEK tarihî fotoğrafı/tablosu (Wikimedia Commons, kamu malı ya da CC BY/BY-SA) → `motion_still.py --mode tilt3d` → "This really happened" anı (dönüm noktası ya da sonuç sahnesi). Tarihî kişiyi YZ ile üretme; yalnızca gerçek portre.
+  2. Mekânın 3D diorama görseli (Canva `generate-image`, istem: `3D Pixar-style diorama of {yer, yıl}, cinematic lighting, vertical, no text, no people faces`) → `motion_still.py --mode push --sweep --particles 30` → bağlam sahnesi.
+  3. Hikâyede çarpıcı bir rakam varsa (ör. "sold it TWICE", "$70,000") `hero3d.py` `stat_orbit`/`price_slam`.
+- Ekle: `python3 tools/visual/splice.py toon/videos/<id>.mp4 inserts.json toon/videos/<id>_v2.mp4` (sahne sınırlarında; altyazı `caption_y` 1480 = senin alt altyazı bandın; seslendirmenin o aralıktaki kelimeleri). Yayına `_v2` dosyası gider (adı `<id>.mp4` olarak değiştirilip commit edilir).
+- Açıklamaya fotoğraf kaynak satırı: `Photos: <yazar> / <kaynak> / <lisans>`. LOG `note`'una `visual_v2` + çekim listesi.
+- Canva ya da görsel indirme başarısızsa yayını durdurma: en az 1 Blender çekimiyle devam et, `note`'a `visual_v2: partial (<neden>)`.
+
 ## 6. Kalite kapısı (NANA) — geçmeyen video YÜKLENMEZ
 - 0. kare ve her sahneden kare: kanca 0. karede okunuyor, yazım/büyük-küçük harf doğru, metin kırpılmıyor, altyazı karaktere/başlığa binmiyor, bozuk çizim yok.
 - ffprobe: H.264 + AAC, 1080x1920, 30 fps, süre 28–40 sn, < 50 MB; ses -17…-15 LUFS (ffmpeg `loudnorm`/`ebur128` ile ölç); ses sessiz değil.
 - Ses/anlatım anlaşılır; İngilizce doğru; tüm rakamlar §3 kaynaklarıyla eşleşiyor.
 - Marka, logo, gerçek müzik, başka kanalın karakteri/başlığı yok.
+- Görsel v2 (VISUAL_STANDARD §7): final dosyada ≥2 vay çekimi, eklemelerin üstünde altyazı okunuyor, YZ görselinde yazı/bozukluk yok, 1,2 sn'den uzun donuk kare yok.
 - 2 düzeltme turundan sonra hâlâ geçmiyorsa: yükleme, LOG'a `failed` yaz, durumu raporla.
 
 ## 7. Yayın (kullanıcı onayı: 2 Aralık 2026 "her gün video paylaşsın, public paylaş, uygun saatlere göre planla"; 5 Aralık 2026 "günde 4 video, hepsi ayrı etkileşim saatlerinde"; 5 Aralık 2026 büyüme planı onayı: 2 orijinal + 2 varyasyon, 6 saat arayla)

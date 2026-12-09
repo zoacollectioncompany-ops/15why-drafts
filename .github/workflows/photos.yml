@@ -20,5 +20,6 @@ jobs:
       - run: |
           git config user.name "15WHY Photo Bot"
           git config user.email "photos@zoa.agency"
-          git add photos photo_requests
+          mkdir -p photos photo_requests
+          git add -A photos photo_requests
           git diff --cached --quiet || (git commit -m "Photos for pending requests" && git push)
