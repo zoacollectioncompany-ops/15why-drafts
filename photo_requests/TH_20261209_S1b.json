@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261209_S1b",
+ "assets": [
+  {
+   "name": "a",
+   "query": "Mistress Ching pirate",
+   "orient": "portrait"
+  },
+  {
+   "name": "b",
+   "query": "Cheng I Sao",
+   "orient": "portrait"
+  },
+  {
+   "name": "c",
+   "query": "Ching Shih pirate",
+   "orient": "portrait"
+  },
+  {
+   "name": "d",
+   "query": "Pacifying the South China Sea scroll",
+   "orient": "portrait"
+  },
+  {
+   "name": "e",
+   "query": "Chinese pirates junk 1800s engraving",
+   "orient": "portrait"
+  },
+  {
+   "name": "f",
+   "query": "Zheng Yi Sao pirate",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
