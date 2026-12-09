@@ -1,0 +1,27 @@
+{
+ "id": "TH_20261209_S2",
+ "assets": [
+  {
+   "name": "tower",
+   "query": "Eiffel Tower construction 1889 historic photograph",
+   "orient": "portrait"
+  },
+  {
+   "name": "oldtower",
+   "query": "Tour Eiffel exposition universelle 1889",
+   "orient": "portrait"
+  },
+  {
+   "name": "crillon",
+   "query": "Hotel de Crillon Paris",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "hero": {
+   "url": "\"https://export-download.canva.com/fabLQ/DAHdPRfabLQ/-1/0/0001-2551813918713214274.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261208%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T224901Z&X-Amz-Expires=60305&X-Amz-Signature=445979b68686a6d224c1cae58f255b01e75e7f45d1b26f8567bf983865e999e6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2015%3A34%3A06%20GMT",
+   "source": "Canva AI (generate-image) media MAHdPf5Hclc design DAHdPRfabLQ",
+   "license": "Canva content license\""
+  }
+ }
+}
