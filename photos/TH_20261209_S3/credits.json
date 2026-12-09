@@ -1,0 +1,32 @@
+{
+ "id": "TH_20261209_S3",
+ "items": [
+  {
+   "slot": "hero",
+   "file": "hero.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "truce",
+   "file": "truce.jpg",
+   "query": "Christmas truce 1914 British German troops",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Christmas_Truce_1914_IWM_Q_50719.jpg/1920px-Christmas_Truce_1914_IWM_Q_50719.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Harold Burge Robson",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "truce2",
+   "file": "truce2.jpg",
+   "query": "Christmas truce 1914",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Christmas_Truce_1914_Memorial.jpg/1920px-Christmas_Truce_1914_Memorial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "DeFacto",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_Memorial.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
