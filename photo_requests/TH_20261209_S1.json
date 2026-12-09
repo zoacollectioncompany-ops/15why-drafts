@@ -1,0 +1,37 @@
+{
+ "id": "TH_20261209_S1",
+ "assets": [
+  {
+   "name": "engraving",
+   "query": "Ching Shih pirate engraving 1836",
+   "orient": "portrait"
+  },
+  {
+   "name": "junk",
+   "query": "Chinese junk ship 19th century painting",
+   "orient": "portrait"
+  },
+  {
+   "name": "zys",
+   "query": "Zheng Yi Sao",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "c1": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ching_Shih.jpg?width=1600",
+   "source": "Wikimedia Commons",
+   "license": "Public domain (1836 engraving)"
+  },
+  "c2": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheng_I_Sao.jpg?width=1600",
+   "source": "Wikimedia Commons",
+   "license": "Public domain (1836 engraving)"
+  },
+  "c3": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zheng_Yi_Sao.jpg?width=1600",
+   "source": "Wikimedia Commons",
+   "license": "Public domain"
+  }
+ }
+}
