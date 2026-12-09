@@ -1,0 +1,7 @@
+[
+ {"start": 1.9, "end": 4.35, "clip": "shots/hero.mp4", "caption_y": 1480,
+  "caption": [[2.0, 3.3, "PARIS, 1925", "#ffd23f"], [3.3, 4.35, "VICTOR LUSTIG TOLD"]]},
+ {"start": 5.3, "end": 7.95, "clip": "shots/crillon.mp4", "caption_y": 1480,
+  "caption": [[5.3, 6.6, "SCRAP DEALERS"], [6.6, 7.95, "TEAR IT DOWN", "#ffd23f"]],
+  "source": "Real photo: Hotel de Crillon, Paris (meeting place)"}
+]
