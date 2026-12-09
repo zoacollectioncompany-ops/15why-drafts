@@ -1,0 +1,16 @@
+{
+ "id": "WHY_20261209_B3",
+ "assets": [
+  {
+   "name": "nerves",
+   "query": "Gray anatomy sciatic nerve leg",
+   "orient": "portrait"
+  },
+  {
+   "name": "neuron",
+   "query": "nerve fibers microscope",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
