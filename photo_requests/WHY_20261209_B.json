@@ -1,0 +1,22 @@
+{
+ "id": "WHY_20261209_B",
+ "assets": [
+  {
+   "name": "feet",
+   "query": "person sitting cross legged on floor bare feet",
+   "orient": "portrait"
+  },
+  {
+   "name": "legs",
+   "query": "person sitting on folded legs kneeling floor",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "hero": {
+   "url": "https://export-download.canva.com/E1OiM/DAHdQOE1OiM/-1/0/0001-2843422010911281454.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T102710Z&X-Amz-Expires=29275&X-Amz-Signature=aa04ce6e7a255c5003d158da0596e82bb16cdb7e1e49e08c9d042c0d8d12a28b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2009%20Dec%202026%2018%3A35%3A05%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
