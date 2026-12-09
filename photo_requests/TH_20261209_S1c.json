@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261209_S1c",
+ "assets": [
+  {
+   "name": "a",
+   "query": "靖海全圖",
+   "orient": "portrait"
+  },
+  {
+   "name": "b",
+   "query": "Pacifying the South China Sea",
+   "orient": "portrait"
+  },
+  {
+   "name": "c",
+   "query": "鄭一嫂",
+   "orient": "portrait"
+  },
+  {
+   "name": "d",
+   "query": "View of Canton factories painting 1800",
+   "orient": "landscape"
+  },
+  {
+   "name": "e",
+   "query": "Canton harbour Chinese export painting junks",
+   "orient": "portrait"
+  },
+  {
+   "name": "f",
+   "query": "Chinese junk Keying 1848",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
