@@ -1,0 +1,57 @@
+{
+ "id": "TH_20261209_S1c",
+ "items": [
+  {
+   "slot": "a",
+   "file": "a.jpg",
+   "query": "靖海全圖",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/ICT0024.JPG/1920px-ICT0024.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tyw.bob",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:ICT0024.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "b",
+   "file": "b.jpg",
+   "query": "Pacifying the South China Sea",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Map_of_the_Tang_Empire_and_its_Protectorates_circa_660_CE.png/1920px-Map_of_the_Tang_Empire_and_its_Protectorates_circa_660_CE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "naturalearthdata.com, offered to the Public Domain per Terms of Use",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Tang_Empire_and_its_Protectorates_circa_660_CE.png",
+   "license": "CC0"
+  },
+  {
+   "slot": "c",
+   "file": "c.jpg",
+   "query": "鄭一嫂",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg/1920px-Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "オリエント出版社",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheng-Ching_Shih_Pao_and_Shintomiza_in_SMR_Zone.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "d",
+   "file": null,
+   "query": "View of Canton factories painting 1800",
+   "errors": []
+  },
+  {
+   "slot": "e",
+   "file": null,
+   "query": "Canton harbour Chinese export painting junks",
+   "errors": []
+  },
+  {
+   "slot": "f",
+   "file": "f.jpg",
+   "query": "Chinese junk Keying 1848",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/The_Chinese_Junk%2C_Keying_%28Capt._Kellett%29.jpg/1280px-The_Chinese_Junk%2C_Keying_%28Capt._Kellett%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "AnonymousUnknown author",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Chinese_Junk,_Keying_(Capt._Kellett).jpg",
+   "license": "Public domain"
+  }
+ ]
+}
