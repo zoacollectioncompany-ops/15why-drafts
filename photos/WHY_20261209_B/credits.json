@@ -1,0 +1,24 @@
+{
+ "id": "WHY_20261209_B",
+ "items": [
+  {
+   "slot": "hero",
+   "file": "hero.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "feet",
+   "file": null,
+   "query": "person sitting cross legged on floor bare feet",
+   "errors": []
+  },
+  {
+   "slot": "legs",
+   "file": null,
+   "query": "person sitting on folded legs kneeling floor",
+   "errors": []
+  }
+ ]
+}
