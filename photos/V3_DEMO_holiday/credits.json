@@ -1,0 +1,47 @@
+{
+ "id": "V3_DEMO_holiday",
+ "items": [
+  {
+   "slot": "hook",
+   "file": "hook.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "room",
+   "file": "room.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "bulbs",
+   "file": "bulbs.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "filament",
+   "file": "filament.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "led",
+   "file": "led.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "house",
+   "file": "house.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  }
+ ]
+}
