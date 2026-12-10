@@ -81,6 +81,79 @@ def caption(frame, word):
     d.text((W / 2, H * 0.70), w, font=f, fill=(255, 255, 255), anchor="mm", stroke_width=11, stroke_fill=(10, 8, 14))
     return frame
 
+VOENV = None
+def vo_level(t):
+    i = int(t * 50)
+    return float(VOENV[i]) if VOENV is not None and 0 <= i < len(VOENV) else 0.0
+
+def is_key(ep, word):
+    w = word.strip(".,:;!?\"'").lower()
+    return any(ch.isdigit() for ch in w) or w in {k.lower() for k in getattr(ep, "KEYS", [])}
+
+_CAP = {}
+def cap_img(text, key):
+    """caption sprite: bold white (keywords yellow, bigger) + thick dark outline + soft drop shadow."""
+    k = (text, key)
+    if k in _CAP: return _CAP[k]
+    size = 132 if key else 112
+    f = ImageFont.truetype(CAP_FONT, size)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    while tmp.textlength(text, font=f) > W * 0.84 and size > 60:
+        size -= 6; f = ImageFont.truetype(CAP_FONT, size)
+    tw = int(tmp.textlength(text, font=f)) + 80; th = size + 90
+    im = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    sh = Image.new("RGBA", (tw, th), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((tw / 2, th / 2 + 10), text, font=f, fill=(0, 0, 0, 150), anchor="mm", stroke_width=14, stroke_fill=(0, 0, 0, 150))
+    from PIL import ImageFilter
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(7)))
+    fill = (255, 214, 64) if key else (255, 255, 255)
+    d.text((tw / 2, th / 2), text, font=f, fill=fill, anchor="mm", stroke_width=13, stroke_fill=(16, 12, 22))
+    _CAP[k] = im; return im
+
+def back_ease(x):
+    x = min(1.0, max(0.0, x)); c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+
+def caption2(frame, word, age, key=False, idx=0):
+    text = word.strip(",:;\"")
+    im = cap_img(text, key)
+    sc = 0.55 + 0.45 * back_ease(age / 0.13)          # pop in with a small overshoot
+    rot = ((idx % 2) * 2 - 1) * (3.0 if key else 0.0)
+    w, h = max(1, int(im.width * sc)), max(1, int(im.height * sc))
+    spr = im.resize((w, h), Image.BILINEAR)
+    if rot: spr = spr.rotate(rot, resample=Image.BICUBIC, expand=True)
+    frame.alpha_composite(spr, (int(W / 2 - spr.width / 2), int(H * 0.70 - spr.height / 2)))
+
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+_EMO = {}
+def emoji_img(ch):
+    if ch not in _EMO:
+        f = ImageFont.truetype(EMOJI_FONT, 109); im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((80, 80), ch, font=f, embedded_color=True, anchor="mm")
+        _EMO[ch] = im.crop(im.getbbox())
+    return _EMO[ch]
+
+def icon_fx(frame, ic, t):
+    """icon pop next to the caption (default: left/right edge at caption height, never over faces): (t0, emoji, dur, x, y) -> bounce in with a ray burst, gentle bob/wiggle, fade out."""
+    t0, ch, dur = ic[0], ic[1], ic[2] if len(ic) > 2 else 1.4
+    x = (ic[3] if len(ic) > 3 else 0.5) * W; y = (ic[4] if len(ic) > 4 else 0.585) * H
+    age = t - t0
+    if age < 0 or age > dur: return
+    a = min(1.0, (dur - age) / 0.2)
+    sc = back_ease(age / 0.22) * (1 + 0.03 * math.sin(age * 7))
+    size = int(165 * sc)
+    if size < 4: return
+    em = emoji_img(ch); em = em.resize((size, int(size * em.height / em.width)), Image.LANCZOS)
+    em = em.rotate(8 * math.sin(age * 5), resample=Image.BICUBIC, expand=True)
+    if age < 0.45:                                     # ray burst behind the icon
+        d = ImageDraw.Draw(frame); k = age / 0.45
+        for r in range(10):
+            ang = r * math.pi / 5 + 0.3
+            r0 = 120 + 160 * k; r1 = r0 + 70 * (1 - k)
+            col = (255, 226, 90, int(255 * (1 - k))) if r % 2 == 0 else (255, 255, 255, int(230 * (1 - k)))
+            d.line([(x + r0 * math.cos(ang), y + r0 * math.sin(ang)), (x + r1 * math.cos(ang), y + r1 * math.sin(ang))], fill=col, width=12)
+    if a < 1:
+        al = em.split()[3].point(lambda v: int(v * a)); em.putalpha(al)
+    frame.alpha_composite(em, (int(x - em.width / 2), int(y - em.height / 2 - 18 * math.sin(age * 3))))
+
 def load_ep(path):
     spec = importlib.util.spec_from_file_location("ep", path); ep = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(ep); return ep
@@ -107,14 +180,21 @@ def render_frame(args):
     for c in chars:
         if t < c.get("t0", -1) or t > c.get("t1", 1e9): continue
         x = c["x"]; walking = 0.0
+        if c.get("walk") and t < c["walk"][0][0]: x = c["walk"][0][2]   # waits off-frame until its walk-in starts
         for (a, b, xa, xb) in c.get("walk", []):
             if t >= a: x = xa + (xb - xa) * min(1, (t - a) / (b - a))
             if a <= t < b: walking = (t - a) * 2.2
-        pose = step_val(c.get("poses", []), t, "idle")
+        pose, prev, tch = "idle", None, -9
+        for tt, ps in c.get("poses", []):
+            if t >= tt and ps != pose: prev, pose, tch = pose, ps, tt
+        kb = smoother((t - tch) / c.get("blend", 0.33))   # pose change eases over ~8 frames (no limb jumps)
         prop = step_val(c.get("prop", []), t, None)
-        talk = 1.0 if any(a <= t < b for a, b in c.get("talk", [])) else 0.0
-        card = tc.draw(c["style"], pose, t, S["light"], talk, c.get("seed", 0), prop, walking, c.get("dir", 1))
-        card = tc.lit(card, S["light"], S.get("key", (255, 240, 220)), ambient=S.get("amb", (0.8, 0.82, 0.92)))
+        talk = vo_level(t) if any(a <= t < b for a, b in c.get("talk", [])) else 0.0   # mouth follows the real VO loudness
+        card = tc.draw(c["style"], pose, t, S["light"], talk, c.get("seed", 0), prop, walking, c.get("dir", 1), prev, kb)
+        if getattr(ep, "LOOK", "3d") == "3d":
+            card = tc.shade3d(card, S["light"], S.get("key", (255, 240, 220)), S.get("amb", (0.8, 0.82, 0.92)))
+        else:
+            card = tc.lit(card, S["light"], S.get("key", (255, 240, 220)), ambient=S.get("amb", (0.8, 0.82, 0.92)))
         ph = c["h"] * ih * s                       # card height on screen
         sc = ph / tc.H_PX
         cw, chh = int(tc.W_PX * sc), int(tc.H_PX * sc)
@@ -126,10 +206,15 @@ def render_frame(args):
             frame.alpha_composite(shd, (int(fx - shd.width / 2), int(fy - shd.height + 6 * sc)))
         card = card.resize((cw, chh), Image.LANCZOS)
         frame.alpha_composite(card, (int(fx - cw / 2), int(fy - chh + 30 * sc)))
-    word = None
-    for w in ep.WORDS_LIST:
-        if w["s"] - 0.04 <= t < w["e"] + 0.02: word = w["w"]
-    frame = caption(frame.convert("RGB"), word)
+    cur = None
+    for i, w in enumerate(ep.WORDS_LIST):
+        if w["s"] - 0.04 <= t < w["e"] + 0.02: cur = (i, w)
+    for ic in getattr(ep, "ICONS", []):
+        icon_fx(frame, ic, t)
+    if cur:
+        i, w = cur
+        caption2(frame, w["w"], t - (w["s"] - 0.04), key=is_key(ep, w["w"]), idx=i)
+    frame = frame.convert("RGB")
     frame.save(f"{outdir}/f{fi:05d}.png", compress_level=1)
     return fi
 
@@ -137,6 +222,14 @@ def init(path):
     global EP
     EP = load_ep(path)
     EP.WORDS_LIST = json.load(open(EP.WORDS))["words"]
+    global VOENV
+    try:   # VO loudness envelope at 50 Hz, 0..1, for the mouths
+        import soundfile as sf
+        a, sr = sf.read(EP.VO); a = a if a.ndim == 1 else a.mean(axis=1); hop = sr // 50
+        rms = np.sqrt(np.convolve(a ** 2, np.ones(hop) / hop, "same"))[::hop]
+        VOENV = np.clip(rms / (np.percentile(rms[rms > 1e-4], 95) + 1e-9), 0, 1)
+    except Exception as e:
+        print("no VO envelope:", e)
 
 def main():
     a = sys.argv[1:]; epf, out = a[0], a[1]

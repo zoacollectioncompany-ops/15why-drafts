@@ -1,4 +1,5 @@
-"""Test short (10 Dec 2026): "The Man Who Shipped Ice to the Tropics" - Frederic Tudor, 1806 (never named on screen).
+"""Test short v2 (10 Dec 2026: bigger 3D-look characters, word-synced poses, walk-ins, icons, richer captions)
+v1 =: "The Man Who Shipped Ice to the Tropics" - Frederic Tudor, 1806 (never named on screen).
 Run from the repo root:  python3 tools/cartoon/toonshort.py tools/cartoon/examples/ice_king.py OUT.mp4
 Needs: photos/CS_TEST_ice-king/*.jpg (Canva plates), WORK/vo.wav + WORK/timing.json (Kokoro am_michael 1.27, see make_vo.py)."""
 import json, math, os
@@ -67,64 +68,81 @@ def diary(t):
         d.text((x, y + i * 2.5 % 7), w, font=f, fill=col); x += tw
     _DIARY[n] = im; return im
 
+
+LOOK = "3d"
+WL = TL["words"]
+def W(word, line, n=0, lead=0.1):
+    """start time of the n-th `word` in VO line `line`, minus a small lead (poses land 2-4 f before the word)."""
+    hits = [w for w in WL if w["line"] == line and w["w"].strip(".,:;?!\"'").lower() == word.strip(".,:;?!\"'").lower()]
+    return hits[n]["s"] - lead
+KEYS = ["ice", "laughed", "joke", "cold", "dripping", "blankets", "melted", "prison", "stranger", "sawdust", "free",
+        "chilled", "warm", "India", "solid", "diary", "again", "Caribbean", "Boston", "thousands"]
+ICONS = [  # (t0, emoji, dur, x, y)
+    (W("ice", 0), "\U0001F9CA", 1.3, .89, .70), (W("laughed.", 1, lead=0.05), "\U0001F602", 1.3, .11, .70),
+    (W("cold", 3), "\U0001F975", 1.4, .89, .70), (W("dripping.", 4), "\U0001F4A7", 1.2, .11, .70),
+    (W("melted", 6), "\U0001FAE0", 1.1, .89, .70), (W("thousands,", 7), "\U0001F4B8", 1.3, .11, .70),
+    (W("prison.", 7), "⛓️", 1.2, .89, .70), (W("sawdust,", 9), "\U0001FAB5", 1.3, .11, .70),
+    (W("free,", 10), "\U0001F381", 1.3, .89, .70), (W("chilled", 11), "\U0001F379", 1.4, .11, .70),
+    (W("India,", 12), "\U0001F5FA\uFE0F", 1.4, .89, .70), (W("diary.", 14), "\U0001F4D3", 1.3, .11, .70),
+    (W("warm", 15), "\U0001F525", 1.2, .89, .70)]
+
 def C(style, x, y, h, **k): d = dict(style=style, x=x, y=y, h=h); d.update(k); return d
 
 SHOTS = [
- # 1. hook: he loads the ship with ice; Boston laughs (one continuous camera: MS hero -> ice + ship -> pull out WS -> push to reader)
+ # 1. hook: he carries ice to the ship (MS) -> ice stack + ship -> WS as Boston laughs
  dict(t0=0, t1=L[2][0] + 2.0, set="boston",
-      cam=[(0, .47, .66, .56), (1.6, .50, .63, .52), (2.0, .50, .63, .52), (3.8, .62, .58, .56), (4.3, .62, .58, .56),
-           (6.0, .52, .64, .78), (L[2][0] + 2.0, .48, .66, .72)],
-      chars=[C("hero", .50, .83, .26, poses=[(0, "carry")], prop=[(0, "ice")], seed=1),
-             C("townA", .22, .92, .27, t0=4.2, poses=[(0, "laugh"), (6.2, "give")], prop=[(6.2, "paper")], seed=2),
-             C("townB", .78, .95, .26, t0=4.2, poses=[(0, "laugh")], seed=3),
-             C("townC", .93, .80, .2, t0=4.2, poses=[(0, "laugh")], seed=4)]),
+      cam=[(0, .46, .64, .58), (1.6, .50, .61, .54), (2.0, .50, .61, .54), (3.8, .62, .57, .58), (W("all", 1), .62, .57, .58),
+           (6.0, .52, .63, .72), (L[2][0] + 2.0, .48, .64, .68)],
+      chars=[C("hero", .47, .86, .36, poses=[(0, "carry")], prop=[(0, "ice")], seed=1, talk=[]),
+             C("townA", .16, .97, .36, walk=[(0, 2.6, -.25, .17)], poses=[(0, "idle"), (W("laughed.", 1, lead=0.15), "laugh"), (W("printed:", 2), "give")], prop=[(W("printed:", 2), "paper")], seed=2),
+             C("townB", .82, .99, .35, walk=[(1.2, 3.6, 1.25, .82)], poses=[(0, "idle"), (W("laughed.", 1, lead=0.1), "laugh")], seed=3, dir=-1),
+             C("townC", .95, .84, .28, poses=[(0, "idle"), (W("laughed.", 1), "laugh")], seed=4, dir=-1)]),
  # 2. INSERT newspaper (readable), slow push
  dict(t0=L[2][0] + 2.0, t1=L[3][0] - 0.05, set="boston", insert=newspaper,
       cam=[(L[2][0] + 2.0, .5, .42, .92), (L[3][0], .5, .40, .80)]),
- # 3. "You see," 1806, tropical island, no cold drink: town establishing -> islanders sweating
+ # 3. "You see," 1806, tropical island, nobody had a cold drink: town -> two hot islanders (big)
  dict(t0=L[3][0] - 0.05, t1=L[4][0] - 0.05, set="tropic",
-      cam=[(L[3][0], .62, .32, .62), (L[3][0] + 0.7, .62, .33, .62), (L[3][0] + 3.3, .52, .60, .62), (L[4][0], .52, .61, .58)],
-      chars=[C("islandA", .32, .78, .2, poses=[(0, "talk"), (13.6, "shrug")], seed=5),
-             C("islandB", .70, .80, .21, poses=[(0, "idle"), (13.8, "sad")], seed=6)]),
- # 4. three weeks later the ship arrives dripping -> buyers, he says wrap it in blankets -> it melted anyway
+      cam=[(L[3][0], .62, .34, .62), (L[3][0] + 0.7, .62, .35, .62), (L[3][0] + 3.0, .52, .62, .60), (L[4][0], .52, .63, .56)],
+      chars=[C("islandA", .32, .86, .34, poses=[(0, "talk"), (W("nobody", 3), "shrug")], seed=5),
+             C("islandB", .72, .88, .35, poses=[(0, "idle"), (W("cold", 3), "sad")], seed=6, dir=-1)]),
+ # 4. ship arrives dripping -> he hands ice, says wrap it in blankets -> it melted anyway
  dict(t0=L[4][0] - 0.05, t1=L[7][0] - 0.05, set="tropic",
-      cam=[(L[4][0], .34, .42, .50), (L[4][0] + 0.3, .34, .42, .50), (L[4][0] + 2.15, .45, .68, .52), (L[5][0], .45, .69, .52),
-           (L[5][0] + 1.6, .50, .74, .62), (L[5][0] + 2.6, .50, .74, .62), (L[5][0] + 3.8, .54, .73, .56), (L[6][0] - 0.3, .54, .73, .56),
-           (L[6][0] + 0.7, .47, .78, .50), (L[7][0], .47, .78, .49)],
-      chars=[C("hero", .66, .88, .3, t0=L[5][0] - 0.2, poses=[(0, "give"), (L[5][0] + 2.0, "point"), (L[6][0], "sad")], prop=[(0, "ice"), (L[5][0] + 2.0, None)],
-               talk=[(L[5][0] + 2.0, L[5][1])], dir=-1, seed=1),
-             C("islandA", .27, .9, .27, t0=L[5][0] - 0.2, poses=[(0, "idle"), (L[5][0] + 2.6, "shrug"), (L[6][0], "shock")], seed=5),
-             C("islandB", .45, .95, .29, t0=L[5][0] - 0.2, poses=[(0, "shock"), (L[5][0] + 1.6, "idle"), (L[6][0], "shrug")], seed=6)]),
- # 5. night: he lost thousands, debtors' prison (push in) -> "Anyone else would have quit. He did something stranger." (to MCU)
+      cam=[(L[4][0] - 0.05, .36, .46, .52), (L[4][0] + 2.2, .47, .69, .56), (L[5][0], .47, .70, .56),
+           (L[5][0] + 1.6, .50, .72, .62), (W("blankets.", 5, lead=0.9), .50, .72, .62), (W("blankets.", 5, lead=-0.2), .53, .72, .58), (L[6][0] - 0.3, .53, .72, .58),
+           (L[6][0] + 0.7, .48, .76, .54), (L[7][0], .48, .76, .53)],
+      chars=[C("hero", .70, .93, .40, walk=[(L[4][0] + 0.8, L[5][0] + 0.3, 1.2, .70)], poses=[(0, "carry"), (W("buyers", 5), "give"), (W("take", 5), "talk"), (W("wrap", 5), "point"), (W("melted", 6), "sad")],
+               prop=[(0, "ice"), (W("take", 5), None)], talk=[(W("told", 5), L[5][1])], dir=-1, seed=1),
+             C("islandA", .22, .95, .36, poses=[(0, "idle"), (W("ice", 5), "shock"), (W("blankets.", 5), "shrug"), (W("melted", 6), "shock")], prop=[(W("take", 5), "ice")], seed=5),
+             C("islandB", .44, .99, .37, poses=[(0, "idle"), (W("house,", 5), "shrug"), (W("melted", 6), "sad")], seed=6)]),
+ # 5. night: debtors' prison (push in) -> "He did something stranger." (MCU)
  dict(t0=L[7][0] - 0.05, t1=L[9][0] - 0.05, set="prison",
-      cam=[(L[7][0], .50, .55, .92), (L[7][0] + 2.75, .52, .66, .60), (L[8][0] + 0.2, .52, .66, .60),
-           (L[8][0] + 1.8, .52, .63, .46), (L[9][0], .52, .63, .45)],
-      chars=[C("hero", .52, .84, .3, poses=[(0, "sad"), (L[8][0] + 1.3, "shock"), (L[8][0] + 1.8, "point")], talk=[], seed=1)]),
- # 6. sawdust from the lumber mill (crop avoids the plate's top/bottom) -> INSERT crate of ice in sawdust
+      cam=[(L[7][0], .50, .58, .80), (L[7][0] + 2.75, .52, .66, .58), (L[8][0] - 0.1, .52, .66, .58),
+           (W("stranger.", 8, lead=0.2), .52, .63, .47), (L[9][0], .52, .63, .46)],
+      chars=[C("hero", .52, .86, .40, poses=[(0, "sad"), (W("quit.", 8), "idle"), (W("something", 8), "shock"), (W("stranger.", 8), "point")], seed=1)]),
+ # 6. sawdust from the lumber mill -> crate of ice in sawdust
  dict(t0=L[9][0] - 0.05, t1=L[10][0] - 0.05, set="mill",
-      cam=[(L[9][0], .55, .60, .56), (L[9][0] + 1.95, .47, .68, .44), (L[10][0], .46, .69, .42)],
-      chars=[C("hero", .72, .82, .27, poses=[(0, "proud")], prop=[(0, "ice")], dir=-1, seed=1)]),
- # 7. bars: he walks in, gives the bartender free ice -> chilled drinks, same price
+      cam=[(L[9][0], .55, .60, .56), (L[10][0] - 0.4, .50, .62, .46), (L[10][0], .50, .62, .455)],
+      chars=[C("hero", .68, .86, .36, poses=[(0, "carry"), (W("sawdust,", 9), "proud")], prop=[(0, "ice")], dir=-1, seed=1)]),
+ # 7. bars: he walks in, gives the bartender free ice -> chilled drinks, same price as warm ones
  dict(t0=L[10][0] - 0.05, t1=L[12][0] - 0.05, set="tavern",
-      cam=[(L[10][0], .50, .62, .80), (L[10][0] + 1.75, .50, .68, .66), (L[10][0] + 2.7, .50, .68, .65),
-           (L[11][0] + 0.25, .42, .70, .48), (L[11][0] + 1.25, .42, .70, .47), (L[11][0] + 3.05, .50, .70, .60), (L[12][0], .50, .70, .59)],
-      chars=[C("hero", .28, 1.0, .32, walk=[(L[10][0], L[10][0] + 1.6, -.10, .30)], poses=[(0, "carry"), (L[10][0] + 1.9, "give")],
-               prop=[(0, "ice"), (L[10][0] + 2.6, None)], talk=[(L[10][0] + 2.2, L[10][1])], seed=1, t1=L[11][0] + 0.15),
-             C("hero", .22, 1.0, .32, t0=L[11][0] + 1.5, poses=[(0, "proud")], seed=1),
-             C("bartender", .72, 1.0, .33, poses=[(0, "idle"), (L[10][0] + 2.6, "carry"), (L[11][0], "give")], prop=[(L[10][0] + 2.6, "ice"), (L[11][0], "glass")], dir=-1, seed=7),
-             C("drinker", .50, 1.02, .31, t0=L[11][0] + 1.6, poses=[(0, "drink")], prop=[(0, "glass")], seed=8)]),
- # 8. years later: 16,000 miles to India (on the ship -> out-reveal of the whole ocean)
+      cam=[(L[10][0], .50, .64, .74), (L[10][0] + 1.75, .50, .69, .64), (W("free,", 10), .50, .69, .62),
+           (W("chilled", 11, lead=0.6), .44, .71, .52), (W("same", 11), .44, .71, .51), (L[12][0], .50, .71, .58)],
+      chars=[C("hero", .25, 1.08, .47, walk=[(L[10][0], L[10][0] + 1.6, -.18, .25)], poses=[(0, "carry"), (W("gave", 10), "give"), (W("taught", 11), "proud")],
+               prop=[(0, "ice"), (W("free,", 10), None)], talk=[], seed=1),
+             C("bartender", .76, 1.08, .48, poses=[(0, "idle"), (W("free,", 10), "carry"), (W("mix", 11), "give")], prop=[(W("free,", 10), "ice"), (W("mix", 11), "glass")], dir=-1, seed=7),
+             C("drinker", .52, 1.10, .44, walk=[(W("chilled", 11, lead=0.4), W("same", 11), 1.25, .52)], poses=[(0, "idle"), (W("price", 11), "drink")], prop=[(W("price", 11), "glass")], seed=8, dir=-1)]),
+ # 8. years later: 16,000 miles to India (on the ship -> out-reveal of the ocean)
  dict(t0=L[12][0] - 0.05, t1=L[13][0] - 0.05, set="sea",
       cam=[(L[12][0], .58, .74, .50), (L[12][0] + 0.4, .58, .74, .50), (L[12][0] + 3.9, .52, .55, .95), (L[13][0], .51, .54, .97)]),
- # 9. "So why give it away?"
+ # 9. "So why give it away?" - drinkers happy, he shrugs at the camera
  dict(t0=L[13][0] - 0.05, t1=L[14][0] - 0.05, set="tavern",
-      cam=[(L[13][0], .52, .72, .66), (L[14][0], .52, .72, .60)],
-      chars=[C("drinker", .36, 1.02, .33, poses=[(0, "drink")], prop=[(0, "glass")], seed=8),
-             C("islandA", .68, 1.02, .31, poses=[(0, "drink")], prop=[(0, "glass")], seed=9)]),
+      cam=[(L[13][0], .52, .72, .62), (L[14][0], .52, .72, .58)],
+      chars=[C("drinker", .30, 1.08, .46, poses=[(0, "drink")], prop=[(0, "glass")], seed=8),
+             C("hero", .72, 1.08, .48, poses=[(0, "shrug")], seed=1, dir=-1)]),
  # 10. "You see, he wrote the plan in his diary."
  dict(t0=L[14][0] - 0.05, t1=L[15][0] - 0.05, set="study",
-      cam=[(L[14][0], .40, .62, .70), (L[15][0], .55, .64, .55)],
-      chars=[C("hero", .22, 1.0, .46, poses=[(0, "write")], prop=[(0, "quill")], seed=1)]),
+      cam=[(L[14][0], .42, .64, .66), (L[15][0], .55, .65, .56)],
+      chars=[C("hero", .25, 1.02, .50, poses=[(0, "idle"), (W("wrote", 14), "write")], prop=[(W("wrote", 14), "quill")], seed=1)]),
  # 11. INSERT diary: the plan, inked word by word; last word "again." then a moving hold
  dict(t0=L[15][0] - 0.05, t1=END + 1, set="study", insert=diary,
       cam=[(L[15][0], .5, .46, .98), (L[15][1], .5, .42, .84), (END, .5, .42, .835)]),

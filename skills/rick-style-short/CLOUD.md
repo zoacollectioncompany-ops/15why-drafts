@@ -24,3 +24,17 @@ python3 tools/cartoon/toonshort.py EPISODE.py OUT.mp4
 ```
 Worked example: `tools/cartoon/examples/ice_king.py` (test short, 10 Dec 2026, not published).
 Daily task prompts are NOT switched to this style yet (MM story test until 17 Dec, visual v3 A/B 11-24 Dec).
+
+## v2 rules (user feedback on the first test, 10 Dec 2026) — ALWAYS
+1. **Characters big against the world:** the subject fills 40-60 % of frame height in MS shots (card `h` ≈ 0.36-0.50 of the plate,
+   camera `h` ≈ 0.55-0.65). In plates with huge foreground props (bar glasses) make cards bigger and let the legs leave the frame.
+2. **3D look:** `LOOK = "3d"` (default) inflates every card into rounded vinyl-toy volumes lit by the set's key light
+   (`toonchar.shade3d`: Lambert + tinted sheen + rim + edge occlusion), thinner ink, thicker tube limbs.
+3. **No popping:** a character never appears or vanishes mid-shot. Either it is there from the cut, or it walks in from off-frame
+   (`walk=[(t0, t1, x_off, x)]`; it waits off-frame until t0).
+4. **Sync:** key every pose to a word with `W("word", line)` (lands ~0.1 s before it); pose changes blend over ~8 frames on an arc;
+   mouths follow the real VO loudness (`talk=[(t0, t1)]` windows).
+5. **Captions + icons:** one word, pops in with overshoot, white with thick outline + soft shadow, keywords (`KEYS`, numbers) bigger
+   and yellow, tilted ±3°. `ICONS = [(t, emoji, dur, x, y)]` pop with a ray burst beside the caption (x .11/.89, y .70) — never over faces.
+   One icon per 3-5 s, on the keyword it illustrates.
+6. Camera gate: fix every `CAMERA TOO FAST` line before rendering.

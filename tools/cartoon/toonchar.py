@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 H_PX = 900            # drawing height in px (feet to hat top area)
 W_PX = 720
-INK = (27, 22, 34, 255)
+INK = (30, 25, 36, 255)
 
 def _rng(seed): return random.Random(seed)
 
@@ -68,29 +68,38 @@ def mouth_shape(talk, t, pose, seed):
     if pose == "laugh": return "laugh"
     if pose in ("shock",): return "o"
     if pose in ("sad",): return "frown"
-    if talk > 0:
-        k = int(t * 12) % 4                 # changes on 2s at 24 fps
-        return ["open", "mid", "closed", "wide"][(k + seed) % 4]
+    if talk > 0.08:                     # talk = VO loudness 0..1 at this frame; shape changes on 2s
+        k = int(t * 12) % 2
+        if talk > 0.55: return ["open", "wide"][k]
+        if talk > 0.25: return ["mid", "open"][k]
+        return ["closed", "mid"][k]
     return "smile" if pose in ("give", "drink", "proud", "point") else "flat"
 
-def draw(style, pose="idle", t=0.0, light_deg=-35, talk=0.0, seed=0, prop=None, walk=0.0, face_dir=1):
+def draw(style, pose="idle", t=0.0, light_deg=-35, talk=0.0, seed=0, prop=None, walk=0.0, face_dir=1, prev_pose=None, k=1.0):
+    """prev_pose/k: blend from the previous pose (k 0->1, eased by the caller) so limbs never jump."""
     S = STYLES[style]; img = Image.new("RGBA", (W_PX, H_PX), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     sc = S["size"]; cx = W_PX / 2; ground = H_PX - 30
     # moving-hold layer: breath + sway (two incommensurate sines)
     br = 1 + 0.015 * math.sin(t * 2 * math.pi / 2.7 + seed)
     sway = 6 * math.sin(t * 2 * math.pi / 4.1 + seed * 1.7)
-    bob = 0
-    lean = 0
-    if pose == "laugh":
-        bob = 14 * abs(math.sin(t * 9 + seed)); lean = -0.5 + 0.15 * math.sin(t * 9 + seed)
-    if pose == "sad": lean = 0.35
-    if pose == "shock": bob = -10
+    def body_of(p):
+        b, l = 0, 0
+        if p == "laugh": b = 14 * abs(math.sin(t * 9 + seed)); l = -0.5 + 0.15 * math.sin(t * 9 + seed)
+        if p == "sad": l = 0.35
+        if p == "shock": b = -10
+        if p == "proud": l = -0.15
+        return b, l
+    b1, l1 = body_of(pose)
+    if prev_pose is not None and k < 1:
+        b0, l0 = body_of(prev_pose); bob = b0 + (b1 - b0) * k; lean = l0 + (l1 - l0) * k
+    else:
+        bob, lean = b1, l1
     if walk: bob = 10 * abs(math.sin(walk * math.pi))
     body_h = 330 * sc * br; body_w = 250 * sc * S["wide"]
     hip_y = ground - 210 * sc; top = hip_y - body_h + 40 - bob; bot = hip_y + 40 - bob
     bx = cx + sway
     # legs (behind body)
-    lw = int(17 * sc + 3)
+    lw = int(24 * sc + 3)
     for side in (-1, 1):
         hipx = bx + side * body_w * 0.18
         ph = walk * math.pi + (0 if side < 0 else math.pi)
@@ -101,7 +110,7 @@ def draw(style, pose="idle", t=0.0, light_deg=-35, talk=0.0, seed=0, prop=None, 
         d.ellipse([fx - 30 * sc + side * 10, fy - 14, fx + 30 * sc + side * 10, fy + 10], fill=INK)
     # body
     bp = bean(bx, top, bot, body_w, seed + 3, lean=lean)
-    d.polygon(bp, fill=S["body"] + (255,), outline=INK, width=int(9 * sc + 2))
+    d.polygon(bp, fill=S["body"] + (255,), outline=INK, width=int(5 * sc + 2))
     if S.get("apron"):
         ap = bean(bx, top + body_h * 0.42, bot - 8, body_w * 0.62, seed + 9)
         d.polygon(ap, fill=S["accent"] + (255,), outline=INK, width=5)
@@ -111,22 +120,27 @@ def draw(style, pose="idle", t=0.0, light_deg=-35, talk=0.0, seed=0, prop=None, 
             yy = top + 100 + k * 55
             d.ellipse([bx - 6 + lean * 20, yy - 6, bx + 6 + lean * 20, yy + 6], fill=INK)
     # arms (from shoulders)
-    aw = int(15 * sc + 3)
+    aw = int(21 * sc + 3)
     shL = (bx - body_w * 0.36 + lean * 40, top + 70); shR = (bx + body_w * 0.36 + lean * 40, top + 70)
     L = 115 * sc
     hands = arm_targets(pose, t, shL, shR, L, seed, bx, top, bot, body_w, face_dir)
+    if prev_pose is not None and k < 1:
+        h0 = arm_targets(prev_pose, t, shL, shR, L, seed, bx, top, bot, body_w, face_dir)
+        # arc, not a straight line: lift the mid-way point a little (principle 1.6)
+        arc = math.sin(math.pi * k) * 0.12 * L
+        hands = [(a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k - arc) for a, b in zip(h0, hands)]
     for sh, hd, b in ((shL, hands[0], 1), (shR, hands[1], -1)):
         el = ik(sh, hd, L, L, bend=b)
         limb(d, sh, el, hd, aw)
         d.ellipse([hd[0] - 15 * sc, hd[1] - 15 * sc, hd[0] + 15 * sc, hd[1] + 15 * sc], fill=(255, 255, 255, 255), outline=INK, width=5)
     # prop in right hand (carry = held in both hands in front of the body; drink = drawn after the head)
-    if prop and pose == "carry": draw_prop(d, prop, ((hands[0][0] + hands[1][0]) / 2, hands[0][1] + 10), sc * 1.3, t)
+    if prop and pose == "carry": draw_prop(d, prop, ((hands[0][0] + hands[1][0]) / 2, hands[0][1] + 10), sc * 1.9, t)
     elif prop and pose != "drink": draw_prop(d, prop, hands[1], sc, t)
     # head (white, wonky, overlapping body top)
     hr = 108 * sc; hx = bx + lean * 70 + 4 * math.sin(t * 1.3 + seed); hy = top - hr * 0.55
     if pose == "laugh": hy += 6 * math.sin(t * 9 + seed)
     hp = blob(hx, hy, hr * 0.92, hr * 1.04, seed + 11, wob=0.05)
-    d.polygon(hp, fill=(250, 248, 244, 255), outline=INK, width=int(8 * sc + 2))
+    d.polygon(hp, fill=(250, 248, 244, 255), outline=INK, width=int(5 * sc + 2))
     # shade crescent (cool) on the side away from the light
     lx = math.cos(math.radians(light_deg))
     cres = blob(hx - lx * hr * 0.55, hy + hr * 0.12, hr * 0.32, hr * 0.8, seed + 12, wob=0.03)
@@ -231,10 +245,11 @@ def hat(d, kind, col, hx, hy, hr, sc, seed):
         d.ellipse([hx + hr * 0.4, top - hr * 0.35, hx + hr * 0.8, top + 5], fill=c, outline=INK, width=5)
 
 def draw_prop(d, prop, hand, sc, t):
-    x, y = hand
+    x, y = hand; q = max(1.0, sc)
     if prop == "ice":
-        d.polygon([(x - 70, y - 60), (x + 60, y - 70), (x + 70, y + 30), (x - 60, y + 40)], fill=(190, 230, 250, 255), outline=INK, width=7)
-        d.line([(x - 40, y - 40), (x + 20, y - 46)], fill=(255, 255, 255, 255), width=8)
+        d.polygon([(x - 70 * q, y - 60 * q), (x + 60 * q, y - 70 * q), (x + 70 * q, y + 30 * q), (x - 60 * q, y + 40 * q)], fill=(190, 230, 250, 255), outline=INK, width=6)
+        d.polygon([(x - 70 * q, y - 60 * q), (x + 60 * q, y - 70 * q), (x + 40 * q, y - 95 * q), (x - 85 * q, y - 82 * q)], fill=(225, 245, 255, 255), outline=INK, width=6)
+        d.line([(x - 40 * q, y - 40 * q), (x + 20 * q, y - 46 * q)], fill=(255, 255, 255, 255), width=8)
     elif prop == "glass":
         d.polygon([(x - 26, y - 70), (x + 26, y - 70), (x + 20, y + 10), (x - 20, y + 10)], fill=(240, 180, 90, 230), outline=INK, width=6)
         d.rectangle([x - 16, y - 60, x + 2, y - 44], fill=(220, 245, 255, 255), outline=INK, width=3)
@@ -270,3 +285,43 @@ def shadow(img, light_deg, color=(70, 50, 120), opacity=0.45, flat=0.22):
     canvas = Image.new("RGBA", (w + 2 * pad, nh), (0, 0, 0, 0)); canvas.paste(sh, (pad, 0))
     canvas = canvas.transform(canvas.size, Image.AFFINE, (1, shear, -shear * nh, 0, 1, 0), Image.BILINEAR)
     return canvas.filter(ImageFilter.GaussianBlur(3)), pad
+
+# ---------------------------------------------------------------- 3D look (v2, user feedback 10 Dec 2026)
+import cv2
+def shade3d(img, light_deg, key=(255, 240, 220), amb=(0.8, 0.82, 0.92), spec=0.35, rim=0.35):
+    """Inflate the flat drawing into rounded, vinyl-toy volumes and light them with the scene key light.
+    Every region bounded by ink (body, head, hat, apron, props) and every ink stroke (limbs) becomes a dome:
+    height from the distance to its edge -> normals -> Lambert + soft spec + rim + edge occlusion."""
+    a = np.asarray(img).astype(np.float32) / 255.0
+    rgb, al = a[..., :3], a[..., 3]
+    lum = rgb.mean(axis=2)
+    inside = (al > 0.5).astype(np.uint8)
+    ink = ((lum < 0.2) & (al > 0.5)).astype(np.uint8)
+    reg = inside & (1 - ink)
+    # small ink marks (buttons, eyes, brows) must not crease the surface: drop them from the boundary mask
+    nlab, lab, stats, _ = cv2.connectedComponentsWithStats(ink, 8)
+    small = np.isin(lab, np.where(stats[:, cv2.CC_STAT_AREA] < 900)[0]) & (lab > 0)
+    reg_d = (reg | small.astype(np.uint8)).astype(np.uint8)
+    d_reg = cv2.distanceTransform(reg_d, cv2.DIST_L2, 5)
+    d_ink = cv2.distanceTransform(ink, cv2.DIST_L2, 3)
+    R = 60.0
+    hr = np.sqrt(np.clip(1 - (1 - np.clip(d_reg / R, 0, 1)) ** 2, 0, 1)) * R
+    hi = np.sqrt(np.clip(1 - (1 - np.clip(d_ink / 9.0, 0, 1)) ** 2, 0, 1)) * 9.0
+    h = np.where(reg_d > 0, hr, hi * 0.9)
+    h = cv2.GaussianBlur(h, (0, 0), 3.5)
+    gx = cv2.Sobel(h, cv2.CV_32F, 1, 0, ksize=3) / 8; gy = cv2.Sobel(h, cv2.CV_32F, 0, 1, ksize=3) / 8
+    n = np.dstack([-gx, -gy, np.ones_like(h)]); n /= np.linalg.norm(n, axis=2, keepdims=True)
+    lx, ly = math.cos(math.radians(light_deg)), math.sin(math.radians(light_deg))
+    L = np.array([lx * 0.75, ly * 0.75 - 0.25, 0.62]); L /= np.linalg.norm(L)
+    ndl = np.clip((n * L).sum(axis=2), 0, 1)
+    Hv = L + np.array([0, 0, 1.0]); Hv /= np.linalg.norm(Hv)
+    sp = np.clip((n * Hv).sum(axis=2), 0, 1) ** 36
+    kc = np.array(key, np.float32) / 255; ac = np.array(amb, np.float32)
+    shade = ac * 0.55 + kc * (0.25 + 0.75 * ndl[..., None])
+    out = rgb * shade
+    out += (sp[..., None] * spec) * (0.5 * kc + 0.5 * rgb)            # soft sheen (tinted, never a white blob)
+    rimv = (1 - n[..., 2]) ** 2 * np.clip(-(n[..., 0] * -lx + n[..., 1] * -ly), 0, 1)
+    out += rimv[..., None] * rim * kc * 0.6
+    out *= (0.82 + 0.18 * np.clip(d_reg / 10, 0, 1))[..., None] * (reg[..., None] > 0) + (reg[..., None] == 0)   # edge occlusion
+    a[..., :3] = np.clip(out, 0, 1)
+    return Image.fromarray((a * 255).astype(np.uint8))
