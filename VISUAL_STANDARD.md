@@ -1,9 +1,50 @@
-# GÖRSEL KALİTE STANDARDI v2 — tüm ofisler (8 Aralık 2026)
+# GÖRSEL KALİTE STANDARDI v3 (sinematik) + v2 — tüm ofisler (8–10 Aralık 2026)
 
 Kullanıcı (8 Aralık 2026): "Bütün videolarımın animasyonlarını daha iyi yap. 3 boyutlu animasyon şeklinde anlatabilirsin. Gerçek fotoğraflar kullanabilirsin. Canva'da görsel üretebilirsin. … Sayfalarım takipçi yakalamıyor, yeterince ilgi çekici değil. Bunu bütün ofislerime uygula."
 
 **Kapsam:** Money Mechanics (Slot A/B), 15 WHY? (Slot A/B ve Türkçe sürüm), Truetoon (slot 1–4), İndirim Fenomeni ve bundan sonra açılacak her kanal.
 **Öncelik:** Bu belge, görev promptlarındaki ve RUNBOOK/RULES dosyalarındaki "görüntü yalnızca kodla çizilir", "Canva üretimi yok", "yalnızca ofisin kendi çizimi" satırlarının YERİNE geçer. Şunlar AYNEN geçerli kalır: doğruluk/kaynak kuralları, 0. karede kanca, süre, ses, yayın ve hesap kuralları, büyüme kuralları (growth_rules_v1). Money Mechanics'te Higgsfield yine YASAK. Kredi harcayan video/ses araçları (Higgsfield, Kling, fal.ai, HeyGen, ElevenLabs) günlük görevlerde yine kullanılmaz; kullanıcı ayrıca onaylarsa açılır. **Canva YZ görsel üretimi artık serbest** (kullanıcı onayı 8 Aralık 2026).
+
+## 0. v3 SİNEMATİK MOD — A/B TESTİ (kullanıcı 10 Aralık: "test edip kararı verelim")
+**Test kuralı (11–24 Aralık 2026, Bangkok tarihi):** her kanalda her gün bir video v3, bir video eski stil (kanal renderer + v2 ekleri).
+- MM: tek günlerde Slot A = v3, Slot B = eski; çift günlerde Slot A = eski, Slot B = v3.
+- 15 WHY: aynı kural (tek gün A = v3, çift gün B = v3).
+- Truetoon: tek günlerde slot 1 = v3, çift günlerde slot 3 = v3; diğer slotlar eski stil (varyant slotları değişmez).
+- Konu/kanca/süre kuralları iki kolda aynı; yalnız görsel değişir. Kayıtta `visual: v3_cinematic` ya da `visual: v2`
+  ve `ab_test: visual_v3_2026-12` etiketi zorunlu. v3 üretimi başarısız olursa eski stile dön, `v3_failed (<neden>)` yaz.
+- Ölçüm: her video yayından 72 saat sonra görüntülenme, ortalama izlenme %, TikTok tam izlenme %, beğeni+paylaşım,
+  takipçi kazancı. Karar: v3 medyanı görüntülenmede ≥%20 ya da izlenme oranında ≥5 puan öndeyse v3 varsayılan olur.
+Karar verilene kadar varsayılan eski stil; v3 yalnız yukarıdaki slotlarda.
+Referans: kullanıcının gönderdiği Reel (@theneuroexplainer, 41 sn, 21.6K paylaşım). Kare kare incelendi:
+- Her sahne **fotogerçekçi sinematik görsel** (makro yakın çekim, sığ alan derinliği, bokeh, karanlık-sıcak ışık),
+  sahne başına 2–4,5 sn, hiçbir kare durağan değil (yavaş push/pull/pan).
+- Açıklama sahneleri **koyu zemin üzerinde parlayan çizgiler**: anatomi/hologram, altın/turkuaz ışık çizgisi yol boyunca
+  akar, düğüm noktaları yanar; küçük etiketler (ince çizgi + büyük harf etiket, ör. "DEODORANT FILM").
+- Altyazı üst-ortada, 2–3 kelimelik parçalar, kelime kelime gelir: söylenmiş kelimeler gri-ince, **söylenen kelime
+  beyaz-kalın**, anahtar kelime **seçim kutusu + köşe tutamaçları** ile işaretli.
+- Koyu sinematik renk (sıcak ışık / soğuk gölge, vinyet, ince grain), logo/maskot yok, kanal adı çok küçük.
+- Konu: ikinci tekil "senin" vücudun/evin/paran + gizli mekanizma; sonunda net tercih/eylem.
+
+**Nasıl üretilir (tüm kanallar, tüm video):**
+1. Senaryo + seslendirme her zamanki gibi (kanalın kendi TTS'i, süre/kanca kuralları aynı). Sahne sınırları ve
+   mümkünse kelime zamanları (TTS word boundaries) alınır.
+2. Her sahne için 1 Canva görseli (generate-image, PORTRAIT_9_16) → §4-A ile tam çözünürlük → `assets.py --url`.
+   İstem şablonu: `Cinematic photoreal {özne}, {ortam}, dark moody film lighting, shallow depth of field, bokeh,
+   vertical composition, no text, no logos`. Açıklama sahnesi için: `Scientific 3D visualization of translucent
+   glowing {organ/mekanizma}, holographic x-ray look, thin glowing teal lines, dark near-black background, no text`.
+   Aynı görsel en fazla 2 kez (farklı hareket + farklı etiketle), art arda asla.
+3. `tools/visual/cinematic.py spec.json OUT.mp4` — görseller + ses + sahne metni → bitmiş 1080x1920 video
+   (spec formatı dosyanın başında). Önce `--preview 1,5,9` ile kareleri kontrol et.
+4. En az 2 sahnede `glow` (parlayan çizgi, noktalar görselin üstündeki gerçek yapıyı izler) veya `labels`
+   (rakam/etiket) olmalı. Rakam gösteren sahnede `source` zorunlu.
+5. Kare 0: kancanın ilk kelimesi 0,05 sn'de ekranda, en çarpıcı görsel ilk sahnede.
+
+**Kanal ayarları:** MM → `brand "MONEY MECHANICS"`, accent `#ffc83d`, para/fatura nesneleri makro; rakamlar `labels.value`.
+15 WHY → accent `#7fe9ff`, vücut/bilim sahneleri hologram şablonu, 13–17 sn. Truetoon → tarihi kişiler için YZ yok:
+gerçek arşiv fotoğrafı (`assets.py --photo`) + cinematic `pan/push`, sahne/obje görselleri Canva; altyazı alt yerine üstte
+olabilir. İndirim Fenomeni → gerçek ürün fotoğrafı + `labels` fiyat.
+**Yedek:** Canva başarısız/limit → v2 (kanal renderer + §2 ekleri) ve kayda `visual: v2_fallback (<neden>)`.
+Kayıt etiketi: `visual: v3_cinematic`, sahne başına görsel id listesi. Örnek: /mnt/project-files/gorsel-v3/.
 
 ## 1. Teşhis — videolar neden ilgi çekmiyordu (8 Aralık kareleri)
 - Her sahnede aynı çöp adam, aynı "işaret etme" pozu (MM); karakterler sahne boyunca neredeyse kıpırdamıyor.

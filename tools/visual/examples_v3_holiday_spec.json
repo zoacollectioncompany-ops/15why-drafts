@@ -1,0 +1,453 @@
+{
+ "audio": "mm/videos/MM_20261208_A_holiday-lights-cost.mp4",
+ "brand": "MONEY MECHANICS",
+ "accent": "#ffc83d",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.37,
+   "image": "photos/V3_DEMO_holiday/hook.jpg",
+   "move": "push",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "text": "Your tree lights: ten dollars or 27 cents?",
+   "keys": [
+    "dollars",
+    "cents?"
+   ],
+   "particles": 26
+  },
+  {
+   "start": 3.37,
+   "end": 7.1,
+   "image": "photos/V3_DEMO_holiday/room.jpg",
+   "move": "pull",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "Same six-foot tree, twelve hours a day, for forty days.",
+   "keys": [
+    "forty"
+   ],
+   "labels": [
+    {
+     "text": "12 H/DAY \u00b7 40 DAYS",
+     "value": "480 h",
+     "at": [
+      0.5,
+      0.78
+     ],
+     "anchor": [
+      0.4,
+      0.55
+     ],
+     "t0": 0.45,
+     "color": "#ffc83d"
+    }
+   ]
+  },
+  {
+   "start": 7.1,
+   "end": 12.83,
+   "image": "photos/V3_DEMO_holiday/bulbs.jpg",
+   "move": "push",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "Energy Department math: old bulbs, about ten dollars. LEDs, 27 cents.",
+   "keys": [
+    "ten",
+    "27"
+   ],
+   "labels": [
+    {
+     "text": "OLD BULBS",
+     "value": "$10",
+     "at": [
+      0.27,
+      0.72
+     ],
+     "anchor": [
+      0.27,
+      0.45
+     ],
+     "t0": 0.35,
+     "color": "#ffb340"
+    },
+    {
+     "text": "LEDS",
+     "value": "27\u00a2",
+     "at": [
+      0.73,
+      0.72
+     ],
+     "anchor": [
+      0.73,
+      0.45
+     ],
+     "t0": 0.7,
+     "color": "#bfe6ff"
+    }
+   ],
+   "source": "U.S. DOE example, Dec 2015 (2015 prices)"
+  },
+  {
+   "start": 12.83,
+   "end": 17.03,
+   "image": "photos/V3_DEMO_holiday/filament.jpg",
+   "move": "push",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "text": "Old bulbs heat a tiny wire until it glows, like an ember.",
+   "keys": [
+    "heat",
+    "ember."
+   ],
+   "glow": [
+    {
+     "points": [
+      [
+       0.5511,
+       0.31
+      ],
+      [
+       0.5538,
+       0.3185
+      ],
+      [
+       0.5473,
+       0.3271
+      ],
+      [
+       0.5332,
+       0.3356
+      ],
+      [
+       0.5144,
+       0.3442
+      ],
+      [
+       0.4951,
+       0.3527
+      ],
+      [
+       0.4795,
+       0.3613
+      ],
+      [
+       0.471,
+       0.3698
+      ],
+      [
+       0.4714,
+       0.3783
+      ],
+      [
+       0.4807,
+       0.3869
+      ],
+      [
+       0.4968,
+       0.3954
+      ],
+      [
+       0.5162,
+       0.404
+      ],
+      [
+       0.5347,
+       0.4125
+      ],
+      [
+       0.5483,
+       0.421
+      ],
+      [
+       0.5539,
+       0.4296
+      ],
+      [
+       0.5504,
+       0.4381
+      ],
+      [
+       0.5386,
+       0.4467
+      ],
+      [
+       0.5209,
+       0.4552
+      ],
+      [
+       0.5013,
+       0.4637
+      ],
+      [
+       0.484,
+       0.4723
+      ],
+      [
+       0.4729,
+       0.4808
+      ],
+      [
+       0.4702,
+       0.4894
+      ],
+      [
+       0.4767,
+       0.4979
+      ],
+      [
+       0.4908,
+       0.5065
+      ],
+      [
+       0.5096,
+       0.515
+      ],
+      [
+       0.5289,
+       0.5235
+      ],
+      [
+       0.5445,
+       0.5321
+      ],
+      [
+       0.553,
+       0.5406
+      ],
+      [
+       0.5526,
+       0.5492
+      ],
+      [
+       0.5433,
+       0.5577
+      ],
+      [
+       0.5272,
+       0.5662
+      ],
+      [
+       0.5078,
+       0.5748
+      ],
+      [
+       0.4893,
+       0.5833
+      ],
+      [
+       0.4757,
+       0.5919
+      ],
+      [
+       0.4701,
+       0.6004
+      ],
+      [
+       0.4736,
+       0.609
+      ],
+      [
+       0.4854,
+       0.6175
+      ],
+      [
+       0.5031,
+       0.626
+      ],
+      [
+       0.5227,
+       0.6346
+      ],
+      [
+       0.54,
+       0.6431
+      ],
+      [
+       0.5511,
+       0.6517
+      ],
+      [
+       0.5538,
+       0.6602
+      ],
+      [
+       0.5473,
+       0.6687
+      ],
+      [
+       0.5332,
+       0.6773
+      ],
+      [
+       0.5144,
+       0.6858
+      ],
+      [
+       0.4951,
+       0.6944
+      ],
+      [
+       0.4795,
+       0.7029
+      ],
+      [
+       0.471,
+       0.7115
+      ],
+      [
+       0.4714,
+       0.72
+      ]
+     ],
+     "color": "#ffd27a",
+     "t0": 0.12,
+     "t1": 0.8,
+     "width": 5,
+     "nodes": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "TINY HOT WIRE \u00b7 MOST POWER BECOMES HEAT",
+     "at": [
+      0.5,
+      0.8
+     ],
+     "anchor": [
+      0.6,
+      0.6
+     ],
+     "t0": 0.5,
+     "color": "#ff8a2a"
+    }
+   ]
+  },
+  {
+   "start": 17.03,
+   "end": 21.57,
+   "image": "photos/V3_DEMO_holiday/led.jpg",
+   "move": "drift",
+   "text": "LEDs skip the hot wire. Electrons release tiny bits of light.",
+   "keys": [
+    "skip",
+    "light."
+   ],
+   "particles": 40,
+   "glow": [
+    {
+     "points": [
+      [
+       0.5,
+       0.62
+      ],
+      [
+       0.5,
+       0.45
+      ],
+      [
+       0.5,
+       0.2
+      ]
+     ],
+     "color": "#7fe9ff",
+     "t0": 0.35,
+     "t1": 0.85,
+     "width": 5
+    }
+   ]
+  },
+  {
+   "start": 21.57,
+   "end": 26.0,
+   "image": "photos/V3_DEMO_holiday/bulbs.jpg",
+   "move": "pan_right",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "text": "Certified LED strings use about seventy percent less energy.",
+   "keys": [
+    "seventy",
+    "percent"
+   ],
+   "labels": [
+    {
+     "text": "ENERGY STAR LED vs INCANDESCENT",
+     "value": "\u221270%",
+     "at": [
+      0.5,
+      0.78
+     ],
+     "anchor": [
+      0.72,
+      0.4
+     ],
+     "t0": 0.4,
+     "color": "#9be7a5"
+    }
+   ],
+   "source": "ENERGY STAR decorative light strings"
+  },
+  {
+   "start": 26.0,
+   "end": 29.07,
+   "image": "photos/V3_DEMO_holiday/house.jpg",
+   "move": "pan_up",
+   "text": "Send this to someone who leaves theirs on all night.",
+   "keys": [
+    "all",
+    "night."
+   ],
+   "particles": 30
+  },
+  {
+   "start": 29.07,
+   "end": 31.3,
+   "image": "photos/V3_DEMO_holiday/bulbs.jpg",
+   "move": "pull",
+   "text": "Your tree: LEDs or old bulbs?",
+   "keys": [
+    "LEDs",
+    "old"
+   ],
+   "labels": [
+    {
+     "text": "OLD BULBS",
+     "at": [
+      0.27,
+      0.72
+     ],
+     "anchor": [
+      0.27,
+      0.45
+     ],
+     "t0": 0.1,
+     "color": "#ffb340"
+    },
+    {
+     "text": "LEDS",
+     "at": [
+      0.73,
+      0.72
+     ],
+     "anchor": [
+      0.73,
+      0.45
+     ],
+     "t0": 0.1,
+     "color": "#bfe6ff"
+    }
+   ]
+  }
+ ]
+}
