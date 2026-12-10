@@ -1,0 +1,21 @@
+{
+ "id": "TH_20261210_S3",
+ "items": [
+  {
+   "slot": "jack",
+   "file": "jack.jpg",
+   "query": "Jack Churchill commando sword 1941",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jack_Churchill_leading_training_charge_with_sword.jpg/1920px-Jack_Churchill_leading_training_charge_with_sword.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "War Office",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Churchill_leading_training_charge_with_sword.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "jack2",
+   "file": null,
+   "query": "Lieutenant Colonel Jack Churchill",
+   "errors": []
+  }
+ ]
+}
