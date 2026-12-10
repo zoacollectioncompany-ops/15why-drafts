@@ -1,0 +1,41 @@
+{
+ "id": "TH_20261210_S2",
+ "items": [
+  {
+   "slot": "hondius",
+   "file": "hondius.jpg",
+   "query": "Hondius dancing mania 1642 engraving",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/The_dancing_mania%2C_by_Hondius_Wellcome_M0013485.jpg/1920px-The_dancing_mania%2C_by_Hondius_Wellcome_M0013485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "unknown",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_dancing_mania,_by_Hondius_Wellcome_M0013485.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "molenbeek",
+   "file": "molenbeek.jpg",
+   "query": "Bruegel dancing pilgrims Molenbeek",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Twee_epileptici_en_hun_begeleiders_op_weg_naar_Molenbeek_Pelgrimage_naar_Molenbeek_%28serietitel%29%2C_RP-P-1904-525.jpg/1920px-Twee_epileptici_en_hun_begeleiders_op_weg_naar_Molenbeek_Pelgrimage_naar_Molenbeek_%28serietitel%29%2C_RP-P-1904-525.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Rijksmuseum",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Twee_epileptici_en_hun_begeleiders_op_weg_naar_Molenbeek_Pelgrimage_naar_Molenbeek_(serietitel),_RP-P-1904-525.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "choreo",
+   "file": null,
+   "query": "dancing mania choreomania engraving",
+   "errors": []
+  },
+  {
+   "slot": "cathedral",
+   "file": "cathedral.jpg",
+   "query": "Strasbourg Cathedral",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA0a2ZuLWltYWdlLmpwZw.jpg",
+   "author": "thegetty",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/14276330/strasbourg-cathedral-south-facade",
+   "license": "CC0 1.0"
+  }
+ ]
+}
