@@ -1,0 +1,58 @@
+{
+ "id": "TH_20261210_S1",
+ "items": [
+  {
+   "slot": "nama",
+   "file": "nama.jpg",
+   "source": "Marsyas / Wikimedia Commons",
+   "license": "CC BY 2.5",
+   "author": ""
+  },
+  {
+   "slot": "mech",
+   "file": "mech.jpg",
+   "query": "Antikythera mechanism fragment",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Antikythera_Fragment_A_%28Back%29.webp/1920px-Antikythera_Fragment_A_%28Back%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Logg Tandy",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Back).webp",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "mech2",
+   "file": "mech2.jpg",
+   "query": "Antikythera mechanism",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "No machine-readable author provided. Marsyas assumed (based on copyright claims)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+   "license": "CC BY 2.5"
+  },
+  {
+   "slot": "mech3",
+   "file": "mech3.jpg",
+   "query": "Machine d'Anticythère",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "No machine-readable author provided. Marsyas assumed (based on copyright claims)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+   "license": "CC BY 2.5"
+  },
+  {
+   "slot": "divers",
+   "file": null,
+   "query": "Antikythera wreck divers 1900",
+   "errors": []
+  },
+  {
+   "slot": "sponge",
+   "file": "sponge.jpg",
+   "query": "Greek sponge diver",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Presentation_and_sail_of_sponges_in_Symi_-_old_diver%27s_helmet.jpg/1920px-Presentation_and_sail_of_sponges_in_Symi_-_old_diver%27s_helmet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Szilas",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Presentation_and_sail_of_sponges_in_Symi_-_old_diver%27s_helmet.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
