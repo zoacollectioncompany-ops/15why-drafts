@@ -1,0 +1,11 @@
+{
+ "id": "TH_20261210_S3b",
+ "assets": [],
+ "urls": {
+  "hero": {
+   "url": "https://export-download.canva.com/TQ_94/DAHdWxTQ_94/-1/0/0001-4028994724962326172.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T041436Z&X-Amz-Expires=61021&X-Amz-Signature=4d0d79828495ae7316bb2159183635e12c34ac78456589db3f1f5286a61db90e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2021%3A11%3A37%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
