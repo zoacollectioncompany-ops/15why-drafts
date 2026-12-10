@@ -7,9 +7,10 @@ Kullanıcı (8 Aralık 2026): "Bütün videolarımın animasyonlarını daha iyi
 
 ## 0. v3 SİNEMATİK MOD — A/B TESTİ (kullanıcı 10 Aralık: "test edip kararı verelim")
 **Test kuralı (11–24 Aralık 2026, Bangkok tarihi):** her kanalda her gün bir video v3, bir video eski stil (kanal renderer + v2 ekleri).
-- MM: tek günlerde Slot A = v3, Slot B = eski; çift günlerde Slot A = eski, Slot B = v3.
-- 15 WHY: aynı kural (tek gün A = v3, çift gün B = v3).
-- Truetoon: tek günlerde slot 1 = v3, çift günlerde slot 3 = v3; diğer slotlar eski stil (varyant slotları değişmez).
+- MM: yalnız Slot A dönüşümlü (tek günler v3, çift günler çizgi film). Slot B 10–17 Aralık hikâye testinde olduğu için
+  görsel testine girmez (iki test karışmasın), eski stilde kalır.
+- 15 WHY: yalnız Slot B dönüşümlü (çift günler v3, tek günler eski stil). Slot A ve haftalık eski stil.
+- Truetoon: yalnız slot 3 dönüşümlü (tek günler v3, çift günler eski stil). Diğer slotlar eski stil.
 - Konu/kanca/süre kuralları iki kolda aynı; yalnız görsel değişir. Kayıtta `visual: v3_cinematic` ya da `visual: v2`
   ve `ab_test: visual_v3_2026-12` etiketi zorunlu. v3 üretimi başarısız olursa eski stile dön, `v3_failed (<neden>)` yaz.
 - Ölçüm: her video yayından 72 saat sonra görüntülenme, ortalama izlenme %, TikTok tam izlenme %, beğeni+paylaşım,
