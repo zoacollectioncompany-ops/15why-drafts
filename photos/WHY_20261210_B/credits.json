@@ -1,0 +1,32 @@
+{
+ "id": "WHY_20261210_B",
+ "items": [
+  {
+   "slot": "hero",
+   "file": "hero.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "chili",
+   "file": "chili.jpg",
+   "query": "red chili peppers",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQzNTE1Ny1pbWFnZS1rd3Z2djhubi5qcGc.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/5910854/photo-image-public-domain-red-free",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "spicy",
+   "file": "spicy.jpg",
+   "query": "chili pepper market",
+   "url": "https://cdn.stocksnap.io/img-thumbs/960w/8002II1N54.jpg",
+   "author": "Adi Chrisworo",
+   "source": "stocksnap",
+   "page": "https://stocksnap.io/photo/chili-pepper-8002II1N54",
+   "license": "CC0 1.0"
+  }
+ ]
+}
