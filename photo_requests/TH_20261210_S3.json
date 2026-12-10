@@ -1,0 +1,16 @@
+{
+ "id": "TH_20261210_S3",
+ "assets": [
+  {
+   "name": "jack",
+   "query": "Jack Churchill commando sword 1941",
+   "orient": "portrait"
+  },
+  {
+   "name": "jack2",
+   "query": "Lieutenant Colonel Jack Churchill",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
