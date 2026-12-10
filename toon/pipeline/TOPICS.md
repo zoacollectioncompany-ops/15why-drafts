@@ -23,7 +23,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 19. The Antikythera mechanism: an ancient computer — ZAMANLANDI (S1 2026-12-10)
 20. The Christmas Truce of 1914 — ZAMANLANDI (S3 2026-12-09)
 21. Operation Acoustic Kitty (CIA)
-22. Mad Jack Churchill: longbow, bagpipes, WWII
+22. Mad Jack Churchill: longbow, bagpipes, WWII — ZAMANLANDI (S3 2026-12-10)
 23. The Carrington Event (1859): the sky sets telegraphs on fire
 24. Elephants on the menu: the Siege of Paris (1870)
 25. Sergeant Stubby, the dog soldier
