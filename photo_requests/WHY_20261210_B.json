@@ -1,0 +1,22 @@
+{
+ "id": "WHY_20261210_B",
+ "assets": [
+  {
+   "name": "chili",
+   "query": "red chili peppers",
+   "orient": "portrait"
+  },
+  {
+   "name": "spicy",
+   "query": "chili pepper market",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "hero": {
+   "url": "https://export-download.canva.com/3I_rQ/DAHdWF3I_rQ/-1/0/0001-7431464231448690406.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T233642Z&X-Amz-Expires=66702&X-Amz-Signature=c919112b0bc599699e9e2ff8e39ce982a4e9bf49b5bd9a5db7d4819365c5e00a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2018%3A08%3A24%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
