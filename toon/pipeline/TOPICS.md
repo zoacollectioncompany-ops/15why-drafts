@@ -20,7 +20,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 16. The Year Without a Summer (1816) and how it led to Frankenstein — ZAMANLANDI (S3 2026-12-07)
 17. Ching Shih, the pirate queen who commanded 1,000+ ships — ZAMANLANDI (S1 2026-12-09)
 18. Mansa Musa and the gold that shook Cairo's economy — ZAMANLANDI (S3 2026-12-08)
-19. The Antikythera mechanism: an ancient computer
+19. The Antikythera mechanism: an ancient computer — ZAMANLANDI (S1 2026-12-10)
 20. The Christmas Truce of 1914 — ZAMANLANDI (S3 2026-12-09)
 21. Operation Acoustic Kitty (CIA)
 22. Mad Jack Churchill: longbow, bagpipes, WWII
