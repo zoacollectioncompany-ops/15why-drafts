@@ -1,0 +1,37 @@
+{
+ "id": "TH_20261210_S1",
+ "assets": [
+  {
+   "name": "mech",
+   "query": "Antikythera mechanism fragment",
+   "orient": "portrait"
+  },
+  {
+   "name": "mech2",
+   "query": "Antikythera mechanism",
+   "orient": "portrait"
+  },
+  {
+   "name": "mech3",
+   "query": "Machine d'Anticythère",
+   "orient": "portrait"
+  },
+  {
+   "name": "divers",
+   "query": "Antikythera wreck divers 1900",
+   "orient": "landscape"
+  },
+  {
+   "name": "sponge",
+   "query": "Greek sponge diver",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "nama": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NAMA_Machine_d'Anticyth%C3%A8re_1.jpg?width=1600",
+   "source": "Marsyas / Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ }
+}
