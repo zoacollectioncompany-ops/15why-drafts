@@ -1,0 +1,26 @@
+{
+ "id": "TH_20261210_S2",
+ "assets": [
+  {
+   "name": "hondius",
+   "query": "Hondius dancing mania 1642 engraving",
+   "orient": "portrait"
+  },
+  {
+   "name": "molenbeek",
+   "query": "Bruegel dancing pilgrims Molenbeek",
+   "orient": "portrait"
+  },
+  {
+   "name": "choreo",
+   "query": "dancing mania choreomania engraving",
+   "orient": "portrait"
+  },
+  {
+   "name": "cathedral",
+   "query": "Strasbourg Cathedral",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
