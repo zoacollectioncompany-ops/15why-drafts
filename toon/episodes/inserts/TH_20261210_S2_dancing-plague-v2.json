@@ -1,0 +1,7 @@
+[
+ {"start": 2.2, "end": 4.6, "clip": "shots/hero.mp4", "caption_y": 1480,
+  "caption": [[2.2, 3.7, "IN 1518, STRASBOURG", "#ffd23f"], [3.7, 4.6, "BUILT STAGES"]]},
+ {"start": 14.6, "end": 17.06, "clip": "shots/engraving.mp4", "caption_y": 1480,
+  "caption": [[14.6, 15.9, "WITHIN DAYS"], [15.9, 17.06, "OVER THIRTY JOINED", "#ffd23f"]],
+  "source": "Real 1642 engraving of dancing pilgrims (after Bruegel)"}
+]
