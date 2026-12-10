@@ -5,7 +5,16 @@ Kullanıcı (8 Aralık 2026): "Bütün videolarımın animasyonlarını daha iyi
 **Kapsam:** Money Mechanics (Slot A/B), 15 WHY? (Slot A/B ve Türkçe sürüm), Truetoon (slot 1–4), İndirim Fenomeni ve bundan sonra açılacak her kanal.
 **Öncelik:** Bu belge, görev promptlarındaki ve RUNBOOK/RULES dosyalarındaki "görüntü yalnızca kodla çizilir", "Canva üretimi yok", "yalnızca ofisin kendi çizimi" satırlarının YERİNE geçer. Şunlar AYNEN geçerli kalır: doğruluk/kaynak kuralları, 0. karede kanca, süre, ses, yayın ve hesap kuralları, büyüme kuralları (growth_rules_v1). Money Mechanics'te Higgsfield yine YASAK. Kredi harcayan video/ses araçları (Higgsfield, Kling, fal.ai, HeyGen, ElevenLabs) günlük görevlerde yine kullanılmaz; kullanıcı ayrıca onaylarsa açılır. **Canva YZ görsel üretimi artık serbest** (kullanıcı onayı 8 Aralık 2026).
 
-## 0. v3 SİNEMATİK MOD — 10 Aralık 2026'dan itibaren VARSAYILAN (v2 = yedek)
+## 0. v3 SİNEMATİK MOD — A/B TESTİ (kullanıcı 10 Aralık: "test edip kararı verelim")
+**Test kuralı (11–24 Aralık 2026, Bangkok tarihi):** her kanalda her gün bir video v3, bir video eski stil (kanal renderer + v2 ekleri).
+- MM: tek günlerde Slot A = v3, Slot B = eski; çift günlerde Slot A = eski, Slot B = v3.
+- 15 WHY: aynı kural (tek gün A = v3, çift gün B = v3).
+- Truetoon: tek günlerde slot 1 = v3, çift günlerde slot 3 = v3; diğer slotlar eski stil (varyant slotları değişmez).
+- Konu/kanca/süre kuralları iki kolda aynı; yalnız görsel değişir. Kayıtta `visual: v3_cinematic` ya da `visual: v2`
+  ve `ab_test: visual_v3_2026-12` etiketi zorunlu. v3 üretimi başarısız olursa eski stile dön, `v3_failed (<neden>)` yaz.
+- Ölçüm: her video yayından 72 saat sonra görüntülenme, ortalama izlenme %, TikTok tam izlenme %, beğeni+paylaşım,
+  takipçi kazancı. Karar: v3 medyanı görüntülenmede ≥%20 ya da izlenme oranında ≥5 puan öndeyse v3 varsayılan olur.
+Karar verilene kadar varsayılan eski stil; v3 yalnız yukarıdaki slotlarda.
 Referans: kullanıcının gönderdiği Reel (@theneuroexplainer, 41 sn, 21.6K paylaşım). Kare kare incelendi:
 - Her sahne **fotogerçekçi sinematik görsel** (makro yakın çekim, sığ alan derinliği, bokeh, karanlık-sıcak ışık),
   sahne başına 2–4,5 sn, hiçbir kare durağan değil (yavaş push/pull/pan).
