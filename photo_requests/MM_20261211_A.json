@@ -1,0 +1,51 @@
+{
+ "id": "MM_20261211_A",
+ "assets": [],
+ "urls": {
+  "hook": {
+   "url": "https://export-download.canva.com/ChZhQ/DAHdYLChZhQ/-1/0/0001-1890910825406738394.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T233751Z&X-Amz-Expires=6734&X-Amz-Signature=fbcf41e44e1d234eb699e3916d2979d3cca6907da3ffc8425653ebbe8bcd457a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A30%3A05%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYNwqHv4 design DAHdYLChZhQ",
+   "license": "Canva content license"
+  },
+  "hands": {
+   "url": "https://export-download.canva.com/g2hRw/DAHdYGg2hRw/-1/0/0001-3678839879232027650.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T054348Z&X-Amz-Expires=71353&X-Amz-Signature=60e6c0f93d28a7ef52f92d18a36a0c44f485cad16aed74aa36c728a5bf7ebfc7&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A33%3A01%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYJNrV3M design DAHdYGg2hRw",
+   "license": "Canva content license"
+  },
+  "press": {
+   "url": "https://export-download.canva.com/i2GfI/DAHdYEi2GfI/-1/0/0001-5519686224150303076.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T144356Z&X-Amz-Expires=37847&X-Amz-Signature=dbdabcdb53f9d47100e0cf2a18ccf33c382e683ea74abe0f5f5295baf532ef93&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A14%3A43%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYO288gM design DAHdYEi2GfI",
+   "license": "Canva content license"
+  },
+  "porch": {
+   "url": "https://export-download.canva.com/kuLOk/DAHdYNkuLOk/-1/0/0001-4129199838906869542.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T202426Z&X-Amz-Expires=19203&X-Amz-Signature=4676481c83509dac11178863d6113285345a5d70787fd7b8c207d142627403f3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A44%3A29%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYL0FBFk design DAHdYNkuLOk",
+   "license": "Canva content license"
+  },
+  "card": {
+   "url": "https://export-download.canva.com/JSS9M/DAHdYBJSS9M/-1/0/0001-6575780337069533207.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T231243Z&X-Amz-Expires=8634&X-Amz-Signature=6e1c8d9ddf00bd761553701a1108c745abf2eba3274ae3c74d483476e957b12e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A36%3A37%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYDWH1OY design DAHdYBJSS9M",
+   "license": "Canva content license"
+  },
+  "bank": {
+   "url": "https://export-download.canva.com/OpBeQ/DAHdYFOpBeQ/-1/0/0001-2934620039045646299.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T072830Z&X-Amz-Expires=66681&X-Amz-Signature=e0fcca7215f75b14e5e5398ff829b69157ed0ed7bc3807be2b8d1c9be86841ed&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A59%3A51%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYGpQeuo design DAHdYFOpBeQ",
+   "license": "Canva content license"
+  },
+  "plane": {
+   "url": "https://export-download.canva.com/b0BmA/DAHdYDb0BmA/-1/0/0001-2506778074703205053.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T171527Z&X-Amz-Expires=31132&X-Amz-Signature=77002f1b72969f760aa7d6ddab21c7c255328100d2441882e8a121733c989b6e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A54%3A19%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYCSAM8c design DAHdYDb0BmA",
+   "license": "Canva content license"
+  },
+  "warehouse": {
+   "url": "https://export-download.canva.com/Li2Oo/DAHdYJLi2Oo/-1/0/0001-3235235315654955425.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T223422Z&X-Amz-Expires=11594&X-Amz-Signature=3492dbfd1ceafd10802bfe6589e25edc6d94cae669eb42de1fdba75141c5c626&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A47%3A36%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYCpJZ0M design DAHdYJLi2Oo",
+   "license": "Canva content license"
+  },
+  "vault": {
+   "url": "https://export-download.canva.com/ky0Ok/DAHdYHky0Ok/-1/0/0001-93974574990254160.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T020021Z&X-Amz-Expires=84809&X-Amz-Signature=4db4d2a137f43181ba5b0509b43a6ab934785554e7c85ef23d906a5f789a542a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2001%3A33%3A50%20GMT",
+   "source": "Canva AI (generate-image) media MAHdYC3mot4 design DAHdYHky0Ok",
+   "license": "Canva content license"
+  }
+ }
+}
