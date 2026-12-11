@@ -1,0 +1,25 @@
+{
+ "id": "WHY_20261211_B",
+ "items": [
+  {
+   "slot": "stomach",
+   "file": "stomach.jpg",
+   "query": "stomach anatomy",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJtZWRpY2FsX2FuYXRvbXlfc2NpZW5jZV9hbmF0b21pY2FsLWltYWdlLWt5YmQ3ZnI3LmpwZw.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6034995/photo-image-public-domain-covid-medicine",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "food",
+   "file": "food.jpg",
+   "query": "empty plate",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Empty_Food_plate_with_minimal_food_wastage.jpg/1920px-Empty_Food_plate_with_minimal_food_wastage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mallikarjunasj",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Empty_Food_plate_with_minimal_food_wastage.jpg",
+   "license": "CC BY-SA 3.0"
+  }
+ ]
+}
