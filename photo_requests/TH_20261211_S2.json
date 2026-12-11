@@ -1,0 +1,26 @@
+{
+ "id": "TH_20261211_S2",
+ "assets": [
+  {
+   "name": "exchange",
+   "query": "Microcosm of London Stock Exchange 1809 Rowlandson Pugin",
+   "orient": "portrait"
+  },
+  {
+   "name": "cochrane",
+   "query": "Thomas Cochrane 10th Earl of Dundonald portrait painting",
+   "orient": "portrait"
+  },
+  {
+   "name": "telegraph",
+   "query": "Admiralty shutter telegraph 1795 Murray",
+   "orient": "portrait"
+  },
+  {
+   "name": "exchange2",
+   "query": "Royal Exchange London 19th century engraving",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
