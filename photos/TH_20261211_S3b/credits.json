@@ -1,0 +1,35 @@
+{
+ "id": "TH_20261211_S3b",
+ "items": [
+  {
+   "slot": "voigt",
+   "file": "voigt.jpg",
+   "query": "Friedrich Wilhelm Voigt",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Friedrich_Wilhelm_Voight.jpg/1920px-Friedrich_Wilhelm_Voight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Bain News Service, publisher",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Voight.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "voigt2",
+   "file": "voigt2.jpg",
+   "query": "Wilhelm Voigt 1909",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Justus_Perthes%27geographische_anstalt_-_hundertj%C3%A4hriges_jubil%C3%A4um%2C_11_september_1885_-_btv1b105012792_%281_of_2%29.jpg/1920px-Justus_Perthes%27geographische_anstalt_-_hundertj%C3%A4hriges_jubil%C3%A4um%2C_11_september_1885_-_btv1b105012792_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "unknown",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Justus_Perthes%27geographische_anstalt_-_hundertj%C3%A4hriges_jubil%C3%A4um,_11_september_1885_-_btv1b105012792_(1_of_2).jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "voigt3",
+   "file": "voigt3.jpg",
+   "query": "Hauptmann von Köpenick 1906",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Friedrich_Wilhelm_Voigt%2C_der_Hauptmann_von_K%C3%B6penick_Pressemiotteilung_anagoria.jpg/1920px-Friedrich_Wilhelm_Voigt%2C_der_Hauptmann_von_K%C3%B6penick_Pressemiotteilung_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Anagoria",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_Voigt,_der_Hauptmann_von_K%C3%B6penick_Pressemiotteilung_anagoria.jpg",
+   "license": "CC BY 3.0"
+  }
+ ]
+}
