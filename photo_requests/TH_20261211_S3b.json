@@ -1,0 +1,21 @@
+{
+ "id": "TH_20261211_S3b",
+ "assets": [
+  {
+   "name": "voigt",
+   "query": "Friedrich Wilhelm Voigt",
+   "orient": "portrait"
+  },
+  {
+   "name": "voigt2",
+   "query": "Wilhelm Voigt 1909",
+   "orient": "portrait"
+  },
+  {
+   "name": "voigt3",
+   "query": "Hauptmann von Köpenick 1906",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
