@@ -1,7 +1,10 @@
 # Truetoon — üretim ve yayın el kitabı
 
-Kanal: YouTube (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ`, yükleme hesabı `kids` — adı Casa Lumi'den Truetoon'a değişiyor; hesap adı ve guard aynı kalır). Konsept: "True stories from history. Animated." İngilizce, genel izleyici (ABD/İngiltere/Kanada/Avustralya), 28–40 sn dikey çizgi film Short; her video GERÇEK, şaşırtıcı bir tarih hikâyesi. ÇOCUK KANALI DEĞİL: `made_for_kids` HER ZAMAN false.
+Kanal: YouTube (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ`, yükleme hesabı `kids` — adı Casa Lumi'den Truetoon'a değişiyor; hesap adı ve guard aynı kalır). Konsept: "True stories from history. Animated." İngilizce, genel izleyici (ABD/İngiltere/Kanada/Avustralya), 55–66 sn (STORY_STANDARD v4) dikey çizgi film Short; her video GERÇEK, şaşırtıcı bir tarih hikâyesi. ÇOCUK KANALI DEĞİL: `made_for_kids` HER ZAMAN false.
 Günde 4 video: 4 ayrı görev (slot 1–4), her görev YALNIZCA 1 video üretir. 5 Aralık 2026'dan itibaren slot 1 ve 3 = YENİ hikâye (orijinal), slot 2 ve 4 = VARYASYON (bkz. §2b). Büyüme kuralları §4b zorunlu. Eski Casa Lumi (İspanyolca çocuk) işi BİTTİ; `kids/` klasörüne ve eski videolara dokunma.
+
+
+> **HİKÂYE STANDARDI v4 (kullanıcı 10 Aralık 2026: "Üstteki pdf kısmını da kanallarıma uygula") — repo kökündeki `STORY_STANDARD.md` bu dosyanın konu, kanca, senaryo, süre, başlık, son ve ses kurallarının ÜSTÜNDEDİR.** Çelişen her yerde STORY_STANDARD geçerli: süre 55–66 sn (~200–245 kelime, 9–12 sahne), 0,00 sn'de "kişi + tuhaf eylem + nesne" kancası, "you"/soru ile açılış YOK, "You see," zorunlu, cevap en sonda, CTA/paylaşım satırı/yorum sorusu/döngü YOK, başlık kalıbı §5, ses −14 LUFS. Görsel kurallar (§5b, VISUAL_STANDARD, görsel A/B testi) DEĞİŞMEDİ. LOG `note`'una `story_standard_v4` yaz.
 
 ## Slotlar (yayın saatleri UTC; ABD Doğu = UTC-5 kışın) — 6 saat arayla (kullanıcı onayı 5 Aralık 2026)
 | Slot | Tür | publish_at (UTC) | ABD Doğu | ABD Batı | Not |
@@ -33,27 +36,26 @@ Depo: add_repo(owner `zoacollectioncompany-ops`, repo `15why-drafts`, access `pu
 3. TOPICS.md biterse ya da hepsi reddedilirse: web aramasıyla yeni 8 aday ekle (aynı biçimde, doğrulanmış kaynak linkiyle) ve commit et.
 4. Aynı gün aynı hikâye türünü (savaş/dolandırıcılık/bilim/hayvan…) arka arkaya seçme; son 4 LOG satırından farklı tür tercih et.
 
-## 2b. Varyasyon slotları (2 ve 4)
-Amaç: tutan hikâyeyi farklı kancayla yeniden denemek (TikTok/Shorts algoritması aynı hikâyenin ikinci versiyonuna yeni test havuzu verir).
-1. `select public.fw_yt_call('/stats','{"account":"kids"}'::jsonb);` ile kanal videolarının izlenmelerini oku (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ` değilse DUR). Son 14 günde yayınlanmış, en az 48 saattir yayında olan ve EN ÇOK izlenen orijinal videoyu seç. LOG'da bu videonun 2'den fazla varyasyonu varsa bir sonrakini seç. Uygun video yoksa (veri yok/yeni) bugün yayınlanan en son orijinal videonun konusunu kullan; o da yoksa §2'deki gibi orijinal üret ve `note`'a "varyasyon kaynağı yok" yaz.
-2. Aynı hikâyeyi ve aynı doğrulanmış kaynakları kullan (yeni olgu eklersen §3 aynen geçerli). DEĞİŞENLER: kanca cümlesi ve 0. kare (ilki iddia ise bu soru, ya da tersi; farklı kahraman pozu/nesne), sahne sırası (ör. sondan başla), renk paleti, müzik. Başlık farklı olmalı. Kopya video yasağı geçerli: aynı karelerle yeniden yükleme YOK; renderer yeni dosyada yeniden yazılır.
-3. Bölüm kimliği: `TH_<YYYYMMDD>_S<slot>_<kisa-konu>-v<n>`; LOG'da `topic_no` kaynağın numarası, `note`'a `variant_of=<kaynak episode>` yaz.
-4. Kanalda bir video 5.000+ izlenmeyi geçince: varyasyon slotları o videonun KALIBINI (hikâye türü + kanca biçimi) YENİ bir konuyla dener; kalıbı LOG `note`'una `winner_pattern=...` olarak yaz.
+## 2b. Varyasyon slotları (2 ve 4) — v4 ile ORİJİNAL hikâye slotu
+STORY_STANDARD v4 §1/§9: başka yerde anlatılmış hikâyenin kopyası/yeniden anlatımı dağıtım almıyor (Eiffel varyantları 1.267→900→288). Bu yüzden 2 ve 4 de artık ORİJİNAL konu üretir:
+1. `select public.fw_yt_call('/stats','{"account":"kids"}'::jsonb);` ile izlenmeleri oku (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ` değilse DUR). Son 14 günün en çok izlenen videosunun KALIBINI (hikâye grubu: tuhaf yasa / buluş-hile / dolandırıcılık…) al ve bu kalıpta, LOG'da ve TOPICS.md'de OLMAYAN, STORY_STANDARD §1 konsept kapısından geçen YENİ bir gerçek olay seç (web aramasıyla; §3 doğrulama aynen). Aynı hikâyeyi yeniden anlatma.
+2. Slot 2 ve 4 çakışmasın: slot 2 kalıbın 1. sıradaki adayını, slot 4 2. sıradakini alır; aynı gün aynı konu seçilmez (LOG kontrol).
+3. Bölüm kimliği: `TH_<YYYYMMDD>_S<slot>_<kisa-konu>`; LOG `note`'una `pattern_of=<kaynak episode>` ve `story_standard_v4` yaz.
 
 ## 3. Doğrulama (VERITAS) — doğrulanmayan video YÜKLENMEZ
 - Her olgusal cümle için EN AZ 2 bağımsız güvenilir kaynak aç (WebFetch): ansiklopedi/Smithsonian/BBC/Britannica/üniversite/arşiv. Wikipedia tek başına yeterli değil.
 - Mit/rivayet olanı (yalnız eğlenceli anlatılan) "reportedly" diye çerçevele ya da konuyu at. Rakamı kaynakta gördüğün gibi yaz; uydurma ya da yuvarlayarak abartma yok.
 - Kaynak listesi (başlık + URL) açıklamaya girer.
 
-## 4. Senaryo (QUILL) — izlenme kuralları
-- Süre 28–40 sn (hedef 30–36). 6–8 sahne, en çok ~85 kelime, kısa cümleler.
+## 4. Senaryo (QUILL) — izlenme kuralları (süre/kanca/son/başlık için STORY_STANDARD v4 geçerli; aşağıdaki maddeler yalnız onunla çelişmediği yerde)
+- Süre 55–66 sn (STORY_STANDARD v4; eskiden 28–40). 9–12 sahne, ~200–245 kelime, kısa cümleler.
 - 0. KARE: kanca metni ilk karede TAM okunur (boş sahne, açılış animasyonu, logo YOK). İlk cümle aynı zamanda kanca: şaşırtıcı iddia ya da soru; ilk 3 sn'de biter.
 - İzleyici kaydırmasın: her 2–4 sn'de görsel olay (damga, patlama, kamera sarsıntısı, beyaz flaş kesme, karakter hareketi); ses vuruşları görsele oturur; kelime kelime altyazı.
 - Hikâye sırası: kanca → bağlam → dönüm noktası → sonuç/şaşırtıcı son → TEK kısa soru (≤8 kelime, yorum çağrısı; ör. "Would you have fallen for it?").
 - Ton: eğlenceli ama saygılı. Şiddet ayrıntısı, kan, ölüm şakası, trajedi eğlencesi, nefret/ayrımcılık, güncel siyaset, dini hakaret YOK. Gerçek ve yaşayan özel kişi yok; ölmüş tarihî kişiler serbest. 
 - Tekrar yasağı: son 3 videodan farklı mekân, renk paleti, kamera düzeni, müzik tempo/melodisi. Kopya şablon video yayınlanmaz.
 
-## 4b. Büyüme kuralları (kullanıcı onayı 5 Aralık 2026; §4 ile çelişirse bu geçerli)
+## 4b. Büyüme kuralları (5 Aralık 2026) — v4 ile KISMEN İPTAL: "you" bağlantısı, PAYLAŞIM ANI, YORUM SORUSU ve DÖNGÜ maddeleri artık UYGULANMAZ; kanca 7 kelime/2 sn kuralı yerine STORY_STANDARD §2; konu filtresi STORY_STANDARD §1 ile birlikte geçerli
 Veri: en iyi Truetoon videosu Eiffel dolandırıcısı (≈1.200 izlenme); tüm kanallarda videolar ilk test havuzunda kalıyor, paylaşım/yorum sıfır. Kural seti bunu kırmak için:
 - KONU FİLTRESİ: önce "bir kişi + inanılmaz yaptığı şey" (dolandırıcılar, sahtekârlar, tuhaf savaşlar, absürt yasalar, akıl almaz kaçışlar, şans eseri buluşlar). Tarihle, yıl sayısıyla ya da kavramla açılan soyut konular (antlaşma, ekonomi politikası) seçilmez.
 - KANCA (0. kare): kişi + yaptığı inanılmaz şey çizimde ve metinde aynı anda; izleyiciye "you" ile bağla. Örnek: "This man sold the Eiffel Tower. Twice." / "Would you buy a tower from this man?" Yıl ya da yer adıyla açılış ("In 1859…") YASAK; yıl en erken 2. sahnede.
@@ -80,7 +82,7 @@ Depo kökündeki `VISUAL_STANDARD.md`'yi oku ve uygula; bu bölüm ile görev pr
 
 ## 6. Kalite kapısı (NANA) — geçmeyen video YÜKLENMEZ
 - 0. kare ve her sahneden kare: kanca 0. karede okunuyor, yazım/büyük-küçük harf doğru, metin kırpılmıyor, altyazı karaktere/başlığa binmiyor, bozuk çizim yok.
-- ffprobe: H.264 + AAC, 1080x1920, 30 fps, süre 28–40 sn, < 50 MB; ses -17…-15 LUFS (ffmpeg `loudnorm`/`ebur128` ile ölç); ses sessiz değil.
+- ffprobe: H.264 + AAC, 1080x1920, 30 fps, süre 55–66 sn (STORY_STANDARD v4), < 50 MB; ses −15…−14 LUFS, true peak ≤ −1 dBTP (ffmpeg `loudnorm`/`ebur128` ile ölç); ses sessiz değil.
 - Ses/anlatım anlaşılır; İngilizce doğru; tüm rakamlar §3 kaynaklarıyla eşleşiyor.
 - Marka, logo, gerçek müzik, başka kanalın karakteri/başlığı yok.
 - Görsel v2 (VISUAL_STANDARD §7): final dosyada ≥2 vay çekimi, eklemelerin üstünde altyazı okunuyor, YZ görselinde yazı/bozukluk yok, 1,2 sn'den uzun donuk kare yok.
