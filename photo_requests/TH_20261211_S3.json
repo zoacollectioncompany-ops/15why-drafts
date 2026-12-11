@@ -1,0 +1,21 @@
+{
+ "id": "TH_20261211_S3",
+ "assets": [
+  {
+   "name": "voigt",
+   "query": "Wilhelm Voigt Hauptmann von Köpenick uniform",
+   "orient": "portrait"
+  },
+  {
+   "name": "voigt2",
+   "query": "Captain of Köpenick 1906 photograph",
+   "orient": "portrait"
+  },
+  {
+   "name": "rathaus",
+   "query": "Rathaus Köpenick",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
