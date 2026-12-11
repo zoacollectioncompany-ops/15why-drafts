@@ -1,0 +1,17 @@
+{
+ "id": "TH_20261211_S2c",
+ "assets": [
+  {
+   "name": "cochrane",
+   "query": "Lord Cochrane portrait 1807",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "hero": {
+   "url": "https://export-download.canva.com/EaSHQ/DAHdbSEaSHQ/-1/0/0001-5418355294820680410.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T001551Z&X-Amz-Expires=53330&X-Amz-Signature=0b5f6aee2f21ccd8d1e5d58a6c6bb0de261bd1cafaccb02e5567fbf32e9d475a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2015%3A04%3A41%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
