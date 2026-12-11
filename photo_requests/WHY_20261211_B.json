@@ -1,0 +1,16 @@
+{
+ "id": "WHY_20261211_B",
+ "assets": [
+  {
+   "name": "stomach",
+   "query": "stomach anatomy",
+   "orient": "portrait"
+  },
+  {
+   "name": "food",
+   "query": "empty plate",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
