@@ -1,0 +1,3 @@
+[{"start": 8.4, "end": 11.2, "clip": "/tmp/kp/s_voigt.mp4", "caption": [[8.4, 9.8, "WILHELM VOIGT"], [9.8, 11.2, "REAL PHOTO", "#ffc83d"]], "caption_y": 1480, "source": "Bain News Service photo", "flash": true},
+ {"start": 28.5, "end": 31.4, "clip": "/tmp/kp/s_dio.mp4", "caption": [[28.5, 30.0, "KÖPENICK"], [30.0, 31.4, "EVERY EXIT", "#ffc83d"]], "caption_y": 1480, "flash": true},
+ {"start": 49.9, "end": 52.5, "clip": "/tmp/kp/s_news.mp4", "caption": [[49.9, 51.2, "CAUGHT"], [51.2, 52.5, "REAL NEWSPAPER", "#ffc83d"]], "caption_y": 1480, "source": "Berliner Lokal-Anzeiger, 26 Oct 1906", "flash": true}]
