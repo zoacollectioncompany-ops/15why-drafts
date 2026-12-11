@@ -1,0 +1,18 @@
+{
+ "id": "TH_20261211_S2c",
+ "items": [
+  {
+   "slot": "hero",
+   "file": "hero.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "cochrane",
+   "file": null,
+   "query": "Lord Cochrane portrait 1807",
+   "errors": []
+  }
+ ]
+}
