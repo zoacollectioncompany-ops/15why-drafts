@@ -1,0 +1,44 @@
+{
+ "id": "TH_20261211_S2b",
+ "items": [
+  {
+   "slot": "exchange",
+   "file": "exchange.jpg",
+   "query": "Stock Exchange Microcosm of London",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Microcosm_of_London_Plate_075_-_New_Stock_Exchange_%28tone%29.jpg/1920px-Microcosm_of_London_Plate_075_-_New_Stock_Exchange_%28tone%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) Joh",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_075_-_New_Stock_Exchange_(tone).jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "cochrane",
+   "file": null,
+   "query": "Thomas Cochrane Dundonald",
+   "errors": [
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/fd/C._J._Stanila",
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/9/96/Thomas_Cochra"
+   ]
+  },
+  {
+   "slot": "telegraph",
+   "file": "telegraph.jpg",
+   "query": "shutter telegraph",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Coast_telegraph%2C_semaphore_or_signaling_post_at_Scheveningen%2C_1799.jpg/1920px-Coast_telegraph%2C_semaphore_or_signaling_post_at_Scheveningen%2C_1799.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "AnonymousUnknown author",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Coast_telegraph,_semaphore_or_signaling_post_at_Scheveningen,_1799.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "exchange2",
+   "file": "exchange2.jpg",
+   "query": "Royal Exchange London 1810",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Microcosm_of_London_Plate_067_-_Royal_Exchange_%28tone_and_colour%29.jpg/1920px-Microcosm_of_London_Plate_067_-_Royal_Exchange_%28tone_and_colour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) Joh",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_067_-_Royal_Exchange_(tone_and_colour).jpg",
+   "license": "Public domain"
+  }
+ ]
+}
