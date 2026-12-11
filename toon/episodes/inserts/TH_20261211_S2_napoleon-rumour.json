@@ -1,0 +1,7 @@
+[
+ {"start": 3.7, "end": 5.85, "clip": "shots/hero.mp4", "caption_y": 1480,
+  "caption": [[3.7, 4.75, "ONE IN THE MORNING"], [4.75, 5.85, "A LITTLE PORT TOWN", "#ffd23f"]]},
+ {"start": 26.9, "end": 29.35, "clip": "shots/exchange.mp4", "caption_y": 1480,
+  "caption": [[26.9, 28.05, "AT THE STOCK EXCHANGE"], [28.05, 29.35, "BONDS SOARED", "#ffd23f"]],
+  "source": "Real 1809 print of the London Stock Exchange"}
+]
