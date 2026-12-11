@@ -71,7 +71,7 @@ Vuruşlar (süreye oranla):
 |---|---|---|---|
 | Money Mechanics | **55–66 sn** (hedef 60) | 200–245 | Konu: paranın/fiyatın/kuralın arkasındaki gerçek bir kişinin tuhaf eylemi (dolandırıcılık, açık bulan müşteri, şirketin hilesi, tuhaf para yasası). Somut nesne kuralı sürer. QA aracının süre/karakter sınırları bu aralığa göre yamanır (birikimli code-patch). |
 | Truetoon | **55–66 sn** (hedef 60) | 200–245 | Varyasyon slotları (2 ve 4) artık **aynı hikâyeyi yeniden anlatmaz**; onlar da özgün hikâye üretir (kopya hikâye kuralı §1). TOPICS.md §1 kapısından geçirilir; ünlü/çok anlatılmış hikâyeler (Eiffel, Emu War, Christmas Truce vb.) elenir. |
-| 15 WHY? | **20–30 sn** (kanal adı "15 Seconds"; ara çözüm, kullanıcı kararı bekleniyor) | 70–110 | Konu kapısının "kişi + eylem" şartı esnetilir: soru yerine **bir kişinin ya da olayın tuhaf eylemiyle aç** ("In 1950, a doctor fed 400 kids sugar on purpose…"), "You see," ile açıkla, cevap sonda, vurucu kelimede bit. Başlık §5 (soru işaretli "Why does…?" başlıkları KALKAR → "Why Sailors…", "The Trick That…"). Sağ üst sayaç ve A/B/C şık sahnesi isteğe bağlı. |
+| 15 WHY? | **13–17 sn** (kullanıcı 11 Aralık 2026: "Eskisi gibi 13–17 sn") | 45–60 | Süre değişmez; kanca, "You see,", cevap sonda, vurucu son kelime, başlık §5 ve -14 LUFS uygulanır. Soru yerine bir kişinin/olayın tuhaf eylemiyle aç; hook ≤2 sn, cevap son 5 sn'de. Ayrıntı: ofis CHANNEL_BIBLE §12. |
 
 ## 10. Ölçüm
 Yeni videolar (`story_standard_v4`) eski videolarla **aynı yaşta** (yayından 72 saat sonra) karşılaştırılır: YouTube izlenme, Instagram ilk 3 sn atlama, TikTok tamamlama. Haftalık analizde ilk 3 / son 3 video §1–§5 maddeleriyle yan yana konur.
