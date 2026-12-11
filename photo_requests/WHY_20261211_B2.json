@@ -1,0 +1,11 @@
+{
+ "id": "WHY_20261211_B2",
+ "assets": [],
+ "urls": {
+  "hero": {
+   "url": "https://export-download.canva.com/gjz8o/DAHdcKgjz8o/-1/0/0001-5071578128591557140.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T134408Z&X-Amz-Expires=15973&X-Amz-Signature=21a9fbb6611ff42231211830ef0ebc19ff08a733587f830226db02bdfa803509&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Fri%2C%2011%20Dec%202026%2018%3A10%3A21%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
