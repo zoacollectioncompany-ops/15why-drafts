@@ -1,0 +1,26 @@
+{
+ "id": "TH_20261211_S2b",
+ "assets": [
+  {
+   "name": "exchange",
+   "query": "Stock Exchange Microcosm of London",
+   "orient": "portrait"
+  },
+  {
+   "name": "cochrane",
+   "query": "Thomas Cochrane Dundonald",
+   "orient": "portrait"
+  },
+  {
+   "name": "telegraph",
+   "query": "shutter telegraph",
+   "orient": "portrait"
+  },
+  {
+   "name": "exchange2",
+   "query": "Royal Exchange London 1810",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
