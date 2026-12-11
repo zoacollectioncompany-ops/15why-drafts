@@ -1,0 +1,31 @@
+{
+ "id": "TH_20261211_S1",
+ "assets": [
+  {
+   "name": "lake",
+   "query": "Raising block of buildings Lake Street Chicago 1860",
+   "orient": "landscape"
+  },
+  {
+   "name": "briggs",
+   "query": "Briggs House Chicago raising",
+   "orient": "landscape"
+  },
+  {
+   "name": "tremont",
+   "query": "Tremont House Chicago",
+   "orient": "landscape"
+  },
+  {
+   "name": "pullman",
+   "query": "George Pullman portrait",
+   "orient": "portrait"
+  },
+  {
+   "name": "raise2",
+   "query": "Raising of Chicago",
+   "orient": "landscape"
+  }
+ ],
+ "urls": {}
+}
