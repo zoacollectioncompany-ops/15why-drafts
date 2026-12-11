@@ -1,0 +1,55 @@
+{
+ "id": "TH_20261211_S1",
+ "items": [
+  {
+   "slot": "lake",
+   "file": "lake.jpg",
+   "query": "Raising block of buildings Lake Street Chicago 1860",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Street_Raising_on_Lake_Street.jpg/1920px-Street_Raising_on_Lake_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Edward Mendel",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Raising_on_Lake_Street.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "briggs",
+   "file": "briggs.jpg",
+   "query": "Briggs House Chicago raising",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Briggs_house.jpg/1920px-Briggs_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "unknown..\nJonathanriley at English Wikipedia.\n\nLater version(s) were uploaded by",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Briggs_house.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "tremont",
+   "file": "tremont.jpg",
+   "query": "Tremont House Chicago",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2xyL3NtaXRoc25zYWFtMTk2NjQ4NDgxLWltYWdlLmpwZw.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/8849912/tremont-house-chicago",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "pullman",
+   "file": "pullman.jpg",
+   "query": "George Pullman portrait",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L3NtaXRoc25ucGducGc4MDc1LWltYWdlLmpwZw.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/7893754/george-mortimer-pullman",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "raise2",
+   "file": "raise2.jpg",
+   "query": "Raising of Chicago",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Street_Raising_on_Lake_Street.jpg/1920px-Street_Raising_on_Lake_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Edward Mendel",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Raising_on_Lake_Street.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
