@@ -1,0 +1,31 @@
+{
+ "id": "TH_20261211_S2",
+ "items": [
+  {
+   "slot": "exchange",
+   "file": null,
+   "query": "Microcosm of London Stock Exchange 1809 Rowlandson Pugin",
+   "errors": []
+  },
+  {
+   "slot": "cochrane",
+   "file": null,
+   "query": "Thomas Cochrane 10th Earl of Dundonald portrait painting",
+   "errors": [
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/6/60/Lord_Cochrane"
+   ]
+  },
+  {
+   "slot": "telegraph",
+   "file": null,
+   "query": "Admiralty shutter telegraph 1795 Murray",
+   "errors": []
+  },
+  {
+   "slot": "exchange2",
+   "file": null,
+   "query": "Royal Exchange London 19th century engraving",
+   "errors": []
+  }
+ ]
+}
