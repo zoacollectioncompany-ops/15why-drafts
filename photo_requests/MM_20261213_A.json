@@ -1,0 +1,31 @@
+{
+ "id": "MM_20261213_A",
+ "assets": [
+  {
+   "name": "packroom",
+   "query": "vintage workshop",
+   "orient": "portrait"
+  },
+  {
+   "name": "lab",
+   "query": "chemistry lab",
+   "orient": "portrait"
+  },
+  {
+   "name": "toyshop",
+   "query": "toy store",
+   "orient": "portrait"
+  },
+  {
+   "name": "newsroom",
+   "query": "typewriter office",
+   "orient": "portrait"
+  },
+  {
+   "name": "space",
+   "query": "moon space",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
