@@ -1,0 +1,39 @@
+{
+ "id": "TT_20261212_2",
+ "items": [
+  {
+   "slot": "press",
+   "file": "press.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "lisbon",
+   "file": "lisbon.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "office",
+   "file": "office.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "inspect",
+   "file": "inspect.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "note",
+   "file": null,
+   "query": "Portugal 500 escudos 1922 Vasco da Gama banknote",
+   "errors": []
+  }
+ ]
+}
