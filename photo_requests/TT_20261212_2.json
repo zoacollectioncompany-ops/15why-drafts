@@ -1,0 +1,32 @@
+{
+ "id": "TT_20261212_2",
+ "assets": [
+  {
+   "name": "note",
+   "query": "Portugal 500 escudos 1922 Vasco da Gama banknote",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {
+  "press": {
+   "url": "https://export-download.canva.com/T-rmE/DAHdhYT-rmE/-1/0/0001-7310993134604145689.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T074653Z&X-Amz-Expires=28623&X-Amz-Signature=0607195d744c1f9db76e1ceb42dc2677d72232eed0007332d5d0ee4af18de33e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2015%3A43%3A56%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "lisbon": {
+   "url": "https://export-download.canva.com/HU3Ss/DAHdhUHU3Ss/-1/0/0001-4559293762579349755.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T124042Z&X-Amz-Expires=11238&X-Amz-Signature=d0bb78f3fc28643da682cab46ecb078c7a52b114bc21f3ad96ee5e53aa325a2b&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2015%3A48%3A00%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "office": {
+   "url": "https://export-download.canva.com/xzqFY/DAHdhWxzqFY/-1/0/0001-2836666905603027595.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T164604Z&X-Amz-Expires=80848&X-Amz-Signature=c8e9c3bbad89b4ec9d45cd96e7a8b285e82a605e65e019e79f5767c4c87e465a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2015%3A13%3A32%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "inspect": {
+   "url": "https://export-download.canva.com/ByLB4/DAHdhYByLB4/-1/0/0001-376575609063044172.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T083752Z&X-Amz-Expires=26115&X-Amz-Signature=eb23c951ededb1e7214b525bf6d4333adf00287b21fadb3727042a9fa187480a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2015%3A53%3A07%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
