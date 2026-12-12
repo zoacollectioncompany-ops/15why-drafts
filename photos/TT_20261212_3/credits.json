@@ -1,0 +1,33 @@
+{
+ "id": "TT_20261212_3",
+ "items": [
+  {
+   "slot": "office",
+   "file": "office.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "jeweler",
+   "file": "jeweler.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "london",
+   "file": "london.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "mesa",
+   "file": "mesa.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  }
+ ]
+}
