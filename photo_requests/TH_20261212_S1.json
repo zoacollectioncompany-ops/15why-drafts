@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261212_S1",
+ "assets": [
+  {
+   "name": "demo",
+   "query": "Elisha Otis elevator demonstration 1854",
+   "orient": "portrait"
+  },
+  {
+   "name": "palace",
+   "query": "New York Crystal Palace 1853",
+   "orient": "landscape"
+  },
+  {
+   "name": "otis",
+   "query": "Elisha Graves Otis portrait",
+   "orient": "portrait"
+  },
+  {
+   "name": "store",
+   "query": "Haughwout Building New York",
+   "orient": "portrait"
+  },
+  {
+   "name": "patent",
+   "query": "Otis elevator patent drawing 1861",
+   "orient": "portrait"
+  },
+  {
+   "name": "demo2",
+   "query": "Elisha Otis free-fall safety demonstration Crystal Palace",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
