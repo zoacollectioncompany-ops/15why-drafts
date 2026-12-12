@@ -1,0 +1,61 @@
+{
+ "id": "TH_20261212_S1",
+ "items": [
+  {
+   "slot": "demo",
+   "file": "demo.jpg",
+   "query": "Elisha Otis elevator demonstration 1854",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Elisha_OTIS_1854.jpg/1920px-Elisha_OTIS_1854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Unknown authorUnknown author",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "palace",
+   "file": "palace.jpg",
+   "query": "New York Crystal Palace 1853",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/New_York_Crystal_Palace.jpg/1920px-New_York_Crystal_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Karl Gildemeister",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Crystal_Palace.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "otis",
+   "file": null,
+   "query": "Elisha Graves Otis portrait",
+   "errors": []
+  },
+  {
+   "slot": "store",
+   "file": "store.jpg",
+   "query": "Haughwout Building New York",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/E.V._Haughwout_Building_%2852142427309%29.jpg/1920px-E.V._Haughwout_Building_%2852142427309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "ajay_suresh",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:E.V._Haughwout_Building_(52142427309).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "patent",
+   "file": "patent.jpg",
+   "query": "Otis elevator patent drawing 1861",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg/1920px-Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "\nUnknown authorUnknown author or not provided",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "demo2",
+   "file": "demo2.jpg",
+   "query": "Elisha Otis free-fall safety demonstration Crystal Palace",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Elisha_OTIS_1854.jpg/1920px-Elisha_OTIS_1854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Unknown authorUnknown author",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
