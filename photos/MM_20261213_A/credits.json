@@ -1,0 +1,55 @@
+{
+ "id": "MM_20261213_A",
+ "items": [
+  {
+   "slot": "packroom",
+   "file": "packroom.jpg",
+   "query": "vintage workshop",
+   "url": "https://live.staticflickr.com/2949/15220028880_033d585f93_b.jpg",
+   "author": "Bellafaye Garden",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/51796626@N03/15220028880",
+   "license": "BY 2.0"
+  },
+  {
+   "slot": "lab",
+   "file": "lab.jpg",
+   "query": "chemistry lab",
+   "url": "https://live.staticflickr.com/7554/16148918102_051282b9f8_b.jpg",
+   "author": "todd.vision",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/16894927@N08/16148918102",
+   "license": "BY 2.0"
+  },
+  {
+   "slot": "toyshop",
+   "file": "toyshop.jpg",
+   "query": "toy store",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Toy_store_in_Hiroo.jpg/1920px-Toy_store_in_Hiroo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Syced",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Toy_store_in_Hiroo.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "newsroom",
+   "file": "newsroom.jpg",
+   "query": "typewriter office",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxNzQwMTY2LXdpa2ltZWRpYS1pbWFnZS1rb3diaTB0dC5qcGc.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/3283395/free-photo-image-desk-workspace-office-laptop",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "space",
+   "file": "space.jpg",
+   "query": "moon space",
+   "url": "https://live.staticflickr.com/65535/52302207952_d3b27ae58f_b.jpg",
+   "author": "James Webb Space Telescope",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/50785054@N03/52302207952",
+   "license": "BY 2.0"
+  }
+ ]
+}
