@@ -1,0 +1,26 @@
+{
+ "id": "TT_20261212_3",
+ "assets": [],
+ "urls": {
+  "office": {
+   "url": "https://export-download.canva.com/zIuqk/DAHdi-zIuqk/-1/0/0001-5949780172570632115.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T093523Z&X-Amz-Expires=40421&X-Amz-Signature=ae82f79b3cd83cdc000b94f69e89076c079d7116825d697a0604726f69802da8&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2020%3A49%3A04%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "jeweler": {
+   "url": "https://export-download.canva.com/VPHMw/DAHdi-VPHMw/-1/0/0001-6531870427332662775.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T072429Z&X-Amz-Expires=47035&X-Amz-Signature=7fb9ac6a467b2189ca2977b0dfbbebf02feaa85761eafb4a6f9c9134167f2af6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2020%3A28%3A24%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "london": {
+   "url": "https://export-download.canva.com/1z2CM/DAHdi-1z2CM/-1/0/0001-4466969995822360817.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T042138Z&X-Amz-Expires=59094&X-Amz-Signature=7c31ba5fc87f0e2f785c3033624e6fd75b8b6e886a21b5debecf3b442adb8d8a&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2020%3A46%3A32%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "mesa": {
+   "url": "https://export-download.canva.com/xkfho/DAHdiwxkfho/-1/0/0001-6690622314627271403.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261211%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T200835Z&X-Amz-Expires=88436&X-Amz-Signature=703485de38f3ddea33342738c7c26244fd188996472304676f99b1c82f081ba3&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2012%20Dec%202026%2020%3A42%3A31%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
