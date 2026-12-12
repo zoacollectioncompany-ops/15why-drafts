@@ -1,0 +1,26 @@
+{
+ "id": "WHY_E027",
+ "items": [
+  {
+   "slot": "living",
+   "file": "living.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "gut",
+   "file": "gut.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "hall",
+   "file": "hall.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  }
+ ]
+}
