@@ -1,0 +1,65 @@
+{
+ "id": "TH_20261213_S1",
+ "items": [
+  {
+   "slot": "station",
+   "file": "station.jpg",
+   "query": "Beach Pneumatic Transit station",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/General_design_for_stations_-_Broadway_Underground_Railway_LCCN2006677426.tif/lossy-page1-1280px-General_design_for_stations_-_Broadway_Underground_Railway_LCCN2006677426.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:General_design_for_stations_-_Broadway_Underground_Railway_LCCN2006677426.tif",
+   "license": "Public domain"
+  },
+  {
+   "slot": "car",
+   "file": "car.jpg",
+   "query": "Beach Pneumatic Transit car",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Beach%27s_pneumatic_subway%2C_Broadway%2C_N.Y.C.%29-_73659_-_Entrance_to_tunnel%2C_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in;_73660_-_Interior_of_the_passenger_car;_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.tif",
+   "license": "Public domain"
+  },
+  {
+   "slot": "tunnel",
+   "file": "tunnel.jpg",
+   "query": "Beach Pneumatic Transit tunnel",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Beach%27s_pneumatic_subway%2C_Broadway%2C_N.Y.C.%29-_73659_-_Entrance_to_tunnel%2C_with_passenger_car_coming_in%3B_73660_-_Interior_of_the_passenger_car%3B_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Beach%27s_pneumatic_subway,_Broadway,_N.Y.C.)-_73659_-_Entrance_to_tunnel,_with_passenger_car_coming_in;_73660_-_Interior_of_the_passenger_car;_73661_-_Advancing_the_shield_-_interior_of_the_LCCN99614075.tif",
+   "license": "Public domain"
+  },
+  {
+   "slot": "beach",
+   "file": "beach.jpg",
+   "query": "Alfred Ely Beach",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alfred_Ely_Beach_High_School-07.jpg/1920px-Alfred_Ely_Beach_High_School-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Myotus",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Ely_Beach_High_School-07.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "blower",
+   "file": "blower.jpg",
+   "query": "Beach Pneumatic Transit 1870",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Beach_Pneumatic_plan.jpg/1920px-Beach_Pneumatic_plan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Scientific American",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Beach_Pneumatic_plan.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "broadway",
+   "file": "broadway.jpg",
+   "query": "Broadway New York 1860",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA3L21pYTgxMTg0LWltYWdlLmpwZw.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/7431927/photo-image-person-house-public-domain",
+   "license": "CC0 1.0"
+  }
+ ]
+}
