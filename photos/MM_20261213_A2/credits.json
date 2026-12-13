@@ -1,0 +1,40 @@
+{
+ "id": "MM_20261213_A2",
+ "items": [
+  {
+   "slot": "packroom",
+   "file": "packroom.jpg",
+   "source": "Canva AI (generate-image), media id MAHdj7r901g",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "lab",
+   "file": "lab.jpg",
+   "source": "Canva AI (generate-image), media id MAHdj7V6JUc",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "toyshop",
+   "file": "toyshop.jpg",
+   "source": "Canva AI (generate-image), media id MAHdj1Mbsjg",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "newsroom",
+   "file": "newsroom.jpg",
+   "source": "Canva AI (generate-image), media id MAHdj5Tafjo",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "space",
+   "file": "space.jpg",
+   "source": "Canva AI (generate-image), media id MAHdj5aw1jQ",
+   "license": "Canva content license",
+   "author": ""
+  }
+ ]
+}
