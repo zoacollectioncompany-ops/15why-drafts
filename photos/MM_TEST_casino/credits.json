@@ -1,0 +1,26 @@
+{
+ "id": "MM_TEST_casino",
+ "items": [
+  {
+   "slot": "bedroom",
+   "file": "bedroom.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "city",
+   "file": "city.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "rooftop",
+   "file": "rooftop.jpg",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  }
+ ]
+}
