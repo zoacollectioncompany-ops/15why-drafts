@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261213_S1",
+ "assets": [
+  {
+   "name": "station",
+   "query": "Beach Pneumatic Transit station",
+   "orient": "landscape"
+  },
+  {
+   "name": "car",
+   "query": "Beach Pneumatic Transit car",
+   "orient": "landscape"
+  },
+  {
+   "name": "tunnel",
+   "query": "Beach Pneumatic Transit tunnel",
+   "orient": "landscape"
+  },
+  {
+   "name": "beach",
+   "query": "Alfred Ely Beach",
+   "orient": "portrait"
+  },
+  {
+   "name": "blower",
+   "query": "Beach Pneumatic Transit 1870",
+   "orient": "landscape"
+  },
+  {
+   "name": "broadway",
+   "query": "Broadway New York 1860",
+   "orient": "landscape"
+  }
+ ],
+ "urls": {}
+}
