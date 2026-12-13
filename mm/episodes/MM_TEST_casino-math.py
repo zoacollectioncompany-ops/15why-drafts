@@ -75,7 +75,7 @@ def bell(d, x, y, r):
 
 def reels(d, Wp, Hp, syms, offs=(0, 0, 0), win=False):
     """Three-reel slot window, centre row at Hp*.50. syms: per reel list of 3 symbols (top, mid, bottom); offs: reel scroll in rows."""
-    x0, x1, yc = Wp * .15, Wp * .85, Hp * .41; rw = (x1 - x0) / 3; rh = rw * 1.05
+    x0, x1, yc = Wp * .15, Wp * .85, Hp * .43; rw = (x1 - x0) / 3; rh = rw * .92
     d.rounded_rectangle([x0 - 40, yc - rh * 1.6, x1 + 40, yc + rh * 1.6], 70, fill=(120, 30, 60, 255), outline=INK, width=16)
     for i in range(3):
         rx0 = x0 + i * rw + 12; rx1 = x0 + (i + 1) * rw - 12
@@ -98,7 +98,7 @@ def ins_jackpot(t):
     spin = 0 if on else (t * 9) % 3
     reels(d, Wp, Hp, [["b", "7", "c"], ["c", "7", "b"], ["b", "7", "c"]], offs=(0, 0, 0) if on else (spin, (spin + 1) % 3, (spin + 2) % 3), win=on)
     if on:
-        d.text((Wp / 2, Hp * .135), "$50,000", font=font(Wp * .17), fill=(255, 214, 64), anchor="mm", stroke_width=14, stroke_fill=(16, 12, 22))
+        d.text((Wp / 2, Hp * .15), "$50,000", font=font(Wp * .17), fill=(255, 214, 64), anchor="mm", stroke_width=14, stroke_fill=(16, 12, 22))
     if len(_J) < 200: _J[k] = im
     return im
 _R = {}
@@ -133,14 +133,14 @@ def ins_nearmiss(t):
     t_stop = W("past", 10, lead=0.2); t_go = W("cherries,", 10, lead=0.3)
     if t < t_go: o3 = (t * 9) % 3; k = ("a", round(t * 15))
     elif t < t_stop:
-        u = (t - t_go) / (t_stop - t_go); o3 = 1.0 + 2.0 * (1 - u) ** 2; k = ("b", round(t * 30))
-    else: o3 = 1.0; k = "end"
+        u = (t - t_go) / (t_stop - t_go); o3 = 0.35 + 2.0 * (1 - u) ** 2; k = ("b", round(t * 30))
+    else: o3 = 0.35; k = "end"
     if k in _N: return _N[k]
     Wp, Hp = plate_size("vault"); im = Image.new("RGBA", (Wp, Hp), (8, 16, 20, 160)); d = ImageDraw.Draw(im)
-    # reel 3 strip: row index 1 (centre) would be the cherry at offset 0; offset 1.0 shows the cherry just ABOVE the line
-    reels(d, Wp, Hp, [["b", "c", "7"], ["7", "c", "b"], ["b", "c", "7"]], offs=(0, 0, o3 % 3))
+    # reel 3: no cherry while spinning; then the cherry slides down from above and stops ~1/3 row short of the line
+    reels(d, Wp, Hp, [["b", "c", "7"], ["7", "c", "b"], ["b", "7", "b"] if t < t_go else ["b", "c", "7"]], offs=(0, 0, o3 % 3))
     if k == "end":
-        d.text((Wp / 2, Hp * .135), "NEAR MISS", font=font(Wp * .13), fill=(255, 214, 64), anchor="mm", stroke_width=12, stroke_fill=(16, 12, 22))
+        d.text((Wp / 2, Hp * .15), "NEAR MISS", font=font(Wp * .13), fill=(255, 214, 64), anchor="mm", stroke_width=12, stroke_fill=(16, 12, 22))
     if len(_N) < 300: _N[k] = im
     return im
 _B = {}
