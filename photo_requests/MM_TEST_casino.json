@@ -1,0 +1,21 @@
+{
+ "id": "MM_TEST_casino",
+ "assets": [],
+ "urls": {
+  "bedroom": {
+   "url": "https://export-download.canva.com/rZfSA/DAHdjwrZfSA/-1/0/0006-5072704225738297854.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T120158Z&X-Amz-Expires=10164&X-Amz-Signature=006902ca5475b48deee7d7255a0ad577f0b8743ddbb0c65b3fd822eb50a80851&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2014%3A51%3A22%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "city": {
+   "url": "https://export-download.canva.com/rZfSA/DAHdjwrZfSA/-1/0/0007-5072704225738297854.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T134921Z&X-Amz-Expires=92591&X-Amz-Signature=5d701567d81ba4b685dcddf943749273810d592dd88a7ba7912ea7e7d0479edc&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2015%3A32%3A32%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  },
+  "rooftop": {
+   "url": "https://export-download.canva.com/rZfSA/DAHdjwrZfSA/-1/0/0008-5072704225738297854.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T075111Z&X-Amz-Expires=25905&X-Amz-Signature=1a813c88d4b57e49cbe090061cc7becd3c6825064ce56bdaa3094d44680aa4a6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2015%3A02%3A56%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
