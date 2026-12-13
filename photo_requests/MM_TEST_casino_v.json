@@ -1,0 +1,11 @@
+{
+ "id": "MM_TEST_casino_v",
+ "assets": [],
+ "urls": {
+  "vault": {
+   "url": "https://export-download.canva.com/rZfSA/DAHdjwrZfSA/-1/0/0009-5451006594101901659.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T161536Z&X-Amz-Expires=82907&X-Amz-Signature=386aca7778dbd54608257a9a8564badc1934f8789acbfb280b4bbc01fd651e6e&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sun%2C%2013%20Dec%202026%2015%3A17%3A23%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
