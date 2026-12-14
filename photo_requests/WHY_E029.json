@@ -1,0 +1,11 @@
+{
+ "id": "WHY_E029",
+ "assets": [],
+ "urls": {
+  "kitchen": {
+   "url": "https://export-download.canva.com/klv50/DAHdiLklv50/-1/0/0002-8654191942285829354.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261214%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261214T064754Z&X-Amz-Expires=40122&X-Amz-Signature=267ed2f0c4524e372dde4dcc705a644942abc3df002f3971e2c3eedfc50cab6d&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2017%3A56%3A36%20GMT",
+   "source": "Canva AI (generate-image)",
+   "license": "Canva content license"
+  }
+ }
+}
