@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261214_S1",
+ "assets": [
+  {
+   "name": "bray",
+   "query": "W. Reginald Bray",
+   "orient": "portrait"
+  },
+  {
+   "name": "bray2",
+   "query": "Reginald Bray posted himself",
+   "orient": "portrait"
+  },
+  {
+   "name": "postman",
+   "query": "postman London 1900",
+   "orient": "landscape"
+  },
+  {
+   "name": "gpo",
+   "query": "General Post Office London St Martin's le Grand 1900",
+   "orient": "landscape"
+  },
+  {
+   "name": "foresthill",
+   "query": "Forest Hill London 1900s postcard",
+   "orient": "landscape"
+  },
+  {
+   "name": "pillarbox",
+   "query": "Victorian postman letter carrier uniform",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
