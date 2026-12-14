@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261214_S1b",
+ "assets": [
+  {
+   "name": "postmen",
+   "query": "Edwardian postmen",
+   "orient": "landscape"
+  },
+  {
+   "name": "postman1900",
+   "query": "postman 1900 England",
+   "orient": "landscape"
+  },
+  {
+   "name": "messenger",
+   "query": "telegraph messenger boy",
+   "orient": "landscape"
+  },
+  {
+   "name": "postoffice",
+   "query": "post office counter 1900",
+   "orient": "landscape"
+  },
+  {
+   "name": "terrier",
+   "query": "Irish Terrier 1900",
+   "orient": "portrait"
+  },
+  {
+   "name": "guide",
+   "query": "Post Office Guide 1900",
+   "orient": "portrait"
+  }
+ ],
+ "urls": {}
+}
