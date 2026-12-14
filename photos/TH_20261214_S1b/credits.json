@@ -1,0 +1,47 @@
+{
+ "id": "TH_20261214_S1b",
+ "items": [
+  {
+   "slot": "postmen",
+   "file": null,
+   "query": "Edwardian postmen",
+   "errors": []
+  },
+  {
+   "slot": "postman1900",
+   "file": null,
+   "query": "postman 1900 England",
+   "errors": []
+  },
+  {
+   "slot": "messenger",
+   "file": null,
+   "query": "telegraph messenger boy",
+   "errors": []
+  },
+  {
+   "slot": "postoffice",
+   "file": null,
+   "query": "post office counter 1900",
+   "errors": []
+  },
+  {
+   "slot": "terrier",
+   "file": "terrier.jpg",
+   "query": "Irish Terrier 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jack_Russell_Terrier_Dog_on_wicker_chair%2C_Kilternan_Abbey%2C_Golden_Ball%2C_Ireland_circa_1895.jpg/1920px-Jack_Russell_Terrier_Dog_on_wicker_chair%2C_Kilternan_Abbey%2C_Golden_Ball%2C_Ireland_circa_1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Robert Augustus Henry L'Estrange",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_Dog_on_wicker_chair,_Kilternan_Abbey,_Golden_Ball,_Ireland_circa_1895.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "guide",
+   "file": null,
+   "query": "Post Office Guide 1900",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51957242928_03fec2fd8a_b.jpg"
+   ]
+  }
+ ]
+}
