@@ -1,0 +1,45 @@
+{
+ "id": "TH_20261214_S1",
+ "items": [
+  {
+   "slot": "bray",
+   "file": null,
+   "query": "W. Reginald Bray",
+   "errors": []
+  },
+  {
+   "slot": "bray2",
+   "file": null,
+   "query": "Reginald Bray posted himself",
+   "errors": []
+  },
+  {
+   "slot": "postman",
+   "file": "postman.jpg",
+   "query": "postman London 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/George_Frederic_Watts%27s_Memorial_to_Heroic_Self_Sacrifice_%2829881714055%29.jpg/1920px-George_Frederic_Watts%27s_Memorial_to_Heroic_Self_Sacrifice_%2829881714055%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Frederic_Watts%27s_Memorial_to_Heroic_Self_Sacrifice_(29881714055).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "gpo",
+   "file": null,
+   "query": "General Post Office London St Martin's le Grand 1900",
+   "errors": []
+  },
+  {
+   "slot": "foresthill",
+   "file": null,
+   "query": "Forest Hill London 1900s postcard",
+   "errors": []
+  },
+  {
+   "slot": "pillarbox",
+   "file": null,
+   "query": "Victorian postman letter carrier uniform",
+   "errors": []
+  }
+ ]
+}
