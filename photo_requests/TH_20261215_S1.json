@@ -1,0 +1,36 @@
+{
+ "id": "TH_20261215_S1",
+ "assets": [
+  {
+   "name": "run",
+   "query": "Emancipation Run 1896",
+   "orient": "landscape"
+  },
+  {
+   "name": "flag",
+   "query": "London to Brighton veteran car run red flag",
+   "orient": "landscape"
+  },
+  {
+   "name": "arnold",
+   "query": "Arnold Benz 1896 motor carriage",
+   "orient": "landscape"
+  },
+  {
+   "name": "benz",
+   "query": "Benz Velo 1894",
+   "orient": "landscape"
+  },
+  {
+   "name": "engine",
+   "query": "steam traction engine road locomotive",
+   "orient": "landscape"
+  },
+  {
+   "name": "redflag",
+   "query": "Locomotive Act 1865 red flag",
+   "orient": "landscape"
+  }
+ ],
+ "urls": {}
+}
