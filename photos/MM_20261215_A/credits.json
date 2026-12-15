@@ -7,6 +7,41 @@
    "source": "Canva AI (generate-image) media MAHdv7Z2xh4 design DAHdjwrZfSA",
    "license": "Canva content license",
    "author": ""
+  },
+  {
+   "slot": "lawoffice",
+   "file": "lawoffice.jpg",
+   "source": "reused photos/MM_20261214_A/office.jpg (Canva AI generate-image, Truetoon TT_20261212_2 plate)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "treasury",
+   "file": "treasury.jpg",
+   "source": "reused photos/TT_20261212_3/office.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "hq",
+   "file": "hq.jpg",
+   "source": "reused photos/TT_20261212_2/inspect.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "street",
+   "file": "street.jpg",
+   "source": "reused photos/TT_20261212_3/london.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "vault",
+   "file": "vault.jpg",
+   "source": "reused photos/MM_20261211_A/vault.jpg (Canva AI generate-image media MAHdYC3mot4 design DAHdYHky0Ok)",
+   "license": "Canva content license",
+   "author": ""
   }
  ]
 }
