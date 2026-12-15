@@ -1,0 +1,53 @@
+{
+ "id": "TH_20261215_S1",
+ "items": [
+  {
+   "slot": "run",
+   "file": "run.jpg",
+   "query": "Emancipation Run 1896",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Participants_in_the_Emancipation_Run_at_the_Hotel_Metropole_Brighton%2C_14_November_1896.jpg/1920px-Participants_in_the_Emancipation_Run_at_the_Hotel_Metropole_Brighton%2C_14_November_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Unknown authorUnknown author",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Participants_in_the_Emancipation_Run_at_the_Hotel_Metropole_Brighton,_14_November_1896.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "flag",
+   "file": null,
+   "query": "London to Brighton veteran car run red flag",
+   "errors": []
+  },
+  {
+   "slot": "arnold",
+   "file": null,
+   "query": "Arnold Benz 1896 motor carriage",
+   "errors": []
+  },
+  {
+   "slot": "benz",
+   "file": null,
+   "query": "Benz Velo 1894",
+   "errors": []
+  },
+  {
+   "slot": "engine",
+   "file": "engine.jpg",
+   "query": "steam traction engine road locomotive",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Boadicea_traction_engine_Great_Dorset_Steam_Fair.jpg/1920px-Boadicea_traction_engine_Great_Dorset_Steam_Fair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Timitrius from Great Britain",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Boadicea_traction_engine_Great_Dorset_Steam_Fair.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "redflag",
+   "file": "redflag.jpg",
+   "query": "Locomotive Act 1865 red flag",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Charles_Rolls_driving_a_Peugeot_1896.jpg/1920px-Charles_Rolls_driving_a_Peugeot_1896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Unknown authorUnknown author",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Rolls_driving_a_Peugeot_1896.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
