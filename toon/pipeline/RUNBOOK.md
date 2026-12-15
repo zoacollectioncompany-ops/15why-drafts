@@ -80,6 +80,9 @@ Depo kökündeki `VISUAL_STANDARD.md`'yi oku ve uygula; bu bölüm ile görev pr
 - Açıklamaya fotoğraf kaynak satırı: `Photos: <yazar> / <kaynak> / <lisans>`. LOG `note`'una `visual_v2` + çekim listesi.
 - Canva ya da görsel indirme başarısızsa yayını durdurma: en az 1 Blender çekimiyle devam et, `note`'a `visual_v2: partial (<neden>)`.
 
+## 5c. İlk 5 saniye (hook v1, kullanıcı 15 Aralık 2026) — ZORUNLU
+Render (ve 5b) bittikten sonra, kalite kapısından önce repo kökündeki `HOOK_STANDARD.md` §3: `python3 tools/hook/hook_boost.py toon/videos/<id>.mp4 /tmp/<id>_hook.mp4 --headline "<en fazla 7 kelime, 2 satır, | ile ayır>"` → `python3 tools/hook/hook_check.py /tmp/<id>_hook.mp4` PASS → çıktıyı `toon/videos/<id>.mp4` üzerine kopyala (yayına bu gider). Başlık merak boşluğu kurar, seslendirmenin kopyası değildir (ör. "HE HUNG A BOY|FROM THE CEILING"). LOG `note`'una `hook: v1`.
+
 ## 6. Kalite kapısı (NANA) — geçmeyen video YÜKLENMEZ
 - 0. kare ve her sahneden kare: kanca 0. karede okunuyor, yazım/büyük-küçük harf doğru, metin kırpılmıyor, altyazı karaktere/başlığa binmiyor, bozuk çizim yok.
 - ffprobe: H.264 + AAC, 1080x1920, 30 fps, süre 55–66 sn (STORY_STANDARD v4), < 50 MB; ses −15…−14 LUFS, true peak ≤ −1 dBTP (ffmpeg `loudnorm`/`ebur128` ile ölç); ses sessiz değil.

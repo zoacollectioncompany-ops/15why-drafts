@@ -65,6 +65,7 @@ Vuruşlar (süreye oranla):
 - İlk cümle §2'ye uygun (soru/"you" yok); "You see," var; cevap son %35'te; son kelime vurucu.
 - Başlık §5'e uygun. LUFS −15…−14, tepe ≤ −1 dBTP.
 - Kayıt etiketleri: `story_standard_v4`, `concept_gate: pass`, `title_pattern: A|B`, `you_see: yes`.
+- **İLK 5 SANİYE (hook v1, kullanıcı 15 Aralık 2026 tüm kanallar için onayladı) — ZORUNLU, yayından hemen önce:** `HOOK_STANDARD.md` §3'ü uygula: `python3 tools/hook/hook_boost.py OUT.mp4 OUT_hook.mp4` (Truetoon: `--headline "…|…"` zorunlu; 15 WHY: `--gentle`) → `python3 tools/hook/hook_check.py OUT_hook.mp4` PASS şart → yayına `OUT_hook.mp4` gider (depoya da bu dosya, aynı adla, commit edilir). Kayda `hook: v1` + `event_times`. hook_check FAIL ve 2 düzeltme turunda geçmezse orijinali yayınla ve kayda `hook: v1_failed (<neden>)` yaz.
 
 ## 9. Kanal tablosu
 | Kanal | Süre | Kelime | Notlar |
