@@ -65,13 +65,13 @@ Vuruşlar (süreye oranla):
 - İlk cümle §2'ye uygun (soru/"you" yok); "You see," var; cevap son %35'te; son kelime vurucu.
 - Başlık §5'e uygun. LUFS −15…−14, tepe ≤ −1 dBTP.
 - Kayıt etiketleri: `story_standard_v4`, `concept_gate: pass`, `title_pattern: A|B`, `you_see: yes`.
-- **İLK 5 SANİYE (hook v1, kullanıcı 15 Aralık 2026 tüm kanallar için onayladı) — ZORUNLU, yayından hemen önce:** `HOOK_STANDARD.md` §3'ü uygula: `python3 tools/hook/hook_boost.py OUT.mp4 OUT_hook.mp4` (Truetoon: `--headline "…|…"` zorunlu; 15 WHY: `--gentle`) → `python3 tools/hook/hook_check.py OUT_hook.mp4` PASS şart → yayına `OUT_hook.mp4` gider (depoya da bu dosya, aynı adla, commit edilir). Kayda `hook: v1` + `event_times`. hook_check FAIL ve 2 düzeltme turunda geçmezse orijinali yayınla ve kayda `hook: v1_failed (<neden>)` yaz.
+- **İLK 5 SANİYE (hook v2, kullanıcı 15 Aralık 2026 tüm kanallar için onayladı) — ZORUNLU, yayından hemen önce:** `HOOK_STANDARD.md` §3'ü uygula: `python3 tools/hook/hook_strong.py OUT.mp4 OUT_hook.mp4` (hook v2; v1 hook_boost telefonda fark edilmedi, kullanılmaz) (Truetoon: `--headline "…|…"` zorunlu; 15 WHY: `--gentle`) → `python3 tools/hook/hook_check.py OUT_hook.mp4` PASS şart → yayına `OUT_hook.mp4` gider (depoya da bu dosya, aynı adla, commit edilir). Kayda `hook: v2` + `event_times`. hook_check FAIL ve 2 düzeltme turunda geçmezse orijinali yayınla ve kayda `hook: v1_failed (<neden>)` yaz.
 
 ## 9. Kanal tablosu
 | Kanal | Süre | Kelime | Notlar |
 |---|---|---|---|
-| Money Mechanics | **55–66 sn** (hedef 60) | 200–245 | Konu: paranın/fiyatın/kuralın arkasındaki gerçek bir kişinin tuhaf eylemi (dolandırıcılık, açık bulan müşteri, şirketin hilesi, tuhaf para yasası). Somut nesne kuralı sürer. QA aracının süre/karakter sınırları bu aralığa göre yamanır (birikimli code-patch). |
-| Truetoon | **55–66 sn** (hedef 60) | 200–245 | Varyasyon slotları (2 ve 4) artık **aynı hikâyeyi yeniden anlatmaz**; onlar da özgün hikâye üretir (kopya hikâye kuralı §1). TOPICS.md §1 kapısından geçirilir; ünlü/çok anlatılmış hikâyeler (Eiffel, Emu War, Christmas Truce vb.) elenir. |
+| Money Mechanics | **55–90 sn** (hedef 60–75; kullanıcı 15 Aralık 2026: "uzun hikâyeler anlatmalı, 1 dakika ve üstü olabilir, önemli olan ilk 5 saniye") | 200–330 | Konu: paranın/fiyatın/kuralın arkasındaki gerçek bir kişinin tuhaf eylemi (dolandırıcılık, açık bulan müşteri, şirketin hilesi, tuhaf para yasası). Somut nesne kuralı sürer. QA aracının süre/karakter sınırları bu aralığa göre yamanır (birikimli code-patch). |
+| Truetoon | **55–90 sn** (hedef 60–75; aynı kullanıcı kararı) | 200–330 | Varyasyon slotları (2 ve 4) artık **aynı hikâyeyi yeniden anlatmaz**; onlar da özgün hikâye üretir (kopya hikâye kuralı §1). TOPICS.md §1 kapısından geçirilir; ünlü/çok anlatılmış hikâyeler (Eiffel, Emu War, Christmas Truce vb.) elenir. |
 | 15 WHY? | **13–17 sn** (kullanıcı 11 Aralık 2026: "Eskisi gibi 13–17 sn") | 45–60 | Süre değişmez; kanca, "You see,", cevap sonda, vurucu son kelime, başlık §5 ve -14 LUFS uygulanır. Soru yerine bir kişinin/olayın tuhaf eylemiyle aç; hook ≤2 sn, cevap son 5 sn'de. Ayrıntı: ofis CHANNEL_BIBLE §12. |
 
 ## 10. Ölçüm
