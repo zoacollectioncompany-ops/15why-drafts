@@ -1,4 +1,6 @@
-# İLK 5 SANİYE STANDARDI (hook v1)
+# İLK 5 SANİYE STANDARDI (hook v2)
+
+> 15 Aralık 2026 (aynı gün): v1 (`hook_boost.py`, %7–14 zoom) kullanıcıya gösterildi, "hiçbir fark yok" dedi. **v2 = `hook_strong.py`**: flaş + 1,7x snap zoom, her 1 sn'de hareket bulanıklıklı whip-pan kesme, geniş/yakın plan sırası, sarsıntı, RGB kayması, duyulur whoosh/vuruş sesleri (-5 dB). Aşağıdaki §3 v2 ile uygulanır; hook_boost yalnız yedek.
 
 Tarih: 15 Aralık 2026. Geçerli kanallar: Money Mechanics (A/B), 15 WHY? (A/B), Truetoon (1–4).
 STORY_STANDARD.md §2 (sözlü kanca) aynen geçerli; bu dosya kancanın **görsel ve ses** tarafını ekler.
@@ -33,15 +35,16 @@ Shorts/Reels/TikTok'ta kaydırma kararı ilk 1–2 sn'de veriliyor; durağan aç
 
 ## 3. Uygulama (render sonrası, her kanal)
 ```
-python3 tools/hook/hook_boost.py OUT.mp4 OUT_hook.mp4 [--headline "LINE 1|LINE 2"] [--gentle]
+python3 tools/hook/hook_strong.py OUT.mp4 OUT_hook.mp4 [--headline "LINE 1|LINE 2"] [--gentle]
 python3 tools/hook/hook_check.py OUT_hook.mp4 --json out/hook_report.json   # PASS şart
 ```
 - MM: kendi başlığı var, `--headline` verme.
 - Truetoon: başlık yok, `--headline` ZORUNLU (§1.2 kuralıyla yaz).
 - 15 WHY: üst başlık zaten ~%90 genişlikte, `--gentle` kullan.
-- Yayına `OUT_hook.mp4` gider; kapak/thumbnail değişmez. Loudness değişmez (ölçüldü: -15,0 → -14,9 LUFS).
-- hook_check FAIL ise: beat'i 1,0'a indir ya da sahne kesmelerini ilk 5 sn'ye öne çek, tekrar çalıştır.
-- Log'a `hook: v1` etiketi ve hook_report.json içindeki `event_times` yazılır.
+- Yayına `OUT_hook.mp4` gider; kapak/thumbnail değişmez. Ses: efektler konuşmanın altında; ilk 5 sn biraz yükselir, gerisi değişmez. Süre: MM ve Truetoon 55–90 sn, 15 WHY 13–17 sn (STORY_STANDARD §9).
+- hook_strong çalışmazsa (ör. Pillow/numpy yok) `hook_boost.py` ile devam et ve kayda `hook: v1_fallback` yaz.
+- hook_check FAIL ise: beat'i 0,8'e indir ya da sahne kesmelerini ilk 5 sn'ye öne çek, tekrar çalıştır.
+- Log'a `hook: v2` etiketi ve hook_report.json içindeki `event_times` yazılır.
 
 ## 4. Ölçüm
 - YouTube Studio → Shorts "Stayed to watch / Swiped away" oranı ve IG/TikTok ilk 3 sn tutma. Hedef: kaydırılma ≤%40 (bugünkü IG ~%70 skip).

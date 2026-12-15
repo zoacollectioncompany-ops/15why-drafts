@@ -1,10 +1,10 @@
 # Truetoon — üretim ve yayın el kitabı
 
-Kanal: YouTube (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ`, yükleme hesabı `kids` — adı Casa Lumi'den Truetoon'a değişiyor; hesap adı ve guard aynı kalır). Konsept: "True stories from history. Animated." İngilizce, genel izleyici (ABD/İngiltere/Kanada/Avustralya), 55–66 sn (STORY_STANDARD v4) dikey çizgi film Short; her video GERÇEK, şaşırtıcı bir tarih hikâyesi. ÇOCUK KANALI DEĞİL: `made_for_kids` HER ZAMAN false.
+Kanal: YouTube (kanal id `UCSc0lFid51mF2rCI-Gd5TJQ`, yükleme hesabı `kids` — adı Casa Lumi'den Truetoon'a değişiyor; hesap adı ve guard aynı kalır). Konsept: "True stories from history. Animated." İngilizce, genel izleyici (ABD/İngiltere/Kanada/Avustralya), 55–90 sn (STORY_STANDARD v4) dikey çizgi film Short; her video GERÇEK, şaşırtıcı bir tarih hikâyesi. ÇOCUK KANALI DEĞİL: `made_for_kids` HER ZAMAN false.
 Günde 4 video: 4 ayrı görev (slot 1–4), her görev YALNIZCA 1 video üretir. 5 Aralık 2026'dan itibaren slot 1 ve 3 = YENİ hikâye (orijinal), slot 2 ve 4 = VARYASYON (bkz. §2b). Büyüme kuralları §4b zorunlu. Eski Casa Lumi (İspanyolca çocuk) işi BİTTİ; `kids/` klasörüne ve eski videolara dokunma.
 
 
-> **HİKÂYE STANDARDI v4 (kullanıcı 10 Aralık 2026: "Üstteki pdf kısmını da kanallarıma uygula") — repo kökündeki `STORY_STANDARD.md` bu dosyanın konu, kanca, senaryo, süre, başlık, son ve ses kurallarının ÜSTÜNDEDİR.** Çelişen her yerde STORY_STANDARD geçerli: süre 55–66 sn (~200–245 kelime, 9–12 sahne), 0,00 sn'de "kişi + tuhaf eylem + nesne" kancası, "you"/soru ile açılış YOK, "You see," zorunlu, cevap en sonda, CTA/paylaşım satırı/yorum sorusu/döngü YOK, başlık kalıbı §5, ses −14 LUFS. Görsel kurallar (§5b, VISUAL_STANDARD, görsel A/B testi) DEĞİŞMEDİ. LOG `note`'una `story_standard_v4` yaz.
+> **HİKÂYE STANDARDI v4 (kullanıcı 10 Aralık 2026: "Üstteki pdf kısmını da kanallarıma uygula") — repo kökündeki `STORY_STANDARD.md` bu dosyanın konu, kanca, senaryo, süre, başlık, son ve ses kurallarının ÜSTÜNDEDİR.** Çelişen her yerde STORY_STANDARD geçerli: süre 55–90 sn (~200–330 kelime, 9–12 sahne), 0,00 sn'de "kişi + tuhaf eylem + nesne" kancası, "you"/soru ile açılış YOK, "You see," zorunlu, cevap en sonda, CTA/paylaşım satırı/yorum sorusu/döngü YOK, başlık kalıbı §5, ses −14 LUFS. Görsel kurallar (§5b, VISUAL_STANDARD, görsel A/B testi) DEĞİŞMEDİ. LOG `note`'una `story_standard_v4` yaz.
 
 ## Slotlar (yayın saatleri UTC; ABD Doğu = UTC-5 kışın) — 6 saat arayla (kullanıcı onayı 5 Aralık 2026)
 | Slot | Tür | publish_at (UTC) | ABD Doğu | ABD Batı | Not |
@@ -48,7 +48,7 @@ STORY_STANDARD v4 §1/§9: başka yerde anlatılmış hikâyenin kopyası/yenide
 - Kaynak listesi (başlık + URL) açıklamaya girer.
 
 ## 4. Senaryo (QUILL) — izlenme kuralları (süre/kanca/son/başlık için STORY_STANDARD v4 geçerli; aşağıdaki maddeler yalnız onunla çelişmediği yerde)
-- Süre 55–66 sn (STORY_STANDARD v4; eskiden 28–40). 9–12 sahne, ~200–245 kelime, kısa cümleler.
+- Süre 55–90 sn (STORY_STANDARD v4; eskiden 28–40). 9–12 sahne, ~200–330 kelime, kısa cümleler.
 - 0. KARE: kanca metni ilk karede TAM okunur (boş sahne, açılış animasyonu, logo YOK). İlk cümle aynı zamanda kanca: şaşırtıcı iddia ya da soru; ilk 3 sn'de biter.
 - İzleyici kaydırmasın: her 2–4 sn'de görsel olay (damga, patlama, kamera sarsıntısı, beyaz flaş kesme, karakter hareketi); ses vuruşları görsele oturur; kelime kelime altyazı.
 - Hikâye sırası: kanca → bağlam → dönüm noktası → sonuç/şaşırtıcı son → TEK kısa soru (≤8 kelime, yorum çağrısı; ör. "Would you have fallen for it?").
@@ -80,12 +80,12 @@ Depo kökündeki `VISUAL_STANDARD.md`'yi oku ve uygula; bu bölüm ile görev pr
 - Açıklamaya fotoğraf kaynak satırı: `Photos: <yazar> / <kaynak> / <lisans>`. LOG `note`'una `visual_v2` + çekim listesi.
 - Canva ya da görsel indirme başarısızsa yayını durdurma: en az 1 Blender çekimiyle devam et, `note`'a `visual_v2: partial (<neden>)`.
 
-## 5c. İlk 5 saniye (hook v1, kullanıcı 15 Aralık 2026) — ZORUNLU
-Render (ve 5b) bittikten sonra, kalite kapısından önce repo kökündeki `HOOK_STANDARD.md` §3: `python3 tools/hook/hook_boost.py toon/videos/<id>.mp4 /tmp/<id>_hook.mp4 --headline "<en fazla 7 kelime, 2 satır, | ile ayır>"` → `python3 tools/hook/hook_check.py /tmp/<id>_hook.mp4` PASS → çıktıyı `toon/videos/<id>.mp4` üzerine kopyala (yayına bu gider). Başlık merak boşluğu kurar, seslendirmenin kopyası değildir (ör. "HE HUNG A BOY|FROM THE CEILING"). LOG `note`'una `hook: v1`.
+## 5c. İlk 5 saniye (hook v2, kullanıcı 15 Aralık 2026) — ZORUNLU
+Render (ve 5b) bittikten sonra, kalite kapısından önce repo kökündeki `HOOK_STANDARD.md` §3: `python3 tools/hook/hook_strong.py toon/videos/<id>.mp4 /tmp/<id>_hook.mp4 --headline "<en fazla 7 kelime, 2 satır, | ile ayır>"` → `python3 tools/hook/hook_check.py /tmp/<id>_hook.mp4` PASS → çıktıyı `toon/videos/<id>.mp4` üzerine kopyala (yayına bu gider). Başlık merak boşluğu kurar, seslendirmenin kopyası değildir (ör. "HE HUNG A BOY|FROM THE CEILING"). LOG `note`'una `hook: v2`.
 
 ## 6. Kalite kapısı (NANA) — geçmeyen video YÜKLENMEZ
 - 0. kare ve her sahneden kare: kanca 0. karede okunuyor, yazım/büyük-küçük harf doğru, metin kırpılmıyor, altyazı karaktere/başlığa binmiyor, bozuk çizim yok.
-- ffprobe: H.264 + AAC, 1080x1920, 30 fps, süre 55–66 sn (STORY_STANDARD v4), < 50 MB; ses −15…−14 LUFS, true peak ≤ −1 dBTP (ffmpeg `loudnorm`/`ebur128` ile ölç); ses sessiz değil.
+- ffprobe: H.264 + AAC, 1080x1920, 30 fps, süre 55–90 sn (STORY_STANDARD v4), < 50 MB; ses −15…−14 LUFS, true peak ≤ −1 dBTP (ffmpeg `loudnorm`/`ebur128` ile ölç); ses sessiz değil.
 - Ses/anlatım anlaşılır; İngilizce doğru; tüm rakamlar §3 kaynaklarıyla eşleşiyor.
 - Marka, logo, gerçek müzik, başka kanalın karakteri/başlığı yok.
 - Görsel v2 (VISUAL_STANDARD §7): final dosyada ≥2 vay çekimi, eklemelerin üstünde altyazı okunuyor, YZ görselinde yazı/bozukluk yok, 1,2 sn'den uzun donuk kare yok.
