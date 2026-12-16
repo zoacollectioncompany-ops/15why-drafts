@@ -1,0 +1,257 @@
+{
+ "id": "EVO_20261217_3_camerasb",
+ "items": [
+  {
+   "slot": "y1839__1",
+   "file": "y1839__1.jpg",
+   "query": "Daguerreotype camera",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA0ZmdnLWltYWdlLmpwZw.jpg",
+   "author": "thegetty",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/14249710/nude-model-nu-accoude-profil-braquehais-gouin-studio",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "y1839__2",
+   "file": "y1839__2.jpg",
+   "query": "Daguerreotype camera",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L3NtaXRoc25zYWFtMTk5NDkxMjM2MS1pbWFnZS5qcGc.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/7857554/young-man-looking-daguerreotype",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "y1839",
+   "file": "y1839.jpg",
+   "query": "Daguerreotype camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Daguerreotype_camera%2C_replica_of_Voigtlander%27s_first_metal_camera_from_1841%2C_TM32508_-_Tekniska_museet_-_Stockholm%2C_Sweden_-_DSC01429.JPG/1920px-Daguerreotype_camera%2C_replica_of_Voigtlander%27s_first_metal_camera_from_1841%2C_TM32508_-_Tekniska_museet_-_Stockholm%2C_Sweden_-_DSC01429.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Daderot",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Daguerreotype_camera,_replica_of_Voigtlander%27s_first_metal_camera_from_1841,_TM32508_-_Tekniska_museet_-_Stockholm,_Sweden_-_DSC01429.JPG",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1888",
+   "file": null,
+   "query": "Kodak 1888 box camera",
+   "errors": [
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Apparecchio_f",
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Apparecchio_f",
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/1/10/Apparecchio_f"
+   ]
+  },
+  {
+   "slot": "y1900__1",
+   "file": "y1900__1.jpg",
+   "query": "Brownie camera 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20140902_Eastman_Kodak_Brownie_Automatic_0007.jpg/1920px-20140902_Eastman_Kodak_Brownie_Automatic_0007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sebastian Rittau",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:20140902_Eastman_Kodak_Brownie_Automatic_0007.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1900__2",
+   "file": "y1900__2.jpg",
+   "query": "Brownie camera 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20140902_Eastman_Kodak_Brownie_Automatic_0006.jpg/1920px-20140902_Eastman_Kodak_Brownie_Automatic_0006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sebastian Rittau",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:20140902_Eastman_Kodak_Brownie_Automatic_0006.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1900__3",
+   "file": "y1900__3.jpg",
+   "query": "Brownie camera 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kodak_Brownie_camera_%2843953058434%29.jpg/1920px-Kodak_Brownie_camera_%2843953058434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Matthew Paul  Argall from Australia",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Brownie_camera_(43953058434).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1900__4",
+   "file": "y1900__4.jpg",
+   "query": "Brownie camera 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kodak_Brownie_camera.jpg/1920px-Kodak_Brownie_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Matthew Paul Argall",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Brownie_camera.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1900__5",
+   "file": "y1900__5.jpg",
+   "query": "Brownie camera 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kodak_Six_20_Brownie_senior.jpg/1920px-Kodak_Six_20_Brownie_senior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "R. Henrik Nilsson",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Six_20_Brownie_senior.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1900",
+   "file": "y1900.jpg",
+   "query": "Brownie camera 1900",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2014-365-233_The_Basic_Brownie_Camera_%2814809795240%29.jpg/1920px-2014-365-233_The_Basic_Brownie_Camera_%2814809795240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "cogdogblog",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-365-233_The_Basic_Brownie_Camera_(14809795240).jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1925__1",
+   "file": "y1925__1.jpg",
+   "query": "Leica I camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Top_liegend-FS_5581.jpg/1920px-LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Top_liegend-FS_5581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kameraprojekt Graz 2015 \n",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Top_liegend-FS_5581.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1925__2",
+   "file": "y1925__2.jpg",
+   "query": "Leica I camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front-2_FS-15.jpg/1920px-LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front-2_FS-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kameraprojekt Graz 2015 \n",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front-2_FS-15.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1925__3",
+   "file": "y1925__3.jpg",
+   "query": "Leica I camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front_side-FS_5632-Bearbeitet.jpg/1920px-LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front_side-FS_5632-Bearbeitet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kameraprojekt Graz 2015 \n",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front_side-FS_5632-Bearbeitet.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1925__4",
+   "file": "y1925__4.jpg",
+   "query": "Leica I camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Leica-II-p1030002.jpg/1920px-Leica-II-p1030002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Rama",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Leica-II-p1030002.jpg",
+   "license": "CC BY-SA 2.0 fr"
+  },
+  {
+   "slot": "y1925__5",
+   "file": "y1925__5.jpg",
+   "query": "Leica I camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/LEI0221_199_Leica_III_schwarz_Umbau_von_Leica_I_-_Sn._25629_1930-M39_side_view-6498_hf.jpg/1920px-LEI0221_199_Leica_III_schwarz_Umbau_von_Leica_I_-_Sn._25629_1930-M39_side_view-6498_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kameraprojekt Graz 2015 \n",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LEI0221_199_Leica_III_schwarz_Umbau_von_Leica_I_-_Sn._25629_1930-M39_side_view-6498_hf.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1925",
+   "file": "y1925.jpg",
+   "query": "Leica I camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front_top_view-FS_5644-Bearbeitet.jpg/1920px-LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front_top_view-FS_5644-Bearbeitet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kameraprojekt Graz 2015 \n",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LEI0060_186_Leica_I_Sn.5193_1927_Originalzustand_Front_top_view-FS_5644-Bearbeitet.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1948__1",
+   "file": "y1948__1.jpg",
+   "query": "Polaroid Land Camera 95",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Polaroid_Land_Camera_Model_95%2C_Voitlander_Lens_-_MIT_Museum_-_DSC03776.JPG/1920px-Polaroid_Land_Camera_Model_95%2C_Voitlander_Lens_-_MIT_Museum_-_DSC03776.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Daderot",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_Land_Camera_Model_95,_Voitlander_Lens_-_MIT_Museum_-_DSC03776.JPG",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1948__2",
+   "file": "y1948__2.jpg",
+   "query": "Polaroid Land Camera 95",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vintage_Polaroid_Land_Model_95_Instant_Camera_In_Case%2C_The_First_Polaroid_Model%2C_Made_In_USA%2C_Circa_1948_-_1953_%2835884494665%29.jpg/1920px-Vintage_Polaroid_Land_Model_95_Instant_Camera_In_Case%2C_The_First_Polaroid_Model%2C_Made_In_USA%2C_Circa_1948_-_1953_%2835884494665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Joe Haupt from USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_Polaroid_Land_Model_95_Instant_Camera_In_Case,_The_First_Polaroid_Model,_Made_In_USA,_Circa_1948_-_1953_(35884494665).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1948",
+   "file": "y1948.jpg",
+   "query": "Polaroid Land Camera 95",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Polaroid_Land_Camera_Model_95_-_MIT_Museum_-_DSC03766.JPG/1920px-Polaroid_Land_Camera_Model_95_-_MIT_Museum_-_DSC03766.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Daderot",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_Land_Camera_Model_95_-_MIT_Museum_-_DSC03766.JPG",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1963__1",
+   "file": "y1963__1.jpg",
+   "query": "Kodak Instamatic 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Kodak_Instamatic_100_Open.jpg/1920px-Kodak_Instamatic_100_Open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Maddl79",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Instamatic_100_Open.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1963__2",
+   "file": "y1963__2.jpg",
+   "query": "Kodak Instamatic 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Kodak_Instamatic_100_Front_Flash_Closed.jpg/1920px-Kodak_Instamatic_100_Front_Flash_Closed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Maddl79",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Instamatic_100_Front_Flash_Closed.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1963__3",
+   "file": "y1963__3.jpg",
+   "query": "Kodak Instamatic 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kodak_Instamatic_100_Front_Flash_Open.jpg/1920px-Kodak_Instamatic_100_Front_Flash_Open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Maddl79",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Instamatic_100_Front_Flash_Open.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1963__4",
+   "file": "y1963__4.jpg",
+   "query": "Kodak Instamatic 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kodak_Instamatic_100_%28front%29.jpg/1920px-Kodak_Instamatic_100_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Terri Monahan from Wellington, FL, USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Instamatic_100_(front).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1963",
+   "file": "y1963.jpg",
+   "query": "Kodak Instamatic 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kodak_Instamatic_100_Back.jpg/1920px-Kodak_Instamatic_100_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Maddl79",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Instamatic_100_Back.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1995",
+   "file": null,
+   "query": "Casio QV-10",
+   "errors": []
+  },
+  {
+   "slot": "y2000",
+   "file": null,
+   "query": "J-SH04",
+   "errors": []
+  }
+ ]
+}
