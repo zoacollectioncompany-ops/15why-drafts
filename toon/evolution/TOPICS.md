@@ -6,7 +6,7 @@ Prefer everyday objects with 7–11 visually different, documented eras and good
 Skip weapons, war machines, medical/tragic subjects and anything where one brand would dominate every era.
 
 - [x] EVO_20261217_0_phones — telephone (1876 → 2026)
-- [ ] cameras (daguerreotype box 1839 → mirrorless)
+- [x] EVO_20261217_3_cameras — cameras (daguerreotype box 1839 → mirrorless)
 - [ ] televisions (mechanical TV 1928 → OLED)
 - [ ] computers (ENIAC-era → laptop)
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player)
