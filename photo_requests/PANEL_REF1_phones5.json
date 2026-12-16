@@ -1,0 +1,95 @@
+{
+ "id": "PANEL_REF1_phones5",
+ "assets": [
+  {
+   "name": "a1968",
+   "query": "push-button telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b1968",
+   "query": "Trimline telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "c1968",
+   "query": "Touch-tone phone 1960s",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a2007",
+   "query": "iPhone",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b2007",
+   "query": "HTC Touch",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "c2007",
+   "query": "LG Prada",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "d2007",
+   "query": "smartphone 2007",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a1983",
+   "query": "Motorola DynaTAC",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b1983",
+   "query": "DynaTAC 8000",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "c1983",
+   "query": "car phone 1980s",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  }
+ ]
+}
