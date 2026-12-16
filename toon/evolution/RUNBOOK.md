@@ -38,9 +38,13 @@ Format (made by `tools/evolution/make.py`, do not change without the user):
 7. **Episode file.** `toon/evolution/episodes/<EVO id>.json` (see the docstring of `tools/evolution/make.py`; example:
    `EVO_20261217_0_phones.json`). Crop each photo around the object (fractions). `yt_title` = "150 Years of Cameras in Seconds #shorts"
    style (≤ 60 chars, Title Case, no question mark; the span must match first → last year). `title_lines` the same words in 3 lines.
-   `intro` one sentence, `question` one short viewer question, 4–6 tags, 2 hashtags.
+   Caption fields follow `CAPTION_STANDARD.md` (user 16 Dec 2026): `hook_line` ≤ 90 chars, a curiosity line that does not
+   repeat the title (e.g. "1839 to today: the camera went from a wooden box to your pocket."), `question` = the comment CTA
+   ("Which one did you own first? Drop the year."), `share_line` = the share CTA ("Send this to someone who still has a
+   film camera."), 4–6 tags (they become the search line), 1–2 hashtags. The CTA type comes from the publish date
+   (`python3 tools/caption/caption_check.py --cta-for <YYYY-MM-DD>`); make.py picks the matching line.
 8. **Build.** `python3 tools/evolution/make.py toon/evolution/episodes/<EVO id>.json /tmp/evo`. The report must show
-   `hook_check_pass: true`, I between −16 and −14 LUFS and true peak ≤ −1 dBTP. Extract one frame per era
+   `hook_check_pass: true`, `caption_check_pass: true` (else fix the caption fields and rebuild), I between −16 and −14 LUFS and true peak ≤ −1 dBTP. Extract one frame per era
    (`ffmpeg -ss <start+0.7>`) and look at them: object centred and not cut, year readable, no stray text. Fix crops and rebuild
    (max 2 rounds).
 9. **Publish.** Copy to `toon/videos/<EVO id>.mp4`, commit + push main; raw.githubusercontent.com URL must return 200.
@@ -55,7 +59,7 @@ Format (made by `tools/evolution/make.py`, do not change without the user):
     path `jobs/<EVO id>`) with {title, stages:["Konu","Fotoğraflar","Kurgu","Kontrol","Yayın"], stage, status
     (calisiyor/bitti/hata), progress, detail, output, updatedAt: epoch ms}; update it at each step if you can.
     Append a row to `toon/evolution/LOG.csv` (`date_utc,episode,topic,status,video_id,publish_at_utc,duration_s,eras,note`;
-    note = era sources + problems) and push.
+    note = era sources + `caption_v1`, `cta: <type>` + problems) and push.
 
 ## Hard rules
 - Only `fw_yt_call` with account `kids`. No other channel, no TikTok/Instagram, no Chrome, no paid tools or credits
