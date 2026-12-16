@@ -1,0 +1,123 @@
+{
+ "id": "PANEL_REF1_phones5",
+ "items": [
+  {
+   "slot": "a1968",
+   "file": null,
+   "query": "push-button telephone",
+   "errors": []
+  },
+  {
+   "slot": "b1968",
+   "file": null,
+   "query": "Trimline telephone",
+   "errors": []
+  },
+  {
+   "slot": "c1968",
+   "file": null,
+   "query": "Touch-tone phone 1960s",
+   "errors": []
+  },
+  {
+   "slot": "a2007__1",
+   "file": "a2007__1.jpg",
+   "query": "iPhone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/IPhone_models.jpg/1920px-IPhone_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ka Kit Pang",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "a2007__2",
+   "file": "a2007__2.jpg",
+   "query": "iPhone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IPhone_13_iPhone_4s_frontside.jpg/1920px-IPhone_13_iPhone_4s_frontside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "CGBR",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_frontside.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "a2007__3",
+   "file": "a2007__3.jpg",
+   "query": "iPhone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/IPhone_13_iPhone_4s_backside_01.jpg/1920px-IPhone_13_iPhone_4s_backside_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "CGBR",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPhone_13_iPhone_4s_backside_01.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "a2007__4",
+   "file": "a2007__4.jpg",
+   "query": "iPhone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Apple_iPhone.jpg/1920px-Apple_iPhone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Pangkakit at Japanese Wikipedia",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_iPhone.jpg",
+   "license": "CC BY 2.5"
+  },
+  {
+   "slot": "a2007",
+   "file": "a2007.jpg",
+   "query": "iPhone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg/1920px-Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Hannerdy",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Compare_iPhone_16_Pro_with_the_iPhone_15_Pro.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "b2007",
+   "file": null,
+   "query": "HTC Touch",
+   "errors": []
+  },
+  {
+   "slot": "c2007",
+   "file": null,
+   "query": "LG Prada",
+   "errors": []
+  },
+  {
+   "slot": "d2007",
+   "file": null,
+   "query": "smartphone 2007",
+   "errors": []
+  },
+  {
+   "slot": "a1983",
+   "file": null,
+   "query": "Motorola DynaTAC",
+   "errors": []
+  },
+  {
+   "slot": "b1983__1",
+   "file": "b1983__1.jpg",
+   "query": "DynaTAC 8000",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg/1920px-Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Umut Çolak",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "b1983",
+   "file": "b1983.jpg",
+   "query": "DynaTAC 8000",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2007Computex_e21Forum-MartinCooper.jpg/1920px-2007Computex_e21Forum-MartinCooper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Rico Shen",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "c1983",
+   "file": null,
+   "query": "car phone 1980s",
+   "errors": []
+  }
+ ]
+}
