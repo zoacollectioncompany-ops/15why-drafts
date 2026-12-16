@@ -7,6 +7,20 @@
    "source": "Canva AI (generate-image) media MAHd68X13MM design DAHdjwrZfSA p16",
    "license": "Canva content license",
    "author": ""
+  },
+  {
+   "slot": "room",
+   "file": "room.jpg",
+   "source": "Canva AI (generate-image) media MAHduzgHUto (reused from TT_20261214_3)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "office",
+   "file": "office.jpg",
+   "source": "Canva AI (generate-image) media MAHdheYFjmU (reused from TT_20261212_2)",
+   "license": "Canva content license",
+   "author": ""
   }
  ]
 }
