@@ -1,0 +1,85 @@
+{
+ "id": "EVO_20261217_3_camerasb",
+ "assets": [
+  {
+   "name": "y1839",
+   "query": "Daguerreotype camera",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1888",
+   "query": "Kodak 1888 box camera",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1900",
+   "query": "Brownie camera 1900",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1925",
+   "query": "Leica I camera",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1948",
+   "query": "Polaroid Land Camera 95",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1963",
+   "query": "Kodak Instamatic 100",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1995",
+   "query": "Casio QV-10",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2000",
+   "query": "J-SH04",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  }
+ ]
+}
