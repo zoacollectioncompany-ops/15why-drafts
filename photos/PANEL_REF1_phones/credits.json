@@ -1,0 +1,201 @@
+{
+ "id": "PANEL_REF1_phones",
+ "items": [
+  {
+   "slot": "y1876",
+   "file": null,
+   "query": "Bell telephone 1876 replica",
+   "errors": []
+  },
+  {
+   "slot": "y1882__1",
+   "file": "y1882__1.jpg",
+   "query": "antique wooden wall telephone crank",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Antique_wall_telephone_in_an_old_house_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg/1920px-Antique_wall_telephone_in_an_old_house_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_wall_telephone_in_an_old_house_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1882__2",
+   "file": "y1882__2.jpg",
+   "query": "antique wooden wall telephone crank",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_side_view_of_Mehmet_Akif_Telephone.jpg/1920px-The_side_view_of_Mehmet_Akif_Telephone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Abdul Rahman Abdul Kudus",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_side_view_of_Mehmet_Akif_Telephone.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1882__3",
+   "file": "y1882__3.jpg",
+   "query": "antique wooden wall telephone crank",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mehmet_Akif_Ersoy%27un_kulland%C4%B1%C4%9F%C4%B1_telefon.jpg/1920px-Mehmet_Akif_Ersoy%27un_kulland%C4%B1%C4%9F%C4%B1_telefon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Abdul Rahman Abdul Kudus",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Akif_Ersoy%27un_kulland%C4%B1%C4%9F%C4%B1_telefon.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1882",
+   "file": "y1882.jpg",
+   "query": "antique wooden wall telephone crank",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Vintage_crank_telephone_at_the_Buffalo_Gap_Historic_Village_in_the_unincorporated_Taylor_County%2C_Texas%2C_town_of_the_same_name%2C_near_Abilene_LCCN2014631337.tif/lossy-page1-1920px-Vintage_crank_telephone_at_the_Buffalo_Gap_Historic_Village_in_the_unincorporated_Taylor_County%2C_Texas%2C_town_of_the_same_name%2C_near_Abilene_LCCN2014631337.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Carol M. Highsmith",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_crank_telephone_at_the_Buffalo_Gap_Historic_Village_in_the_unincorporated_Taylor_County,_Texas,_town_of_the_same_name,_near_Abilene_LCCN2014631337.tif",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1905__1",
+   "file": "y1905__1.jpg",
+   "query": "candlestick telephone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Candlestick_Telephone_%2853993552575%29.jpg/1920px-Candlestick_Telephone_%2853993552575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ethan Long",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Candlestick_Telephone_(53993552575).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1905__2",
+   "file": "y1905__2.jpg",
+   "query": "candlestick telephone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Candlestick_telephones_-_Telephone_Museum_-_Waltham%2C_Massachusetts_-DSC08255.jpg/1920px-Candlestick_telephones_-_Telephone_Museum_-_Waltham%2C_Massachusetts_-DSC08255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Daderot",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Candlestick_telephones_-_Telephone_Museum_-_Waltham,_Massachusetts_-DSC08255.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1905__3",
+   "file": "y1905__3.jpg",
+   "query": "candlestick telephone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Candlestick_telephones_-_Telephone_Museum_-_Waltham%2C_Massachusetts_-DSC08254.jpg/1920px-Candlestick_telephones_-_Telephone_Museum_-_Waltham%2C_Massachusetts_-DSC08254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Daderot",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Candlestick_telephones_-_Telephone_Museum_-_Waltham,_Massachusetts_-DSC08254.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1905",
+   "file": "y1905.jpg",
+   "query": "candlestick telephone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Genevieve_Clark_%28Thomson%29_-_Bain_News_Service.jpg/1920px-Genevieve_Clark_%28Thomson%29_-_Bain_News_Service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Bain News Service. Photographer unknown. Restored by Adam Cuerden",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Genevieve_Clark_(Thomson)_-_Bain_News_Service.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1937",
+   "file": null,
+   "query": "bakelite desk telephone 1930s",
+   "errors": []
+  },
+  {
+   "slot": "y1955__1",
+   "file": "y1955__1.jpg",
+   "query": "rotary dial telephone 1950s",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bardufoss_Lufthavn_Airport_Norway_UTSTILLING_Avinor_teknisk_utstyr_kommunikasjon_NORSK_MANUELL_TELEFONAPPARAT_AUTOMATTELEFON_nummerskive_Norwegian_desk_telephones_rotary_dial_1950s_-_2022-05-13_IMG_9584.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Wolfmann",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bardufoss_Lufthavn_Airport_Norway_UTSTILLING_Avinor_teknisk_utstyr_kommunikasjon_NORSK_MANUELL_TELEFONAPPARAT_AUTOMATTELEFON_nummerskive_Norwegian_desk_telephones_rotary_dial_1950s_-_2022-05-13_IMG_9584.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1955__2",
+   "file": "y1955__2.jpg",
+   "query": "rotary dial telephone 1950s",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Western_Electric_202_Imperial_telephone_with_684A_subset_dated_1955.jpg/1920px-Western_Electric_202_Imperial_telephone_with_684A_subset_dated_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kbrose",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Western_Electric_202_Imperial_telephone_with_684A_subset_dated_1955.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1955__3",
+   "file": "y1955__3.jpg",
+   "query": "rotary dial telephone 1950s",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bardufoss_Lufthavn_Airport_Norway_UTSTILLING_Avinor_teknisk_utstyr_kommunikasjon_NORSK_MANUELL_TELEFONAPPARAT_AUTOMATTELEFON_nummerskive_Norwegian_desk_telephones_rotary_dial_1950s_-_2022-05-13_-_2022-05-13_IMG_9538.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Wolfmann",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bardufoss_Lufthavn_Airport_Norway_UTSTILLING_Avinor_teknisk_utstyr_kommunikasjon_NORSK_MANUELL_TELEFONAPPARAT_AUTOMATTELEFON_nummerskive_Norwegian_desk_telephones_rotary_dial_1950s_-_2022-05-13_-_2022-05-13_IMG_9538.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1955",
+   "file": "y1955.jpg",
+   "query": "rotary dial telephone 1950s",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/BellWesternElectricRotaryPhoneA.jpg/1920px-BellWesternElectricRotaryPhoneA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Infrogmation of New Orleans",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:BellWesternElectricRotaryPhoneA.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1968",
+   "file": null,
+   "query": "push button telephone 1960s",
+   "errors": []
+  },
+  {
+   "slot": "y1983",
+   "file": null,
+   "query": "DynaTAC mobile phone",
+   "errors": []
+  },
+  {
+   "slot": "y1996",
+   "file": null,
+   "query": "flip phone 1990s mobile",
+   "errors": []
+  },
+  {
+   "slot": "y2007",
+   "file": null,
+   "query": "first generation smartphone 2007",
+   "errors": []
+  },
+  {
+   "slot": "y2026__1",
+   "file": "y2026__1.jpg",
+   "query": "foldable smartphone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Android_Foldable_Smartphone.jpg/1920px-Android_Foldable_Smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ka Kit Pang",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Android_Foldable_Smartphone.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y2026__2",
+   "file": "y2026__2.jpg",
+   "query": "foldable smartphone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Foldable_smartphone_%28Android_Oreo%29.jpg/1920px-Foldable_smartphone_%28Android_Oreo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "The photo: Own work\n\nThe logos: Google LLC",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Foldable_smartphone_(Android_Oreo).jpg",
+   "license": "CC BY 3.0"
+  },
+  {
+   "slot": "y2026__3",
+   "file": "y2026__3.jpg",
+   "query": "foldable smartphone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Foldable_smartphone_%28Android_Marshmallow%29.jpg/1920px-Foldable_smartphone_%28Android_Marshmallow%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "The photo: Own work\n\nThe logos: Google LLC",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Foldable_smartphone_(Android_Marshmallow).jpg",
+   "license": "CC BY 3.0"
+  },
+  {
+   "slot": "y2026",
+   "file": "y2026.jpg",
+   "query": "foldable smartphone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Foldable_Smartphones.jpg/1920px-Foldable_Smartphones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ka Kit Pang",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Foldable_Smartphones.jpg",
+   "license": "CC BY 3.0"
+  }
+ ]
+}
