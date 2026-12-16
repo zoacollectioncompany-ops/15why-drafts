@@ -1,0 +1,35 @@
+{
+ "id": "PANEL_REF1_phones4",
+ "items": [
+  {
+   "slot": "p1968",
+   "file": null,
+   "query": "vintage push button telephone",
+   "errors": []
+  },
+  {
+   "slot": "p1983",
+   "file": null,
+   "query": "brick mobile phone 1980s",
+   "errors": []
+  },
+  {
+   "slot": "p2007",
+   "file": null,
+   "query": "black smartphone on table",
+   "errors": []
+  },
+  {
+   "slot": "p1910",
+   "file": null,
+   "query": "candlestick telephone antique",
+   "errors": []
+  },
+  {
+   "slot": "p1956",
+   "file": null,
+   "query": "vintage red rotary phone",
+   "errors": []
+  }
+ ]
+}
