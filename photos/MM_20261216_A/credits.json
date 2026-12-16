@@ -4,8 +4,43 @@
   {
    "slot": "hall",
    "file": "hall.jpg",
-   "source": "Canva AI (generate-image), media id MAHd1_lHUXw",
-   "license": "Canva AI generated, free use",
+   "source": "Canva AI (generate-image) media MAHd1_lHUXw design DAHdjwrZfSA p15",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "study",
+   "file": "study.jpg",
+   "source": "reused photos/TT_20261215_3/hall.jpg (Canva AI generate-image media MAHduzgHUto design DAHdjwrZfSA)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "ministry",
+   "file": "ministry.jpg",
+   "source": "reused photos/MM_20261215_A/treasury.jpg (Canva AI generate-image, TT_20261212_3/office)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "street",
+   "file": "street.jpg",
+   "source": "reused photos/MM_20261215_A/street.jpg (Canva AI generate-image, TT_20261212_3/london)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "notary",
+   "file": "notary.jpg",
+   "source": "reused photos/MM_20261214_A/office.jpg (Canva AI generate-image, TT_20261212_2 plate)",
+   "license": "Canva content license",
+   "author": ""
+  },
+  {
+   "slot": "court",
+   "file": "court.jpg",
+   "source": "reused photos/MM_20261215_A/hq.jpg (Canva AI generate-image, TT_20261212_2/inspect, cropped 9:16)",
+   "license": "Canva content license",
    "author": ""
   }
  ]
