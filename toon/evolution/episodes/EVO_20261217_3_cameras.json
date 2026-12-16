@@ -1,0 +1,113 @@
+{
+ "id": "EVO_20261217_3_cameras",
+ "title_lines": [
+  "168 YEARS OF",
+  "CAMERAS",
+  "IN SECONDS"
+ ],
+ "yt_title": "168 Years of Cameras in Seconds #shorts",
+ "intro": "From a brass daguerreotype camera in 1841 to a pocket-sized digital camera in 2009: 168 years of cameras in seconds.",
+ "question": "Which one would you love to shoot with?",
+ "tags": [
+  "camera history",
+  "evolution of cameras",
+  "vintage cameras",
+  "history of photography",
+  "old cameras",
+  "shorts"
+ ],
+ "hashtags": [
+  "camera",
+  "photography"
+ ],
+ "eras": [
+  {
+   "year": "1841",
+   "what": "Voigtländer all-metal daguerreotype camera (replica)",
+   "photo": "photos/EVO_20261217_3_camerasb/y1839.jpg",
+   "crop": [
+    0.0,
+    0.08,
+    0.95,
+    0.8
+   ]
+  },
+  {
+   "year": "1925",
+   "what": "Leica I",
+   "photo": "photos/EVO_20261217_3_camerasb/y1925__2.jpg",
+   "crop": [
+    0.1,
+    0.05,
+    0.92,
+    0.9
+   ]
+  },
+  {
+   "year": "1948",
+   "what": "Polaroid Land Camera Model 95",
+   "photo": "photos/EVO_20261217_3_camerasb/y1948__2.jpg",
+   "crop": [
+    0.08,
+    0.02,
+    0.98,
+    0.97
+   ]
+  },
+  {
+   "year": "1952",
+   "what": "Kodak Brownie 127",
+   "photo": "photos/EVO_20261217_3_cameras/y1888__2.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "year": "1959",
+   "what": "Nikon F",
+   "photo": "photos/EVO_20261217_3_cameras/y1959__2.jpg",
+   "crop": [
+    0.03,
+    0.0,
+    0.97,
+    0.98
+   ]
+  },
+  {
+   "year": "1963",
+   "what": "Kodak Instamatic 100",
+   "photo": "photos/EVO_20261217_3_camerasb/y1963__2.jpg",
+   "crop": [
+    0.05,
+    0.05,
+    0.8,
+    0.98
+   ]
+  },
+  {
+   "year": "1972",
+   "what": "Polaroid SX-70",
+   "photo": "photos/EVO_20261217_3_cameras/y1972.jpg",
+   "crop": [
+    0.1,
+    0.05,
+    0.92,
+    0.97
+   ]
+  },
+  {
+   "year": "2009",
+   "what": "Panasonic Lumix GF1",
+   "photo": "photos/EVO_20261217_3_cameras/y2009.jpg",
+   "crop": [
+    0.08,
+    0.08,
+    0.95,
+    0.92
+   ]
+  }
+ ]
+}
