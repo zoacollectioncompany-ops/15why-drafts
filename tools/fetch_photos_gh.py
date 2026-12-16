@@ -19,20 +19,30 @@ def openverse(q):
     return [{"url": x["url"], "author": x.get("creator") or "unknown", "source": x.get("source", "Openverse"), "page": x.get("foreign_landing_url", ""), "license": f"{(x.get('license') or '').upper()} {x.get('license_version') or ''}".strip()} for x in r.json().get("results", []) if (x.get("width") or 0) >= 900]
 
 def commons(q):
-    r = requests.get("https://commons.wikimedia.org/w/api.php", params={"action": "query", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"}, headers=UA, timeout=20)
+    import time
+    for attempt in range(4):
+        try:
+            return _commons(q)
+        except ValueError:
+            time.sleep(3 * (attempt + 1))
+    return []
+
+def _commons(q):
+    r = requests.get("https://commons.wikimedia.org/w/api.php", params={"action": "query", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"}, headers=UA, timeout=20)
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
         lic = (md.get("LicenseShortName") or {}).get("value", "")
-        if ii.get("width", 0) >= 900 and any(t in lic for t in ["CC0", "Public domain", "CC BY 4", "CC BY 3", "CC BY 2", "CC BY-SA"]):
+        if ii.get("width", 0) >= 900 and any(t in lic for t in ["CC0", "Public domain", "PD", "CC BY"]):
             import re
             author = re.sub("<[^>]+>", "", (md.get("Artist") or {}).get("value", "unknown"))[:80]
             out.append({"url": ii.get("thumburl") or ii["url"], "author": author, "source": "Wikimedia Commons", "page": ii.get("descriptionurl", ""), "license": lic})
     return out
 
-def candidates(q, orient):
-    for fn in (lambda: pexels(q, orient), lambda: openverse(q), lambda: commons(q)):
+def candidates(q, orient, providers=None):
+    fns = {"pexels": lambda: pexels(q, orient), "openverse": lambda: openverse(q), "commons": lambda: commons(q)}
+    for fn in [fns[p] for p in (providers or ["pexels", "openverse", "commons"]) if p in fns]:
         try:
             for hit in (fn() or [])[:6]:
                 yield hit
@@ -51,6 +61,7 @@ for req in sorted((ROOT / "photo_requests").glob("*.json")):
     if not d.get("hero"): jobs = jobs[1:]
     # v2 (VISUAL_STANDARD): named photo searches + direct URLs (e.g. Canva AI export links, which expire in ~12 h)
     jobs += [(a["name"], a["query"], a.get("orient", "portrait")) for a in d.get("assets") or []]
+    opts = {a["name"]: a for a in d.get("assets") or []}  # optional per asset: "providers": [...], "n": save up to n candidates
     for name, u in (d.get("urls") or {}).items():
         try:
             save(u["url"] if isinstance(u, dict) else u, out / f"{name}.jpg", 2400)
@@ -60,10 +71,14 @@ for req in sorted((ROOT / "photo_requests").glob("*.json")):
             credits["items"].append({"slot": name, "file": None, "errors": [str(e)[:160]]}); print("  - url", name, e)
     for name, q, orient in jobs:
         if not q: credits["items"].append({"slot": name, "file": None}); continue
-        done = None; errs = []
-        for hit in candidates(q, orient):
+        done = None; errs = []; o = opts.get(name, {}); n = int(o.get("n", 1)); got = 0
+        for hit in candidates(q, orient, o.get("providers")):
             try:
-                save(hit["url"], out / f"{name}.jpg"); done = hit; break
+                fn = f"{name}.jpg" if got == 0 else f"{name}__{got}.jpg"
+                save(hit["url"], out / fn); got += 1
+                if got > 1: credits["items"].append({"slot": f"{name}__{got-1}", "file": fn, "query": q, **hit})
+                done = done or hit
+                if got >= n: break
             except Exception as e:
                 errs.append(str(e)[:120])
         if done: credits["items"].append({"slot": name, "file": f"{name}.jpg", "query": q, **done}); print("  +", name, done["source"])

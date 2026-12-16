@@ -1,0 +1,52 @@
+# Casa Lumi — "Evolution of X" topics
+
+Rule: one object per video, never repeat an object (also check LOG.csv and the channel's YouTube titles).
+Mark a topic `[x] <episode id>` as soon as you take it. Add new candidates at the end when fewer than 10 `[ ]` remain.
+Prefer everyday objects with 7–11 visually different, documented eras and good free photos on Wikimedia Commons.
+Skip weapons, war machines, medical/tragic subjects and anything where one brand would dominate every era.
+
+- [x] EVO_20261217_0_phones — telephone (1876 → 2026)
+- [ ] cameras (daguerreotype box 1839 → mirrorless)
+- [ ] televisions (mechanical TV 1928 → OLED)
+- [ ] computers (ENIAC-era → laptop)
+- [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player)
+- [ ] radios (crystal set → cathedral radio → transistor → digital)
+- [ ] typewriters to keyboards
+- [ ] bicycles (draisine 1817 → penny-farthing → safety bicycle → e-bike)
+- [ ] cars (Benz Patent-Motorwagen 1886 → electric car)
+- [ ] airplanes (Wright Flyer 1903 → modern jet)
+- [ ] light bulbs (Edison lamp → fluorescent → LED)
+- [ ] video game consoles / controllers
+- [ ] headphones
+- [ ] wristwatches (pocket watch → smartwatch)
+- [ ] calculators (abacus → slide rule → mechanical → pocket → app)
+- [ ] computer mouse
+- [ ] data storage (punch card → floppy → CD → USB stick → microSD)
+- [ ] microphones
+- [ ] vacuum cleaners
+- [ ] refrigerators / iceboxes
+- [ ] washing machines
+- [ ] sewing machines
+- [ ] clothes irons
+- [ ] electric fans
+- [ ] toasters
+- [ ] trains (steam locomotive → high-speed train)
+- [ ] motorcycles
+- [ ] buses
+- [ ] traffic lights
+- [ ] street lamps
+- [ ] pens (quill → fountain pen → ballpoint)
+- [ ] eyeglasses
+- [ ] keys and locks
+- [ ] roller skates
+- [ ] skateboards
+- [ ] tennis rackets
+- [ ] football helmets
+- [ ] cash registers
+- [ ] space suits
+- [ ] diving equipment
+- [ ] tents / camping gear
+- [ ] game boys and handheld consoles
+- [ ] printers
+- [ ] projectors
+- [ ] speakers / loudspeakers

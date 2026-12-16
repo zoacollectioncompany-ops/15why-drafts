@@ -1,0 +1,105 @@
+{
+ "id": "PANEL_REF1_phones",
+ "assets": [
+  {
+   "name": "y1876",
+   "query": "Bell telephone 1876 replica",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1882",
+   "query": "antique wooden wall telephone crank",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1905",
+   "query": "candlestick telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1937",
+   "query": "bakelite desk telephone 1930s",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1955",
+   "query": "rotary dial telephone 1950s",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1968",
+   "query": "push button telephone 1960s",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1983",
+   "query": "DynaTAC mobile phone",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y1996",
+   "query": "flip phone 1990s mobile",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y2007",
+   "query": "first generation smartphone 2007",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "y2026",
+   "query": "foldable smartphone",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "PANEL_REF1_phones2",
+ "assets": [
+  {
+   "name": "a1876",
+   "query": "gallows frame telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "b1876",
+   "query": "Centennial telephone Bell 1876",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "c1876",
+   "query": "Bell telephone replica museum",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "a1937",
+   "query": "Western Electric 302 telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "b1937",
+   "query": "Ericsson bakelite telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "a1968",
+   "query": "Touch-Tone telephone 1960s",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "b1968",
+   "query": "push-button telephone Western Electric",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "a1983",
+   "query": "Motorola DynaTAC 8000X",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "b1983",
+   "query": "DynaTAC",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "a1996",
+   "query": "Motorola StarTAC",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "b1996",
+   "query": "Nokia 8110",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "a2007",
+   "query": "iPhone 2G",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  },
+  {
+   "name": "b2007",
+   "query": "original iPhone 2007",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 4
+  }
+ ]
+}
