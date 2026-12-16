@@ -1,0 +1,301 @@
+{
+ "id": "EVO_20261217_3_cameras",
+ "items": [
+  {
+   "slot": "y1839",
+   "file": null,
+   "query": "Giroux daguerreotype camera",
+   "errors": []
+  },
+  {
+   "slot": "y1888__1",
+   "file": "y1888__1.jpg",
+   "query": "Kodak No. 1 camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2016_Kodak_355_X_Instamatic_1.jpg/1920px-2016_Kodak_355_X_Instamatic_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Jacek Halicki",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Kodak_355_X_Instamatic_1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1888__2",
+   "file": "y1888__2.jpg",
+   "query": "Kodak No. 1 camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kodak_Brownie_127.jpg/1920px-Kodak_Brownie_127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "多多123\n",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak_Brownie_127.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1888__3",
+   "file": "y1888__3.jpg",
+   "query": "Kodak No. 1 camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Eastman_Kodak_HQ_1900.jpg/1920px-Eastman_Kodak_HQ_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Detroit Publishing Company",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Eastman_Kodak_HQ_1900.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1888__4",
+   "file": "y1888__4.jpg",
+   "query": "Kodak No. 1 camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/No._1A_Pocket_Kodak_Junior_Camera_-_3.JPG/1920px-No._1A_Pocket_Kodak_Junior_Camera_-_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Jarek Tuszyński",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:No._1A_Pocket_Kodak_Junior_Camera_-_3.JPG",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1888__5",
+   "file": "y1888__5.jpg",
+   "query": "Kodak No. 1 camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2015_04_08_012_Kodak_Instamatic_50.jpg/1920px-2015_04_08_012_Kodak_Instamatic_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Friedrich Haag",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_04_08_012_Kodak_Instamatic_50.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1888",
+   "file": "y1888.jpg",
+   "query": "Kodak No. 1 camera",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kodak-Vollenda620-detail.jpg/1920px-Kodak-Vollenda620-detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "User:Kolossos",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Kodak-Vollenda620-detail.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1900__1",
+   "file": "y1900__1.jpg",
+   "query": "Kodak Brownie",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2Zya29kYWtfY2FtZXJhX2ZpbG1fYnJvd25pZS1pbWFnZS1rejJlM2wwdi5qcGc.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6112625/photo-image-public-domain-vintage-black",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "y1900__2",
+   "file": "y1900__2.jpg",
+   "query": "Kodak Brownie",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2xpdHRsZXZpc3VhbHMwMDAxNC1pbWFnZS1rejJlOXEybS5qcGc.jpg",
+   "author": "unknown",
+   "source": "rawpixel",
+   "page": "https://www.rawpixel.com/image/6113557/photo-image-public-domain-vintage-technology",
+   "license": "CC0 1.0"
+  },
+  {
+   "slot": "y1900",
+   "file": "y1900.jpg",
+   "query": "Kodak Brownie",
+   "url": "https://live.staticflickr.com/65535/51893093686_1ec7b0b46b_b.jpg",
+   "author": "Bernt Sønvisen",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/38144390@N04/51893093686",
+   "license": "BY 2.0"
+  },
+  {
+   "slot": "y1925",
+   "file": null,
+   "query": "Leica I",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51709452480_140653c949_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/52164953123_10f14ab439_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51510361498_eba83c9e4e_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1948",
+   "file": null,
+   "query": "Polaroid Model 95",
+   "errors": []
+  },
+  {
+   "slot": "y1959__1",
+   "file": "y1959__1.jpg",
+   "query": "Nikon F",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nikon_F_and_Nikkor_F_Camera.jpg/1920px-Nikon_F_and_Nikkor_F_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Minya S",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikon_F_and_Nikkor_F_Camera.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1959__2",
+   "file": "y1959__2.jpg",
+   "query": "Nikon F",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nikon_F_Eye_Level.jpg/1920px-Nikon_F_Eye_Level.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Runner1616",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikon_F_Eye_Level.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1959__3",
+   "file": "y1959__3.jpg",
+   "query": "Nikon F",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nikon_F_at_Nikon_Museum.jpg/1920px-Nikon_F_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "K6ka",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikon_F_at_Nikon_Museum.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1959__4",
+   "file": "y1959__4.jpg",
+   "query": "Nikon F",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nikon_F_SLR_cutaway_at_Nikon_Museum.jpg/1920px-Nikon_F_SLR_cutaway_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "4300streetcar",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikon_F_SLR_cutaway_at_Nikon_Museum.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1959__5",
+   "file": "y1959__5.jpg",
+   "query": "Nikon F",
+   "url": "https://live.staticflickr.com/3759/13629280304_de946352d3_b.jpg",
+   "author": "Ivan Radic",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/26344495@N05/13629280304",
+   "license": "BY 2.0"
+  },
+  {
+   "slot": "y1959",
+   "file": "y1959.jpg",
+   "query": "Nikon F",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2023_Nikon_bagnet_F.jpg/1920px-2023_Nikon_bagnet_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Jacek Halicki",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_Nikon_bagnet_F.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1972__1",
+   "file": "y1972__1.jpg",
+   "query": "Polaroid SX-70",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Polaroid_SX_70_Accessory_Kit_%283880033060%29.jpg/1920px-Polaroid_SX_70_Accessory_Kit_%283880033060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Terri Monahan from Wellington, FL, USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_SX_70_Accessory_Kit_(3880033060).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1972__2",
+   "file": "y1972__2.jpg",
+   "query": "Polaroid SX-70",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Polaroid_SX_70_Accessory_Kit_%283879232655%29.jpg/1920px-Polaroid_SX_70_Accessory_Kit_%283879232655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Terri Monahan from Wellington, FL, USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_SX_70_Accessory_Kit_(3879232655).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1972__3",
+   "file": "y1972__3.jpg",
+   "query": "Polaroid SX-70",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Polaroid_SX_70_Accessory_Kit_%283879234193%29.jpg/1920px-Polaroid_SX_70_Accessory_Kit_%283879234193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Terri Monahan from Wellington, FL, USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_SX_70_Accessory_Kit_(3879234193).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1972__4",
+   "file": "y1972__4.jpg",
+   "query": "Polaroid SX-70",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Polaroid_Time_Zero_SX-70_AutoFocus_Special_Edition_With_Photos.jpg/1920px-Polaroid_Time_Zero_SX-70_AutoFocus_Special_Edition_With_Photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Moki8",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_Time_Zero_SX-70_AutoFocus_Special_Edition_With_Photos.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1972",
+   "file": "y1972.jpg",
+   "query": "Polaroid SX-70",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Polaroid_SX-70_%284462345243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Thomas Backa from Turku, Finland",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_(4462345243).jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1995",
+   "file": null,
+   "query": "Casio QV-10",
+   "errors": []
+  },
+  {
+   "slot": "y2000",
+   "file": null,
+   "query": "Sharp J-SH04",
+   "errors": [
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/3/38/Sharp_J-SH04_"
+   ]
+  },
+  {
+   "slot": "y2009__1",
+   "file": "y2009__1.jpg",
+   "query": "Lumix GF1",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/LUMIX_DMC-GF1.jpg/1920px-LUMIX_DMC-GF1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tatsuo Yamashita",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:LUMIX_DMC-GF1.jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y2009__2",
+   "file": "y2009__2.jpg",
+   "query": "Lumix GF1",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Panasonic_Lumix_DMC-GF1.jpg/1920px-Panasonic_Lumix_DMC-GF1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tatsuo Yamashita",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GF1.jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y2009__3",
+   "file": "y2009__3.jpg",
+   "query": "Lumix GF1",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Dress_up_LUMIX_DMC-GF1_%284077106301%29.jpg/1920px-Dress_up_LUMIX_DMC-GF1_%284077106301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Yoshikazu TAKADA from Tokyo, Japan",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Dress_up_LUMIX_DMC-GF1_(4077106301).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y2009__4",
+   "file": "y2009__4.jpg",
+   "query": "Lumix GF1",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Red_Panasonic_Lumix_DMC-GF1.jpg/1920px-Red_Panasonic_Lumix_DMC-GF1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "florisla from Mechelen, Belgium",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Panasonic_Lumix_DMC-GF1.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y2009__5",
+   "file": "y2009__5.jpg",
+   "query": "Lumix GF1",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/GF1-_Lumix_%284089428440%29.jpg/1920px-GF1-_Lumix_%284089428440%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "bfishadow from Beijing, China",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:GF1-_Lumix_(4089428440).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y2009",
+   "file": "y2009.jpg",
+   "query": "Lumix GF1",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Panasonic_Lumix_GF1_img_3537.jpg/1920px-Panasonic_Lumix_GF1_img_3537.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Rama",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_GF1_img_3537.jpg",
+   "license": "CC BY-SA 2.0 fr"
+  }
+ ]
+}
