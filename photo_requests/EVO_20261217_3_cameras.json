@@ -1,0 +1,105 @@
+{
+ "id": "EVO_20261217_3_cameras",
+ "assets": [
+  {
+   "name": "y1839",
+   "query": "Giroux daguerreotype camera",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1888",
+   "query": "Kodak No. 1 camera",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1900",
+   "query": "Kodak Brownie",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1925",
+   "query": "Leica I",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1948",
+   "query": "Polaroid Model 95",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1959",
+   "query": "Nikon F",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1972",
+   "query": "Polaroid SX-70",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1995",
+   "query": "Casio QV-10",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2000",
+   "query": "Sharp J-SH04",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2009",
+   "query": "Lumix GF1",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  }
+ ]
+}
