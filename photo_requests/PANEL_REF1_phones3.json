@@ -1,0 +1,122 @@
+{
+ "id": "PANEL_REF1_phones3",
+ "assets": [
+  {
+   "name": "a1876",
+   "query": "Bell telephone 1876",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b1876",
+   "query": "Gallows telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "c1876",
+   "query": "Liquid transmitter telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a1937",
+   "query": "Western Electric 302",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b1937",
+   "query": "Bakelite telephone 1930",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "c1937",
+   "query": "Ericsson DBH 1001",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a1968",
+   "query": "Touch-Tone telephone",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b1968",
+   "query": "Western Electric 2500",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a1983",
+   "query": "DynaTAC 8000X",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a1996",
+   "query": "StarTAC",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b1996",
+   "query": "Nokia 3210",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "a2007",
+   "query": "iPhone first generation",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  },
+  {
+   "name": "b2007",
+   "query": "iPhone 2G",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 6
+  }
+ ]
+}

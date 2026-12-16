@@ -19,13 +19,22 @@ def openverse(q):
     return [{"url": x["url"], "author": x.get("creator") or "unknown", "source": x.get("source", "Openverse"), "page": x.get("foreign_landing_url", ""), "license": f"{(x.get('license') or '').upper()} {x.get('license_version') or ''}".strip()} for x in r.json().get("results", []) if (x.get("width") or 0) >= 900]
 
 def commons(q):
-    r = requests.get("https://commons.wikimedia.org/w/api.php", params={"action": "query", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 10, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"}, headers=UA, timeout=20)
+    import time
+    for attempt in range(4):
+        try:
+            return _commons(q)
+        except ValueError:
+            time.sleep(3 * (attempt + 1))
+    return []
+
+def _commons(q):
+    r = requests.get("https://commons.wikimedia.org/w/api.php", params={"action": "query", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"}, headers=UA, timeout=20)
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
         lic = (md.get("LicenseShortName") or {}).get("value", "")
-        if ii.get("width", 0) >= 900 and any(t in lic for t in ["CC0", "Public domain", "CC BY 4", "CC BY 3", "CC BY 2", "CC BY-SA"]):
+        if ii.get("width", 0) >= 900 and any(t in lic for t in ["CC0", "Public domain", "PD", "CC BY"]):
             import re
             author = re.sub("<[^>]+>", "", (md.get("Artist") or {}).get("value", "unknown"))[:80]
             out.append({"url": ii.get("thumburl") or ii["url"], "author": author, "source": "Wikimedia Commons", "page": ii.get("descriptionurl", ""), "license": lic})
