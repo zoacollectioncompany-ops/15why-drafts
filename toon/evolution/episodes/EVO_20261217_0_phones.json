@@ -1,0 +1,128 @@
+{
+ "id": "EVO_20261217_0_phones",
+ "title_lines": [
+  "150 YEARS OF",
+  "PHONES",
+  "IN SECONDS"
+ ],
+ "yt_title": "150 Years of Phones in Seconds #shorts",
+ "intro": "From a wooden box in 1876 to phones that fold in half: 150 years of the telephone in seconds.",
+ "question": "Which one did you own first?",
+ "tags": [
+  "telephone history",
+  "evolution of phones",
+  "phone evolution",
+  "history of technology",
+  "old phones",
+  "shorts"
+ ],
+ "hashtags": [
+  "telephone",
+  "technology"
+ ],
+ "eras": [
+  {
+   "year": "1876",
+   "what": "Replica of Bell's liquid transmitter",
+   "photo": "photos/PANEL_REF1_phones3/c1876.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "year": "1892",
+   "what": "Antique wall telephone",
+   "photo": "photos/PANEL_REF1_phones/y1882__1.jpg",
+   "crop": [
+    0.35,
+    0,
+    1,
+    0.85
+   ]
+  },
+  {
+   "year": "1910",
+   "what": "Candlestick telephone",
+   "photo": "photos/PANEL_REF1_phones/y1905__1.jpg",
+   "crop": [
+    0,
+    0.05,
+    0.75,
+    0.85
+   ]
+  },
+  {
+   "year": "1937",
+   "what": "Western Electric model 302",
+   "photo": "photos/PANEL_REF1_phones3/a1937__3.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "year": "1956",
+   "what": "Western Electric rotary phone",
+   "photo": "photos/PANEL_REF1_phones/y1955.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "year": "1983",
+   "what": "Motorola DynaTAC",
+   "photo": "photos/PANEL_REF1_phones5/b1983__1.jpg",
+   "crop": [
+    0.6,
+    0,
+    0.97,
+    1
+   ]
+  },
+  {
+   "year": "1996",
+   "what": "Motorola StarTAC",
+   "photo": "photos/PANEL_REF1_phones3/a1996__3.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "year": "2011",
+   "what": "iPhone 4s",
+   "photo": "photos/PANEL_REF1_phones5/a2007__2.jpg",
+   "crop": [
+    0.05,
+    0.15,
+    0.48,
+    0.95
+   ]
+  },
+  {
+   "year": "2026",
+   "what": "Foldable smartphones",
+   "photo": "photos/PANEL_REF1_phones/y2026.jpg",
+   "crop": [
+    0.12,
+    0.05,
+    0.88,
+    0.98
+   ]
+  }
+ ],
+ "youtube": {
+  "video_id": "68Cp_qaT_0U",
+  "publish_at": "2026-12-17T12:30:00Z"
+ }
+}
