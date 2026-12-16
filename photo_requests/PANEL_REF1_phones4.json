@@ -1,0 +1,54 @@
+{
+ "id": "PANEL_REF1_phones4",
+ "assets": [
+  {
+   "name": "p1968",
+   "query": "vintage push button telephone",
+   "orient": "portrait",
+   "providers": [
+    "pexels",
+    "openverse"
+   ],
+   "n": 5
+  },
+  {
+   "name": "p1983",
+   "query": "brick mobile phone 1980s",
+   "orient": "portrait",
+   "providers": [
+    "pexels",
+    "openverse",
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "p2007",
+   "query": "black smartphone on table",
+   "orient": "portrait",
+   "providers": [
+    "pexels"
+   ],
+   "n": 5
+  },
+  {
+   "name": "p1910",
+   "query": "candlestick telephone antique",
+   "orient": "portrait",
+   "providers": [
+    "pexels",
+    "openverse"
+   ],
+   "n": 5
+  },
+  {
+   "name": "p1956",
+   "query": "vintage red rotary phone",
+   "orient": "portrait",
+   "providers": [
+    "pexels"
+   ],
+   "n": 5
+  }
+ ]
+}
