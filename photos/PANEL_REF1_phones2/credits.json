@@ -1,0 +1,107 @@
+{
+ "id": "PANEL_REF1_phones2",
+ "items": [
+  {
+   "slot": "a1876",
+   "file": null,
+   "query": "gallows frame telephone",
+   "errors": []
+  },
+  {
+   "slot": "b1876",
+   "file": null,
+   "query": "Centennial telephone Bell 1876",
+   "errors": []
+  },
+  {
+   "slot": "c1876",
+   "file": null,
+   "query": "Bell telephone replica museum",
+   "errors": []
+  },
+  {
+   "slot": "a1937",
+   "file": null,
+   "query": "Western Electric 302 telephone",
+   "errors": []
+  },
+  {
+   "slot": "b1937",
+   "file": null,
+   "query": "Ericsson bakelite telephone",
+   "errors": []
+  },
+  {
+   "slot": "a1968",
+   "file": null,
+   "query": "Touch-Tone telephone 1960s",
+   "errors": []
+  },
+  {
+   "slot": "b1968",
+   "file": null,
+   "query": "push-button telephone Western Electric",
+   "errors": []
+  },
+  {
+   "slot": "a1983",
+   "file": null,
+   "query": "Motorola DynaTAC 8000X",
+   "errors": []
+  },
+  {
+   "slot": "b1983__1",
+   "file": "b1983__1.jpg",
+   "query": "DynaTAC",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2007Computex_e21Forum-MartinCooper.jpg/1920px-2007Computex_e21Forum-MartinCooper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Rico Shen",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "b1983__2",
+   "file": "b1983__2.jpg",
+   "query": "DynaTAC",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_HILTON_Hotel_LONDON_Heathrow_Airport_TERMINAL_4_England%2C_United_Kingdom_%40_The_GATEWAY_TO_THE_WORLD%21_ENJOY_MORE_and_SOAR%21_%29_%284955502633%29.jpg/1920px-The_HILTON_Hotel_LONDON_Heathrow_Airport_TERMINAL_4_England%2C_United_Kingdom_%40_The_GATEWAY_TO_THE_WORLD%21_ENJOY_MORE_and_SOAR%21_%29_%284955502633%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "|| UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_HILTON_Hotel_LONDON_Heathrow_Airport_TERMINAL_4_England,_United_Kingdom_@_The_GATEWAY_TO_THE_WORLD!_ENJOY_MORE_and_SOAR!_)_(4955502633).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "b1983",
+   "file": "b1983.jpg",
+   "query": "DynaTAC",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg/1920px-Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Umut Çolak",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "a1996",
+   "file": null,
+   "query": "Motorola StarTAC",
+   "errors": []
+  },
+  {
+   "slot": "b1996",
+   "file": null,
+   "query": "Nokia 8110",
+   "errors": []
+  },
+  {
+   "slot": "a2007",
+   "file": null,
+   "query": "iPhone 2G",
+   "errors": []
+  },
+  {
+   "slot": "b2007",
+   "file": null,
+   "query": "original iPhone 2007",
+   "errors": []
+  }
+ ]
+}
