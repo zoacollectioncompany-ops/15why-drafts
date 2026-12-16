@@ -44,7 +44,7 @@ Vuruşlar (süreye oranla):
 ## 4. Bitiş
 - Son konuşulan kelime vurucu isim ya da fiil ("…was right underneath them.").
 - Son görüntü sonucu gösterir; son kelimeden sonra **0,5–0,95 sn** görüntü ve video biter.
-- **Outro, CTA, "follow", yorum sorusu, "Send this to someone…" YOK.** Döngü (son cümlenin ilk cümleye bağlanması) ZORUNLU DEĞİL; vurucu kelimede durmak öncelikli. Önceki "taraf tutturan son soru", "yorum sorusu", "paylaşım anı" ve "döngü" kuralları KALDIRILDI. (Sabit yorumda tek kısa soru serbest.)
+- **Outro, CTA, "follow", yorum sorusu, "Send this to someone…" YOK.** Döngü (son cümlenin ilk cümleye bağlanması) ZORUNLU DEĞİL; vurucu kelimede durmak öncelikli. Önceki "taraf tutturan son soru", "yorum sorusu", "paylaşım anı" ve "döngü" kuralları KALDIRILDI. (Sabit yorumda tek kısa soru serbest.) **Caption, açıklama ve sabit yorumdaki CTA ayrı bir kuraldır: `CAPTION_STANDARD.md` (kullanıcı 16 Aralık 2026) — videoda CTA yok, metinde günün tek CTA'sı var.**
 
 ## 5. Başlık
 - 4–7 kelime, Title Case, soru işareti ve emoji yok; sonuna platform gereği " #shorts" eklenebilir.

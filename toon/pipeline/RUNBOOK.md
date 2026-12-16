@@ -99,6 +99,7 @@ Supabase projesi `lygrgfjhtkrbkwdgnqjb`, `execute_sql`; yanıtlar birkaç sn son
 4. `select public.fw_yt_call('/upload', jsonb_build_object('account','kids','episode','<id>','path','toon/videos/<id>.mp4','title',<başlık>,'description',<açıklama>,'tags',<jsonb dizi>,'category_id','27','language','en','made_for_kids',false,'contains_synthetic_media',false,'publish_at','<ISO UTC>'));` → ok true, channel_id doğru, privacy `private`, publish_at dolu.
 5. `fw_yt_call('/video', jsonb_build_object('account','kids','video_id',<id>))` → status.publishAt doğru, `madeForKids` FALSE, uploadStatus doğrula. madeForKids true görünürse `/publish` ile `made_for_kids:false` düzelt ve tekrar doğrula; düzelmezse raporla.
 6. Aynı videoyu İKİ KEZ yükleme; `/upload` zaman aşımına uğradıysa önce `select * from fw_yt_uploads where episode='<id>'`.
+- **Açıklama ve CTA: `CAPTION_STANDARD.md` (16 Aralık 2026) bu maddenin üstündedir** (kanca satırı + günün tek CTA'sı + arama satırı, sonra kaynaklar; `tools/caption/caption_check.py` PASS).
 - Başlık: İngilizce, ≤70 karakter, merak uyandırır ama dürüst (clickbait yalan yok), sonda " #shorts". Açıklama: 1–2 cümle özet + boş satır + `Sources:` ve her kaynağın adı + URL'si + `Narration: AI voice. Animated retelling of a true story.` Etiket 5–8 (history, true story, animated history, konuya özel).
 - ASLA `account` parametresiz ya da `mm`/başka hesapla çağırma. `fw_call` (TikTok), Windsor yazma eylemleri, Chrome KULLANMA. Eski videoların gizliliğine, kanal ayarlarına, yorumlara dokunma. Ücretli araç/kredi harcama yok.
 
