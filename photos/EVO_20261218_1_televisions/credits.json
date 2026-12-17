@@ -1,0 +1,113 @@
+{
+ "id": "EVO_20261218_1_televisions",
+ "items": [
+  {
+   "slot": "y1930",
+   "file": null,
+   "query": "Baird Televisor",
+   "errors": []
+  },
+  {
+   "slot": "y1939",
+   "file": null,
+   "query": "RCA TRK-12",
+   "errors": []
+  },
+  {
+   "slot": "y1946",
+   "file": null,
+   "query": "RCA 630-TS",
+   "errors": []
+  },
+  {
+   "slot": "y1954__1",
+   "file": "y1954__1.jpg",
+   "query": "RCA CT-100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Central_African_Republic_Ireland_Locator.png/1920px-Central_African_Republic_Ireland_Locator.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "BrownHairedGirl",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_African_Republic_Ireland_Locator.png",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1954__2",
+   "file": "y1954__2.jpg",
+   "query": "RCA CT-100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Flag_map_of_Central_African_Empire_%28co-official%29.png/1920px-Flag_map_of_Central_African_Empire_%28co-official%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "FRENCHRobloxYT",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_map_of_Central_African_Empire_(co-official).png",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1954",
+   "file": "y1954.jpg",
+   "query": "RCA CT-100",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Central_African_Republic_-_Boy_in_Birao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "hdptcar from Bangui, Central African Republic",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_African_Republic_-_Boy_in_Birao.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1958",
+   "file": null,
+   "query": "Philco Predicta",
+   "errors": []
+  },
+  {
+   "slot": "y1960",
+   "file": null,
+   "query": "Sony TV8-301",
+   "errors": []
+  },
+  {
+   "slot": "y1968",
+   "file": null,
+   "query": "Sony Trinitron KV-1310",
+   "errors": []
+  },
+  {
+   "slot": "y1982__1",
+   "file": "y1982__1.jpg",
+   "query": "Sony Watchman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sony_watchman_models.jpg/1920px-Sony_watchman_models.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "No machine-readable author provided. MetaNest assumed (based on copyright claims",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_watchman_models.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1982__2",
+   "file": "y1982__2.jpg",
+   "query": "Sony Watchman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vintage_Sony_Watchman_Handheld_Flat_Black_And_White_TV%2C_Model_FD-20A%2C_Made_In_Japan%2C_Manufacture_Date_-_March_1984_%2816905243315%29.jpg/1920px-Vintage_Sony_Watchman_Handheld_Flat_Black_And_White_TV%2C_Model_FD-20A%2C_Made_In_Japan%2C_Manufacture_Date_-_March_1984_%2816905243315%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Joe Haupt",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_Sony_Watchman_Handheld_Flat_Black_And_White_TV,_Model_FD-20A,_Made_In_Japan,_Manufacture_Date_-_March_1984_(16905243315).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1982",
+   "file": "y1982.jpg",
+   "query": "Sony Watchman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sony_watchman_models_%28cropped%29.jpg/1920px-Sony_watchman_models_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "No machine-readable author provided. MetaNest assumed (based on copyright claims",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_watchman_models_(cropped).jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y2001",
+   "file": null,
+   "query": "Sharp Aquos",
+   "errors": []
+  },
+  {
+   "slot": "y2007",
+   "file": null,
+   "query": "Sony XEL-1",
+   "errors": []
+  }
+ ]
+}
