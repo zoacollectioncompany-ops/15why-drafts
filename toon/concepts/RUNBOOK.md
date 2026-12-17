@@ -10,7 +10,7 @@ viral faceless Shorts (see "Why these concepts"). Publish automatically until th
 |---|---|---|---|
 | Mon | EVOLUTION of an object ("150 Years of Cameras in Seconds") | `toon/evolution/RUNBOOK.md` | ready |
 | Tue | TRUE SIZE — what fits inside a big country/continent ("What Fits Inside Africa?") | `tools/concepts/truesize.py`, steps below | ready |
-| Wed | SPEED RACE — animals / vehicles race to scale | not built yet | fallback: EVOLUTION |
+| Wed | SPEED RACE — 100 m race at real top speeds, real-time clock ("Usain Bolt vs Cheetah vs Sloth") | `tools/concepts/speedrace.py`, steps below | ready |
 | Thu | SIZE TO SCALE — smallest → biggest line-up ("wait for the last one") | not built yet | fallback: TRUE SIZE |
 | Fri | MAP MYTH — a country slides to its real size next to another (Greenland vs Africa, Alaska vs USA, UK vs …) | `truesize.py` with `mover` | ready |
 | Sat | EVOLUTION | `toon/evolution/RUNBOOK.md` | ready |
@@ -49,6 +49,19 @@ Casa Lumi video (check `fw_yt_uploads where account=3` and `/stats`). The concep
    description = `<id>_description.txt`, then `/video` check). Never upload the same video twice.
 8. Panel + log: copy the mp4 to `/mnt/project-files/panel/outputs/` if it exists, panel job as in the evolution runbook,
    and a row in `toon/concepts/LOG.csv` (`date_utc,episode,concept,topic,status,video_id,publish_at_utc,duration_s,note`).
+
+## SPEED RACE steps (speedrace.py)
+1. Setup as above. Topic: first `[ ]` in `toon/concepts/TOPICS_speedrace.md`; mark `[x] <id>` and push at once.
+2. Racers: 5–8 that the audience knows, with one famous human or machine as the anchor and one very slow "joke" racer
+   at the bottom. Web-search each top speed (km/h) from a reliable page (Wikipedia, Guinness, National Geographic,
+   Britannica, official specs) and put the URL in `source`. Mix up the lane order so the winner is not obvious.
+   `emoji` must be a single Noto Color Emoji character that shows that racer (check it in the stills).
+3. Episode `toon/concepts/episodes/<id>.json` (see the docstring of `tools/concepts/speedrace.py`): `hook_lines`
+   (e.g. "100 M RACE" / "WHO WINS?", "BOLT VS ANIMALS" / "WHO WINS?"), optional `mid_line`, `end_lines`, `max_race_s` 9–12,
+   and the caption fields (`hook`, `cta_line`, `search`, `hashtags`, `tags`, `yt_title`) as in the TRUE SIZE step 4.
+4. Stills `ONLY=1,3.5,6.5,11,16 python3 tools/concepts/speedrace.py <episode> /tmp/sr`, look: names readable, icons face
+   right or front and match the name, results column readable. Then render without ONLY: `hook_check_pass: true`,
+   I −16…−14 LUFS, peak ≤ −1. Publish, panel and LOG as TRUE SIZE steps 7–8.
 
 ## Hard rules
 Same as `toon/evolution/RUNBOOK.md` (only `fw_yt_call` with account `kids`, no other channel, no paid tools, no
