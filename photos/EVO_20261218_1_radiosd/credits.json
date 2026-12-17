@@ -1,0 +1,171 @@
+{
+ "id": "EVO_20261218_1_radiosd",
+ "items": [
+  {
+   "slot": "echo__1",
+   "file": "echo__1.jpg",
+   "query": "Amazon Echo Dot",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Amazon_Echo_Dot_%28RS03QR%29_-_LED_and_microphone_board-0548.jpg/1920px-Amazon_Echo_Dot_%28RS03QR%29_-_LED_and_microphone_board-0548.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)_-_LED_and_microphone_board-0548.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "echo__2",
+   "file": "echo__2.jpg",
+   "query": "Amazon Echo Dot",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Amazon_Echo_Dot_%28RS03QR%29_-_cover_removed-0547.jpg/1920px-Amazon_Echo_Dot_%28RS03QR%29_-_cover_removed-0547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)_-_cover_removed-0547.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "echo__3",
+   "file": "echo__3.jpg",
+   "query": "Amazon Echo Dot",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Amazon_Echo_Dot_%28virtual_digital_assistant%29_with_normal_coffee_mug_as_size_comparison.jpg/1920px-Amazon_Echo_Dot_%28virtual_digital_assistant%29_with_normal_coffee_mug_as_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Pittigrilli",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(virtual_digital_assistant)_with_normal_coffee_mug_as_size_comparison.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "echo__4",
+   "file": "echo__4.jpg",
+   "query": "Amazon Echo Dot",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Amazon_Echo_Dot_%28RS03QR%29-0479.jpg/1920px-Amazon_Echo_Dot_%28RS03QR%29-0479.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)-0479.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "echo__5",
+   "file": "echo__5.jpg",
+   "query": "Amazon Echo Dot",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Amazon_Echo_Dot_5_mit_Uhr.jpg/1920px-Amazon_Echo_Dot_5_mit_Uhr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Aktulisert",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_5_mit_Uhr.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "echo",
+   "file": "echo.jpg",
+   "query": "Amazon Echo Dot",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Amazon_Echo_Dot_%28RS03QR%29_-_motherboard-0557.jpg/1920px-Amazon_Echo_Dot_%28RS03QR%29_-_motherboard-0557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)_-_motherboard-0557.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "nest__1",
+   "file": "nest__1.jpg",
+   "query": "Google Nest Audio",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Back_of_Google_Nest_Hub_in_Gray.jpg/1920px-Back_of_Google_Nest_Hub_in_Gray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Graceoftheshire",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Back_of_Google_Nest_Hub_in_Gray.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "nest__2",
+   "file": "nest__2.jpg",
+   "query": "Google Nest Audio",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Google_Home_Original.jpg/1920px-Google_Home_Original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "MetricSupporter89",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Home_Original.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "nest__3",
+   "file": "nest__3.jpg",
+   "query": "Google Nest Audio",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Google_Nest_Mini_-_202001_-_01.jpg/1920px-Google_Nest_Mini_-_202001_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sikander Iqbal",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Nest_Mini_-_202001_-_01.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "nest__4",
+   "file": "nest__4.jpg",
+   "query": "Google Nest Audio",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Google_Home_with_Home_Hub_and_Home_Mini_on_table.jpg/1920px-Google_Home_with_Home_Hub_and_Home_Mini_on_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Y2kcrazyjoker4",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Home_with_Home_Hub_and_Home_Mini_on_table.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "nest",
+   "file": "nest.jpg",
+   "query": "Google Nest Audio",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Nest_Audio.jpg/1920px-Google_Nest_Audio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "TaurusEmerald",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Google_Nest_Audio.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "homepod",
+   "file": null,
+   "query": "HomePod mini",
+   "errors": []
+  },
+  {
+   "slot": "echo4__1",
+   "file": "echo4__1.jpg",
+   "query": "Echo (4th generation)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/200813-M-LK477-500_-_Laying_down_the_LAW_4th_Force%2C_2-3_conduct_rocket_training_%28Image_2_of_5%29.jpg/1920px-200813-M-LK477-500_-_Laying_down_the_LAW_4th_Force%2C_2-3_conduct_rocket_training_%28Image_2_of_5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sgt. Luke Kuennen",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:200813-M-LK477-500_-_Laying_down_the_LAW_4th_Force,_2-3_conduct_rocket_training_(Image_2_of_5).jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "echo4__2",
+   "file": "echo4__2.jpg",
+   "query": "Echo (4th generation)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Breacher_Training_140722-M-WG312-350.jpg/1920px-Breacher_Training_140722-M-WG312-350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Lance Cpl. Diana Sims",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Breacher_Training_140722-M-WG312-350.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "echo4__3",
+   "file": "echo4__3.jpg",
+   "query": "Echo (4th generation)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Breacher_Training_140722-M-WG312-684.jpg/1920px-Breacher_Training_140722-M-WG312-684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Lance Cpl. Diana Sims",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Breacher_Training_140722-M-WG312-684.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "echo4__4",
+   "file": "echo4__4.jpg",
+   "query": "Echo (4th generation)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Breacher_Training_140722-M-WG312-682.jpg/1920px-Breacher_Training_140722-M-WG312-682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Lance Cpl. Diana Sims",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Breacher_Training_140722-M-WG312-682.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "echo4",
+   "file": "echo4.jpg",
+   "query": "Echo (4th generation)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/200813-M-LK477-472_-_Laying_down_the_LAW_4th_Force%2C_2-3_conduct_rocket_training_%28Image_1_of_5%29.jpg/1920px-200813-M-LK477-472_-_Laying_down_the_LAW_4th_Force%2C_2-3_conduct_rocket_training_%28Image_1_of_5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sgt. Luke Kuennen",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:200813-M-LK477-472_-_Laying_down_the_LAW_4th_Force,_2-3_conduct_rocket_training_(Image_1_of_5).jpg",
+   "license": "Public domain"
+  }
+ ]
+}
