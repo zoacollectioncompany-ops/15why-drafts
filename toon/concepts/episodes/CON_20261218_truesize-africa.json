@@ -1,0 +1,89 @@
+{
+ "id": "CON_20261218_truesize-africa",
+ "hook_lines": [
+  "YOUR MAP",
+  "LIED TO YOU"
+ ],
+ "mover": "GRL",
+ "mover_name": "GREENLAND",
+ "mover_to": [
+  8,
+  -38
+ ],
+ "target": "Africa",
+ "target_name": "AFRICA",
+ "fill": [
+  "USA",
+  "CHN",
+  "IND",
+  "MEX",
+  "PER",
+  "FRA",
+  "ESP",
+  "SWE",
+  "JPN",
+  "DEU",
+  "ITA",
+  "GBR",
+  "NZL",
+  "PHL"
+ ],
+ "names": {
+  "USA": "USA",
+  "CHN": "CHINA",
+  "IND": "INDIA",
+  "MEX": "MEXICO",
+  "PER": "PERU",
+  "FRA": "FRANCE",
+  "ESP": "SPAIN",
+  "SWE": "SWEDEN",
+  "JPN": "JAPAN",
+  "DEU": "GERMANY",
+  "ITA": "ITALY",
+  "GBR": "UK",
+  "NZL": "NEW ZEALAND",
+  "PHL": "PHILIPPINES"
+ },
+ "max_fill": 11,
+ "yt_title": "Your Map Lied to You About Africa #shorts",
+ "tags": [
+  "true size",
+  "map projection",
+  "mercator",
+  "africa",
+  "geography"
+ ],
+ "hashtags": [
+  "maps",
+  "geography"
+ ],
+ "hints": {
+  "USA": [
+   22,
+   -1,
+   0
+  ],
+  "CHN": [
+   14,
+   30,
+   -10
+  ],
+  "IND": [
+   -8,
+   22,
+   0
+  ]
+ },
+ "must": [
+  "USA",
+  "CHN",
+  "IND"
+ ],
+ "seeds": [
+  4
+ ],
+ "hook": "Greenland looks as big as Africa on your map. It is 14 times smaller.",
+ "cta_line": "Send this to the friend who still thinks Greenland is huge.",
+ "search": "true size of africa, mercator projection, greenland vs africa, map projection explained",
+ "cta": "share"
+}
