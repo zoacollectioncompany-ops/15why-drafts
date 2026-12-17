@@ -30,7 +30,8 @@
     0.08,
     0.95,
     0.8
-   ]
+   ],
+   "label": "Voigtländer camera (replica)"
   },
   {
    "year": "1925",
@@ -41,7 +42,8 @@
     0.05,
     0.92,
     0.9
-   ]
+   ],
+   "label": "Leica I"
   },
   {
    "year": "1948",
@@ -52,7 +54,8 @@
     0.02,
     0.98,
     0.97
-   ]
+   ],
+   "label": "Polaroid Land Camera 95"
   },
   {
    "year": "1952",
@@ -63,7 +66,8 @@
     0.0,
     1.0,
     1.0
-   ]
+   ],
+   "label": "Kodak Brownie 127"
   },
   {
    "year": "1959",
@@ -74,7 +78,8 @@
     0.0,
     0.97,
     0.98
-   ]
+   ],
+   "label": "Nikon F"
   },
   {
    "year": "1963",
@@ -85,7 +90,8 @@
     0.05,
     0.8,
     0.98
-   ]
+   ],
+   "label": "Kodak Instamatic 100"
   },
   {
    "year": "1972",
@@ -96,7 +102,8 @@
     0.05,
     0.92,
     0.97
-   ]
+   ],
+   "label": "Polaroid SX-70"
   },
   {
    "year": "2009",
@@ -107,7 +114,69 @@
     0.08,
     0.95,
     0.92
-   ]
+   ],
+   "label": "Panasonic Lumix GF1"
   }
- ]
+ ],
+ "hook_line": "This is a camera from 1841. Watch how it shrinks into your pocket.",
+ "v2": {
+  "hook_lines": [
+   "THIS IS",
+   "A CAMERA"
+  ],
+  "voice": "am_michael",
+  "speed": 1.15,
+  "music": "cinematic",
+  "seed": 5,
+  "twist_beat": 5,
+  "beats": [
+   {
+    "say": "This is a camera. Not a telescope.",
+    "eras": [
+     0
+    ]
+   },
+   {
+    "say": "In 1841, it was the first all-metal camera.",
+    "speak": "In eighteen forty-one, it was the first all-metal camera.",
+    "eras": [
+     0
+    ]
+   },
+   {
+    "say": "Then the Leica made cameras small enough to carry everywhere.",
+    "eras": [
+     1
+    ]
+   },
+   {
+    "say": "1948. The first instant camera. Photos in about a minute.",
+    "speak": "Nineteen forty-eight. The first instant camera. Photos in about a minute.",
+    "eras": [
+     2
+    ]
+   },
+   {
+    "say": "Then came cheap snapshots, pro cameras, and film in a cartridge.",
+    "eras": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "say": "1972. An instant camera that folds flat.",
+    "speak": "Nineteen seventy-two. An instant camera that folds flat.",
+    "eras": [
+     6
+    ]
+   },
+   {
+    "say": "And then? No film. No mirror. Which one did your family have?",
+    "eras": [
+     7
+    ]
+   }
+  ]
+ }
 }

@@ -252,7 +252,69 @@ def frame(i):
     z = S["punch"](t)
     if z > 1.001:
         cw, ch = int(W / z), int(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.BILINEAR)
+    dx, dy = S.get("shake", lambda t: (0, 0))(t)
+    if dx or dy:
+        im = im.crop((20 + dx, 20 + dy, W - 20 + dx, H - 20 + dy)).resize((W, H), Image.BILINEAR)
     return im.tobytes()
+
+
+def narrate(v2, names):
+    """Kokoro TTS clips for the narrated (v2) edit. v2 = {voice, speed, lines: {hook, move, ratio, fill, end}, say_names}."""
+    from kokoro_onnx import Kokoro
+    D = os.path.expanduser("~/tts_models"); k = Kokoro(D + "/kokoro-v1.0.onnx", D + "/voices-v1.0.bin")
+    voice, speed = v2.get("voice", "am_michael"), v2.get("speed", 1.12)
+    clips, ln = {}, {}
+    items = dict(v2["lines"])
+    if v2.get("say_names", True):
+        for j, n in enumerate(names): items[f"n{j}"] = n.title() if n not in ("USA", "UK") else {"USA": "the U.S.", "UK": "the U.K."}[n]
+    for key, txt in items.items():
+        a, sr = k.create(txt, voice=voice, speed=speed * (1.08 if key.startswith("n") else 1.0), lang="en-us"); a = a.astype(np.float32)
+        nz = np.where(np.abs(a) > 0.012)[0]; a = a[max(0, nz[0] - 60):nz[-1] + 400]
+        clips[key] = a; ln[key] = len(a) / sr
+    return {"clips": clips, "len": ln, "sr": sr}
+
+
+def finish_v2(ep, out, tmp, eid, dur, vo, T, placed, tshape, mover, filled, tn, mn):
+    import soundfile as sf
+    sys.path.insert(0, str(ROOT / "tools/evolution")); import make2
+    sr = vo["sr"]; track = np.zeros(int((dur + .5) * sr), np.float32)
+    at = {"hook": 0.0, "move": T["T_HOOK"] + 0.1, "ratio": T["T_MOVE"] + 0.05, "fill": T["T_RATIO"] + 0.05, "end": T["T_END"] + 0.1}
+    for j in range(T["n"]): at[f"n{j}"] = T["fill_t0"] + j * T["step"] + 0.5
+    for key, a in vo["clips"].items():
+        i = int(at[key] * sr); track[i:i + len(a)] += a[:len(track) - i]
+    sf.write(str(tmp / "vo.wav"), track, sr)
+    v2 = ep["v2"]
+    subprocess.run([sys.executable, str(ROOT / "tools/evolution/music2.py"), str(tmp / "m.wav"), str(dur), v2.get("music", "cinematic"),
+                    str(v2.get("seed", 1)), str(T["T_RATIO"] - 0.6)], check=True)
+    ev = [("impact", 0.0), ("whip", T["T_HOOK"] + 0.05), ("riser", T["T_MOVE"]), ("impact", T["T_MOVE"]), ("slideup", T["T_RATIO"] + 0.3)]
+    ev += [("pop", T["fill_t0"] + j * T["step"] + 0.55) for j in range(T["n"])] + [("ding", T["T_END"])]
+    make2.synth_sfx(tmp / "sfx.wav", ev, dur)
+    mp4 = out / f"{eid}_v2.mp4"
+    fc = ("[1:a]aresample=44100,loudnorm=I=-16:TP=-2,asplit=2[v][key];"
+          "[2:a]loudnorm=I=-15:TP=-2,volume=-13dB[m0];[m0][key]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[m];"
+          "[3:a]volume=-10dB,aformat=channel_layouts=stereo[w];"
+          "[v]aformat=channel_layouts=stereo[vs];[vs][m][w]amix=inputs=3:normalize=0,alimiter=limit=0.85,"
+          "loudnorm=I=-14.5:TP=-2:linear=true,aresample=44100[a]")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "v.mp4"), "-i", str(tmp / "vo.wav"), "-i", str(tmp / "m.wav"), "-i", str(tmp / "sfx.wav"),
+                    "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
+    rows = "\n".join(f"{ep.get('names', {}).get(sh.name, sh.name)}: {sh.area / 1e6:.2f}M km²" for sh, _, _ in placed)
+    desc = (f"{ep['hook']}\n{ep['cta_line']}\n\n{ep['search']}\n\n{tn}: {tshape.area / 1e6:.2f}M km²\n{rows}\n"
+            + (f"{mn}: {mover.area / 1e6:.2f}M km²\n" if mover else "") +
+            "\nAreas are calculated on the globe from the map outlines (mainland shapes, small islands left out), so they are close to, not exactly, official figures. "
+            "Countries are moved over the globe without changing their real size; the map uses the Mercator projection. "
+            "Shapes are packed by a computer and may spill a little over the coast.\n\n"
+            "Map data: Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com (public domain).\n"
+            "Narration: AI voice (Kokoro TTS). Music and sound effects: original, made for this video. Font: Oswald (SIL Open Font License).\n\n"
+            + " ".join("#" + h for h in ["shorts"] + ep.get("hashtags", [])[:2]))
+    (out / f"{eid}_v2_description.txt").write_text(desc)
+    ebur = subprocess.run(["ffmpeg", "-i", str(mp4), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    hook = subprocess.run([sys.executable, str(ROOT / "tools/hook/hook_check.py"), str(mp4)], capture_output=True, text=True).stdout
+    rep = {"id": eid + "_v2", "duration_s": round(dur, 2), "placed": [sh.name for sh, _, _ in placed], "filled_pct": round(filled * 100, 1),
+           "target_km2": round(tshape.area), "mover_km2": round(mover.area) if mover else None, "timeline": {k: round(v, 2) for k, v in T.items()},
+           "loudness": [l.strip() for l in ebur.strip().splitlines()[-12:] if l.strip().startswith(("I:", "Peak:"))],
+           "hook_check": json.loads(hook) if hook.strip().startswith("{") else hook, "hook_check_pass": '"pass": true' in hook}
+    (out / f"{eid}_v2_report.json").write_text(json.dumps(rep, indent=1))
+    print(json.dumps(rep, indent=1))
 
 
 def init(state):
@@ -288,13 +350,23 @@ def main():
     if ep.get("mover"):
         mover = Shape(main_polys(by[ep["mover"]][1], 0.05), ep["mover"])
     # ---- timeline ----
+    V2 = ep.get("v2"); vo = None
     T_HOOK, T_MOVE, T_RATIO, T_ZOOM = 2.25, 2.25 + 3.0, 2.25 + 3.0 + 1.5, 2.25 + 3.0 + 1.5 + 1.2
+    step = 3 * BEAT
+    if V2:   # narrated edit: every phase lasts as long as its line (STANDARD_v2)
+        vo = narrate(V2, [ep.get("names", {}).get(sh.name, sh.name) for sh, _, _ in placed])
+        dl = lambda k: vo["len"].get(k, 0)
+        T_HOOK = max(1.5, dl("hook") + 0.12)
+        T_MOVE = T_HOOK + max(2.6, dl("move") + 0.25)
+        T_RATIO = T_MOVE + max(1.4, dl("ratio") + 0.2)
+        T_ZOOM = T_RATIO + max(1.2, dl("fill") + 0.15)
+        step = max(step, max([dl(f"n{j}") for j in range(len(placed))] or [0]) + 0.12)
     if mover is None:
         T_MOVE = T_RATIO = T_HOOK
         T_ZOOM = T_HOOK + 1.2
-    step = 3 * BEAT; fill_t0 = T_ZOOM
+    fill_t0 = T_ZOOM
     T_END = fill_t0 + len(placed) * step + 0.6
-    dur = T_END + 3.4
+    dur = T_END + (max(3.0, (vo["len"].get("end", 0) if vo else 0) + 1.0) if V2 else 3.4)
     wide = ep.get("wide_view", [-80, 62, -37, 84])  # lon0, lon1, lat0, lat1
     my0, my1 = merc(wide[2]), merc(wide[3])
     wcx = (wide[0] + wide[1]) / 2; wsc = min(W / (wide[1] - wide[0]), 1270 / (my1 - my0))
@@ -334,13 +406,19 @@ def main():
     beats_punch = [0, 0.75, 1.5, T_HOOK, T_HOOK + 0.75, T_HOOK + 1.5, T_MOVE, T_RATIO] + [fill_t0 + j * step + 0.6 for j in range(len(placed))] + [T_END]
     def punch(t):
         z = 1.0
-        for b in beats_punch:
+        for b in (beats_punch if not V2 else [0.55, T_MOVE, T_RATIO]):
             if 0 <= t - b < 0.3:
                 z = max(z, 1 + 0.06 * (1 - (t - b) / 0.3))
         return z
+    def shake(t):   # v2: landings shake the frame instead of zooming
+        if not V2: return (0, 0)
+        for b in [T_HOOK + (T_MOVE - T_HOOK) * 0.5] + [fill_t0 + j * step + 0.55 for j in range(len(placed))]:
+            if 0 <= t - b < 0.22:
+                a = 18 * (1 - (t - b) / 0.22); return (int(a * math.sin(t * 90)), int(a * math.cos(t * 70)))
+        return (0, 0)
     state = dict(cam=cam, world=world, mover_code=ep.get("mover"), mover_hidden=lambda t: t >= T_HOOK, target_rings=trings,
                  target_alpha=target_alpha, mover_state=mover_state, placed=placed, fill_t0=fill_t0, fill_step=step,
-                 names=ep.get("names", {}), captions=caps, bottom=bottom, punch=punch)
+                 names=ep.get("names", {}), captions=caps, bottom=bottom, punch=punch, shake=shake)
     tmp = out / f"{eid}_work"; tmp.mkdir(exist_ok=True)
     n = int(dur * FPS)
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -356,6 +434,9 @@ def main():
         for b in pool.imap(frame, range(n), chunksize=4):
             ff.stdin.write(b)
     ff.stdin.close(); ff.wait()
+    if V2:
+        return finish_v2(ep, out, tmp, eid, dur, vo, dict(T_HOOK=T_HOOK, T_MOVE=T_MOVE, T_RATIO=T_RATIO, T_ZOOM=T_ZOOM, T_END=T_END,
+                         fill_t0=fill_t0, step=step, n=len(placed)), placed, tshape, mover, filled, tn, mn)
     # audio: music from the evolution kit + whooshes on each landing
     env = dict(os.environ, BPM="160", DROP=str(T_HOOK))
     subprocess.run([sys.executable, str(ROOT / "tools/evolution/music.py"), str(tmp / "m.wav"), str(dur), str(T_END)], check=True, env=env)

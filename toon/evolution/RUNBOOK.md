@@ -6,7 +6,11 @@ task is stopped. Each video is a new, never-used object. Publish automatically u
 Photos come from free archival sources (user chose this over paid AI image generation). Every photo's license is
 checked and fully credited in the description.
 
-Format (made by `tools/evolution/make.py`, do not change without the user):
+**17 Dec 2026: v2 edit is mandatory (user: same melody, same zoom, no voice, no 3-second hook). Read `toon/STANDARD_v2.md`
+first. Build with `tools/evolution/make2.py` (narrated, varied transitions, captions, rotating music). The old format below
+is kept only as history; `make.py` is no longer used for new videos.**
+
+Old format (made by `tools/evolution/make.py`, retired 17 Dec 2026):
 - 1080x1920, 30 fps, 14–20 s. 7–11 eras of one object, oldest → newest.
 - 0–2.25 s: hook title on the first era (3 lines, 2nd line yellow: e.g. "150 YEARS OF" / "CAMERAS" / "IN SECONDS"), impact hit + pulse zooms.
 - Then 1.5 s per era on the beat (160 BPM), zoom-blur whoosh cuts; last era holds 3.75 s.
@@ -39,8 +43,14 @@ Format (made by `tools/evolution/make.py`, do not change without the user):
    `EVO_20261217_0_phones.json`). Crop each photo around the object (fractions). `yt_title` = "150 Years of Cameras in Seconds #shorts"
    style (≤ 60 chars, Title Case, no question mark; the span must match first → last year). `title_lines` the same words in 3 lines.
    `intro` one sentence, `question` one short viewer question, 4–6 tags, 2 hashtags.
-8. **Build.** `python3 tools/evolution/make.py toon/evolution/episodes/<EVO id>.json /tmp/evo`. The report must show
-   `hook_check_pass: true`, I between −16 and −14 LUFS and true peak ≤ −1 dBTP. Extract one frame per era
+   **v2 (required):** add `label` (short model name) to each era, `hook_line` (first line of the description) and a `v2` block:
+   `hook_lines` (2 lines, a claim, not "N years of X"), `beats` (5–8 narration lines; every era appears once; eras in between
+   flash by; each line one repeatable fact with a source; last line a question), `voice` am_michael, `speed` 1.08–1.15,
+   `music` (not the style of the previous Casa Lumi video in LOG), `seed`, `twist_beat`. Write years in `say` as digits and
+   give a `speak` version with the year in words. Example: `EVO_20261217_0_phones.json`.
+8. **Build.** Setup Kokoro once (`toon/STANDARD_v2.md` Tools). `python3 tools/evolution/make2.py toon/evolution/episodes/<EVO id>.json /tmp/evo`.
+   Use `<id>_v2.mp4` and `<id>_v2_description.txt` in step 9. The report must show `hook_check_pass: true`,
+   18–30 s, words_per_s 2.5–3.1, I between −16 and −14 LUFS and true peak ≤ −1 dBTP. Extract one frame per era
    (`ffmpeg -ss <start+0.7>`) and look at them: object centred and not cut, year readable, no stray text. Fix crops and rebuild
    (max 2 rounds).
 9. **Publish.** Copy to `toon/videos/<EVO id>.mp4`, commit + push main; raw.githubusercontent.com URL must return 200.

@@ -6,7 +6,7 @@
   "IN SECONDS"
  ],
  "yt_title": "94 Years of Radios in Seconds #shorts",
- "hook_line": "From headphones on a wooden box to digital stations: watch the home radio transform.",
+ "hook_line": "In 1922 you needed headphones to hear the radio. Then it got a horn, a church shape and a nickname.",
  "question": "Which one did you own first? Drop the year.",
  "share_line": "Send this to someone who still has a boombox.",
  "tags": [
@@ -31,7 +31,8 @@
     0.03,
     0.95,
     0.97
-   ]
+   ],
+   "label": "Westinghouse Aeriola Senior"
   },
   {
    "year": "1928",
@@ -42,7 +43,8 @@
     0.0,
     1.0,
     0.58
-   ]
+   ],
+   "label": "Atwater Kent 40 + horn speaker"
   },
   {
    "year": "1934",
@@ -53,7 +55,8 @@
     0.02,
     0.96,
     0.97
-   ]
+   ],
+   "label": "Philco 84B cathedral radio"
   },
   {
    "year": "1956",
@@ -64,7 +67,8 @@
     0.05,
     0.98,
     0.95
-   ]
+   ],
+   "label": "Braun SK 4"
   },
   {
    "year": "1960",
@@ -75,7 +79,8 @@
     0.0,
     0.98,
     1.0
-   ]
+   ],
+   "label": "RCA Victor Pockette"
   },
   {
    "year": "1984",
@@ -86,7 +91,8 @@
     0.02,
     0.98,
     0.98
-   ]
+   ],
+   "label": "Sharp GF-777 boombox"
   },
   {
    "year": "2007",
@@ -97,7 +103,8 @@
     0.2,
     0.75,
     0.98
-   ]
+   ],
+   "label": "Pure Evoke-1S DAB radio"
   },
   {
    "year": "2016",
@@ -108,7 +115,67 @@
     0.15,
     0.86,
     0.9
-   ]
+   ],
+   "label": "Pure Evoke H6"
   }
- ]
+ ],
+ "v2": {
+  "hook_lines": [
+   "1922 RADIO",
+   "NO SPEAKER"
+  ],
+  "voice": "am_michael",
+  "speed": 1.15,
+  "music": "funk",
+  "seed": 2,
+  "twist_beat": 3,
+  "beats": [
+   {
+    "say": "In 1922, you listened to the radio with headphones.",
+    "speak": "In nineteen twenty-two, you listened to the radio with headphones.",
+    "eras": [
+     0
+    ]
+   },
+   {
+    "say": "Then the speaker grew a giant horn.",
+    "eras": [
+     1
+    ]
+   },
+   {
+    "say": "This shape was called a cathedral.",
+    "eras": [
+     2
+    ]
+   },
+   {
+    "say": "Germans nicknamed this one Snow White's coffin.",
+    "eras": [
+     3
+    ]
+   },
+   {
+    "say": "1960. The radio fits in your pocket.",
+    "speak": "Nineteen sixty. The radio fits in your pocket.",
+    "eras": [
+     4
+    ]
+   },
+   {
+    "say": "1984. Now it sits on your shoulder.",
+    "speak": "Nineteen eighty-four. Now it sits on your shoulder.",
+    "eras": [
+     5
+    ]
+   },
+   {
+    "say": "Then radio went digital, and wireless. Do you still have one?",
+    "eras": [
+     6,
+     7
+    ]
+   }
+  ]
+ }
 }

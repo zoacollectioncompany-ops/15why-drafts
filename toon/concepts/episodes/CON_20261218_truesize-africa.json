@@ -85,5 +85,18 @@
  "hook": "Greenland looks as big as Africa on your map. It is 14 times smaller.",
  "cta_line": "Send this to the friend who still thinks Greenland is huge.",
  "search": "true size of africa, mercator projection, greenland vs africa, map projection explained",
- "cta": "share"
+ "cta": "share",
+ "v2": {
+  "voice": "am_michael",
+  "speed": 1.12,
+  "music": "cinematic",
+  "seed": 7,
+  "lines": {
+   "hook": "Your map has been lying to you.",
+   "move": "This is Greenland at its real size.",
+   "ratio": "Africa is fourteen times bigger.",
+   "fill": "So what actually fits inside Africa?",
+   "end": "And there's still room. Which one surprised you?"
+  }
+ }
 }

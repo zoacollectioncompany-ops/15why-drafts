@@ -30,7 +30,8 @@
     0,
     1,
     1
-   ]
+   ],
+   "label": "Bell's liquid transmitter (replica)"
   },
   {
    "year": "1892",
@@ -41,7 +42,8 @@
     0,
     1,
     0.85
-   ]
+   ],
+   "label": "Wall telephone"
   },
   {
    "year": "1910",
@@ -52,7 +54,8 @@
     0.05,
     0.75,
     0.85
-   ]
+   ],
+   "label": "Candlestick telephone"
   },
   {
    "year": "1937",
@@ -63,7 +66,8 @@
     0,
     1,
     1
-   ]
+   ],
+   "label": "Western Electric 302"
   },
   {
    "year": "1956",
@@ -74,7 +78,8 @@
     0,
     1,
     1
-   ]
+   ],
+   "label": "Rotary dial phone"
   },
   {
    "year": "1983",
@@ -85,7 +90,8 @@
     0,
     0.97,
     1
-   ]
+   ],
+   "label": "Motorola DynaTAC"
   },
   {
    "year": "1996",
@@ -96,7 +102,8 @@
     0,
     1,
     1
-   ]
+   ],
+   "label": "Motorola StarTAC"
   },
   {
    "year": "2011",
@@ -107,7 +114,8 @@
     0.15,
     0.48,
     0.95
-   ]
+   ],
+   "label": "iPhone 4S"
   },
   {
    "year": "2026",
@@ -118,11 +126,77 @@
     0.05,
     0.88,
     0.98
-   ]
+   ],
+   "label": "Foldable phone"
   }
  ],
  "youtube": {
   "video_id": "68Cp_qaT_0U",
   "publish_at": "2026-12-17T12:30:00Z"
+ },
+ "hook_line": "In 1876 this was a phone. 150 years later, phones fold in half.",
+ "v2": {
+  "hook_lines": [
+   "THIS WAS",
+   "A PHONE"
+  ],
+  "voice": "am_michael",
+  "speed": 1.08,
+  "music": "marimba",
+  "seed": 3,
+  "twist_beat": 4,
+  "beats": [
+   {
+    "say": "This was a phone. Seriously.",
+    "eras": [
+     0
+    ]
+   },
+   {
+    "say": "The first phone call ever was made on one of these.",
+    "eras": [
+     0
+    ]
+   },
+   {
+    "say": "Then it moved onto the wall, onto the desk,",
+    "eras": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "say": "and it got a dial.",
+    "eras": [
+     4
+    ]
+   },
+   {
+    "say": "1983. The first cell phone cost almost $4,000.",
+    "speak": "Nineteen eighty-three. The first cell phone cost almost four thousand dollars.",
+    "eras": [
+     5
+    ]
+   },
+   {
+    "say": "Then phones learned to flip.",
+    "eras": [
+     6
+    ]
+   },
+   {
+    "say": "Then the keypad disappeared.",
+    "eras": [
+     7
+    ]
+   },
+   {
+    "say": "And now they fold in half. Which one did you own first?",
+    "eras": [
+     8
+    ]
+   }
+  ]
  }
 }
