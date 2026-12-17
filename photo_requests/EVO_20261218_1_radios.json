@@ -1,0 +1,104 @@
+{
+ "id": "EVO_20261218_1_radios",
+ "assets": [
+  {
+   "name": "y1910",
+   "query": "crystal radio receiver",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1922",
+   "query": "Westinghouse Aeriola",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1925",
+   "query": "Atwater Kent radio",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1931",
+   "query": "Philco 90",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1934",
+   "query": "Ekco AD65",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1942",
+   "query": "Zenith Trans-Oceanic",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1954",
+   "query": "Regency TR-1",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1956",
+   "query": "Braun SK 4",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1957",
+   "query": "Sony TR-63",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1980",
+   "query": "boombox",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2005",
+   "query": "DAB radio",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  }
+ ]
+}
