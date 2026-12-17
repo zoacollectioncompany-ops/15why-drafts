@@ -1,0 +1,6 @@
+{"id": "EVO_20261218_1_radiosc", "assets": [
+ {"name": "y2020", "query": "Amazon Echo 4th generation", "orient": "portrait", "providers": ["commons", "openverse"], "n": 5},
+ {"name": "y2023", "query": "Sonos Era 100", "orient": "portrait", "providers": ["commons", "openverse"], "n": 5},
+ {"name": "y2024", "query": "smart speaker", "orient": "portrait", "providers": ["commons"], "n": 6},
+ {"name": "y2012", "query": "internet radio receiver", "orient": "portrait", "providers": ["commons"], "n": 5}
+]}
