@@ -1,0 +1,114 @@
+{
+ "id": "EVO_20261218_1_radios",
+ "title_lines": [
+  "94 YEARS OF",
+  "RADIOS",
+  "IN SECONDS"
+ ],
+ "yt_title": "94 Years of Radios in Seconds #shorts",
+ "hook_line": "From headphones on a wooden box to digital stations: watch the home radio transform.",
+ "question": "Which one did you own first? Drop the year.",
+ "share_line": "Send this to someone who still has a boombox.",
+ "tags": [
+  "radio history",
+  "evolution of radio",
+  "vintage radio",
+  "antique radios",
+  "transistor radio",
+  "shorts"
+ ],
+ "hashtags": [
+  "radio",
+  "vintage"
+ ],
+ "eras": [
+  {
+   "year": "1922",
+   "what": "Westinghouse Aeriola Senior receiver",
+   "photo": "photos/EVO_20261218_1_radios/y1922__3.jpg",
+   "crop": [
+    0.08,
+    0.03,
+    0.95,
+    0.97
+   ]
+  },
+  {
+   "year": "1928",
+   "what": "Atwater Kent Model 40 with Model L horn speaker",
+   "photo": "photos/EVO_20261218_1_radios/y1925__1.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    0.58
+   ]
+  },
+  {
+   "year": "1934",
+   "what": "Philco 84B Baby Grand cathedral radio",
+   "photo": "photos/EVO_20261218_1_radiosb/y1931b__2.jpg",
+   "crop": [
+    0.04,
+    0.02,
+    0.96,
+    0.97
+   ]
+  },
+  {
+   "year": "1956",
+   "what": "Braun SK 4 radio-phonograph",
+   "photo": "photos/EVO_20261218_1_radios/y1956__1.jpg",
+   "crop": [
+    0.02,
+    0.05,
+    0.98,
+    0.95
+   ]
+  },
+  {
+   "year": "1960",
+   "what": "RCA Victor Pockette 1-TP-2E transistor radio",
+   "photo": "photos/EVO_20261218_1_radios/y1957.jpg",
+   "crop": [
+    0.02,
+    0.0,
+    0.98,
+    1.0
+   ]
+  },
+  {
+   "year": "1984",
+   "what": "Sharp GF-777 boombox",
+   "photo": "photos/EVO_20261218_1_radiosb/y1980b.jpg",
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  },
+  {
+   "year": "2007",
+   "what": "Pure Evoke-1S DAB digital radio",
+   "photo": "photos/EVO_20261218_1_radiosb/y2005.jpg",
+   "crop": [
+    0.05,
+    0.2,
+    0.75,
+    0.98
+   ]
+  },
+  {
+   "year": "2016",
+   "what": "Pure Evoke H6 DAB/Bluetooth radio",
+   "photo": "photos/EVO_20261218_1_radiosb/y2005__1.jpg",
+   "crop": [
+    0.18,
+    0.15,
+    0.86,
+    0.9
+   ]
+  }
+ ]
+}
