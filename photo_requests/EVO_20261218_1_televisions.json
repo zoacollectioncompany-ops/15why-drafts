@@ -1,0 +1,105 @@
+{
+ "id": "EVO_20261218_1_televisions",
+ "assets": [
+  {
+   "name": "y1930",
+   "query": "Baird Televisor",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1939",
+   "query": "RCA TRK-12",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1946",
+   "query": "RCA 630-TS",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1954",
+   "query": "RCA CT-100",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1958",
+   "query": "Philco Predicta",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1960",
+   "query": "Sony TV8-301",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1968",
+   "query": "Sony Trinitron KV-1310",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1982",
+   "query": "Sony Watchman",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2001",
+   "query": "Sharp Aquos",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2007",
+   "query": "Sony XEL-1",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  }
+ ]
+}
