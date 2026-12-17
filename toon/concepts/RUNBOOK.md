@@ -1,0 +1,64 @@
+# Casa Lumi — daily viral concept (3 videos a day)
+
+User decision (ZOA Agency, 17 Dec 2026, card "3 slot da günün konsepti"): every day Casa Lumi gets a **different viral
+concept**, and all 3 daily slots of that day use that day's concept (3 different topics). Based on the 17 Dec research of
+viral faceless Shorts (see "Why these concepts"). Publish automatically until the user says stop. Never repeat a topic.
+
+## Concept of the day (by the UTC date of `publish_at`)
+
+| Day | Concept | Tool | Status |
+|---|---|---|---|
+| Mon | EVOLUTION of an object ("150 Years of Cameras in Seconds") | `toon/evolution/RUNBOOK.md` | ready |
+| Tue | TRUE SIZE — what fits inside a big country/continent ("What Fits Inside Africa?") | `tools/concepts/truesize.py`, steps below | ready |
+| Wed | SPEED RACE — animals / vehicles race to scale | not built yet | fallback: EVOLUTION |
+| Thu | SIZE TO SCALE — smallest → biggest line-up ("wait for the last one") | not built yet | fallback: TRUE SIZE |
+| Fri | MAP MYTH — a country slides to its real size next to another (Greenland vs Africa, Alaska vs USA, UK vs …) | `truesize.py` with `mover` | ready |
+| Sat | EVOLUTION | `toon/evolution/RUNBOOK.md` | ready |
+| Sun | TRUE SIZE | `truesize.py` | ready |
+
+When a concept is "not built yet", use its fallback. When the user or a later thread builds a tool, it updates this table.
+Episode id: `CON_<YYYYMMDD of publish date>_<slot 1|2|3>_<concept>-<topic>` (EVOLUTION days keep the `EVO_` id of the evolution runbook).
+
+## Slots
+Same as the evolution runbook step 2: 12:30, 18:30, 00:30 UTC, first free slot ≥ 60 min from now, ≥ 5 h from every other
+Casa Lumi video (check `fw_yt_uploads where account=3` and `/stats`). The concept is the one of the publish date's weekday.
+
+## TRUE SIZE / MAP MYTH steps (truesize.py)
+1. Setup as in the evolution runbook (clone main, `pip install numpy pillow`, ffmpeg).
+2. Topic: first `[ ]` in `toon/concepts/TOPICS_truesize.md` of the right type (Tue/Sun = FIT, Fri = MYTH). Mark it
+   `[x] <id>` and push at once.
+3. Facts: web-search the target's and every candidate country's official area (Wikipedia/CIA World Factbook). The video
+   shows areas computed from the map; they must be within 10 % of the official ones, otherwise leave that country out.
+4. Episode `toon/concepts/episodes/<id>.json` (example: `CON_20261218_truesize-africa.json`): `target` (a Natural Earth
+   CONTINENT name such as "Africa", "South America", or an ADM0_A3 code such as "RUS", "BRA", "AUS", "USA", "CAN", "CHN"),
+   `target_name`, `fill` (8–14 candidates, biggest first; famous countries the audience knows), optional `hints`
+   {code: [lat, lon, spin]} for the 2–3 biggest, `must` (codes that have to fit), `seeds` [1,2,3,4], `max_fill` ≤ 11.
+   MYTH days add `mover` (code), `mover_name`, `mover_to` [lat, lon] next to the target at its latitude.
+   `hook_lines` 2 short lines (2nd yellow; e.g. "YOUR MAP" / "LIED TO YOU", "RUSSIA IS" / "NOT THAT BIG"),
+   `yt_title` ≤ 60 chars no question mark ("What Really Fits Inside Russia #shorts"), and caption lines:
+   `hook` (≤ 90 chars, does not repeat the title or give the answer), `cta_line` (one CTA of the day's type from
+   `python3 tools/caption/caption_check.py --cta-for <publish date>` if that file exists, else share), `search`
+   (3–5 search phrases), `hashtags` (2), `tags` (4–6).
+5. Stills first: `ONLY=0.5,4,9,14,20 python3 tools/concepts/truesize.py <episode> /tmp/con` and LOOK at them: shapes
+   inside the target (little spill), labels readable, no label on top of another, title not covering the map's key part.
+   If a seed gives a poor fill, set `seeds` to the best one so the final render matches the stills.
+6. Render: same command without ONLY. Report must show `hook_check_pass: true`, I between −16 and −14 LUFS, true peak
+   ≤ −1 dBTP, `filled_pct` ≥ 50. Extract 4 frames from the mp4 and look at them. Max 2 fix rounds.
+7. Publish exactly as evolution runbook step 9 (copy to `toon/videos/<id>.mp4` on main, `/health`, `/whoami`,
+   `/upload` with account `kids`, category_id `27`, language `en`, made_for_kids false, contains_synthetic_media false,
+   description = `<id>_description.txt`, then `/video` check). Never upload the same video twice.
+8. Panel + log: copy the mp4 to `/mnt/project-files/panel/outputs/` if it exists, panel job as in the evolution runbook,
+   and a row in `toon/concepts/LOG.csv` (`date_utc,episode,concept,topic,status,video_id,publish_at_utc,duration_s,note`).
+
+## Hard rules
+Same as `toon/evolution/RUNBOOK.md` (only `fw_yt_call` with account `kids`, no other channel, no paid tools, no
+messages to the user, do not touch the cartoon or kids folders, never claim something happened that did not).
+Map data is Natural Earth (public domain, credited in the description by the tool).
+
+## Why these concepts (YouTube search, 17 Dec 2026)
+- True size / maps: "How Many Countries Fit in the Pacific? (True Size)" 2.7M views in 1 day; "Russia vs Pluto Size" 5.8M in 3 days.
+- Speed: "Speed Kings of the Animal Kingdom" 16M; "Top 5 Fastest Animals in the World" 21M.
+- Size to scale: "Tallest statue size comparison" 58M; "Universe Size Comparison" 20M.
+- Evolution: "Evolution of Venom" 35M; "Human Evolution in Under 60 Seconds" 4.7M.
+- What's inside: "What's inside Nutella?" 31M; "What's Inside Apple's $129 USB-C Cable?" 2M in 2 days.
+Price-over-time and "then vs now price" Shorts were weak (mostly < 1K), so they are not in the rotation.
