@@ -7,7 +7,7 @@ Skip weapons, war machines, medical/tragic subjects and anything where one brand
 
 - [x] EVO_20261217_0_phones — telephone (1876 → 2026)
 - [x] EVO_20261217_3_cameras — cameras (daguerreotype box 1839 → mirrorless)
-- [ ] televisions (mechanical TV 1928 → OLED)
+- [x] EVO_20261218_1_televisions — televisions (mechanical TV 1928 → OLED)
 - [ ] computers (ENIAC-era → laptop)
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player)
 - [ ] radios (crystal set → cathedral radio → transistor → digital)
