@@ -91,6 +91,19 @@ def synth_sfx(path, events, dur, sr=44100):
     w.writeframes((out * 32767).astype("<i2").tobytes()); w.close()
 
 
+def mix_filter(dur, vo_end, first_input=1):
+    """Voice + ducked music + SFX. Every loudnorm input is padded (single-pass loudnorm drops the last ~3 s of a
+    stream otherwise: the 17 Dec "sound cuts in the last seconds" bug). Music comes back up after the last word."""
+    i = first_input
+    return (f"[{i}:a]aresample=44100,apad=pad_dur=4,loudnorm=I=-16:TP=-2,aresample=44100,asplit=2[v][key];"
+            f"[{i + 1}:a]apad=pad_dur=4,loudnorm=I=-15:TP=-2,aresample=44100,volume=-13dB[m0];"
+            f"[m0][key]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350,"
+            f"volume='if(gt(t,{vo_end + 0.15:.2f}),2.4,1)':eval=frame[m];"
+            f"[{i + 2}:a]apad=pad_dur=4,volume=-10dB,aformat=channel_layouts=stereo[w];"
+            f"[v]aformat=channel_layouts=stereo[vs];[vs][m][w]amix=inputs=3:normalize=0,alimiter=limit=0.85,apad=pad_dur=4,"
+            f"loudnorm=I=-14.5:TP=-2:linear=true,aresample=44100,atrim=0:{dur:.3f},afade=t=out:st={dur - 0.35:.3f}:d=0.35[a]")
+
+
 def main():
     ep = json.loads(pathlib.Path(sys.argv[1]).read_text()); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     eid = ep["id"]; eras = ep["eras"]; v2 = ep["v2"]; beats = v2["beats"]
@@ -158,11 +171,8 @@ def main():
     ev.append(("ding", segs[-1]["start"] + 0.05))
     synth_sfx(work / "sfx.wav", ev, dur)
     mp4 = out / f"{eid}_v2.mp4"
-    fc = ("[1:a]aresample=44100,loudnorm=I=-16:TP=-2,asplit=2[v][key];"
-          "[2:a]loudnorm=I=-15:TP=-2,volume=-13dB[m0];[m0][key]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[m];"
-          "[3:a]volume=-10dB,aformat=channel_layouts=stereo[w];"
-          "[v]aformat=channel_layouts=stereo[vs];[vs][m][w]amix=inputs=3:normalize=0,alimiter=limit=0.85,"
-          "loudnorm=I=-14.5:TP=-2:linear=true,aresample=44100[a]")
+    vo_end = vo_place[-1][0] + len(clips[-1]) / sr
+    fc = mix_filter(dur, vo_end, 1)
     sh("ffmpeg", "-loglevel", "error", "-y", "-i", str(work / "v.mp4"), "-i", str(work / "vo.wav"), "-i", str(work / "m.wav"), "-i", str(work / "sfx.wav"),
        "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4))
     # description

@@ -27,7 +27,8 @@ Old format (made by `tools/evolution/make.py`, retired 17 Dec 2026):
 3. **Topic.** First `[ ]` in `toon/evolution/TOPICS.md` whose object is not in LOG.csv nor in any channel title from /stats.
    Mark it `[x] <EVO id>` (id = `EVO_<YYYYMMDD of publish date>_<slot 1|2|3>_<object>`), commit + push at once
    so parallel runs do not take the same topic (`git pull --rebase` on conflict, re-check).
-4. **Era plan.** Web-search a reliable timeline of the object; choose 8–11 eras with a real, documented year for each
+4. **Era plan.** The video must run up to today: include a 2010s era and end on a 2024–2026 model (user, 17 Dec 2026).
+   Web-search a reliable timeline of the object; choose 8–11 eras with a real, documented year for each
    (first commercial/introduced year of that model or type). Write down the source URL per era (for LOG).
 5. **Photos.** Write `photo_requests/<EVO id>.json`:
    `{"id": "<EVO id>", "assets": [{"name": "y<year>", "query": "<short model or type name>", "orient": "portrait", "providers": ["commons", "openverse"], "n": 6}, …]}`

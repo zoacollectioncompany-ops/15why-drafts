@@ -29,7 +29,10 @@ Every new Casa Lumi video follows this standard. The old silent edit (`make.py`,
    previous Casa Lumi video. It breaks for one bar before the twist line and comes back fuller. Ducked under the voice.
 8. **SFX match the move:** whoosh on slides, pop on reveals, riser into the twist, impact on frame 0, ding on the end.
 9. **Ending:** the last line is a question that sends the viewer back ("Which one did you own first?").
-10. **Length:** 18–30 s. Loudness −16…−14 LUFS, true peak ≤ −1 dBTP.
+10. **Up to today (user, 17 Dec 2026):** an evolution video always ends in the present: the last era is a model from
+    2024–2026 (current year), the line before it covers the 2010s. Ask for those photos in the first photo request.
+11. **Sound to the last frame:** the music comes back up after the last word and plays to the end (no silent tail).
+12. **Length:** 18–30 s. Loudness −16…−14 LUFS, true peak ≤ −1 dBTP.
 
 ## Tools
 - Evolution: `python3 tools/evolution/make2.py <episode.json> <out>` (episode needs a `v2` block, see the docstring and

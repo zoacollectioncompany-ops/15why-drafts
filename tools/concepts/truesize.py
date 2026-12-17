@@ -290,11 +290,8 @@ def finish_v2(ep, out, tmp, eid, dur, vo, T, placed, tshape, mover, filled, tn, 
     ev += [("pop", T["fill_t0"] + j * T["step"] + 0.55) for j in range(T["n"])] + [("ding", T["T_END"])]
     make2.synth_sfx(tmp / "sfx.wav", ev, dur)
     mp4 = out / f"{eid}_v2.mp4"
-    fc = ("[1:a]aresample=44100,loudnorm=I=-16:TP=-2,asplit=2[v][key];"
-          "[2:a]loudnorm=I=-15:TP=-2,volume=-13dB[m0];[m0][key]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[m];"
-          "[3:a]volume=-10dB,aformat=channel_layouts=stereo[w];"
-          "[v]aformat=channel_layouts=stereo[vs];[vs][m][w]amix=inputs=3:normalize=0,alimiter=limit=0.85,"
-          "loudnorm=I=-14.5:TP=-2:linear=true,aresample=44100[a]")
+    vo_end = max(at[k] + len(a) / sr for k, a in vo["clips"].items())
+    fc = make2.mix_filter(dur, vo_end, 1)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "v.mp4"), "-i", str(tmp / "vo.wav"), "-i", str(tmp / "m.wav"), "-i", str(tmp / "sfx.wav"),
                     "-filter_complex", fc, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
     rows = "\n".join(f"{ep.get('names', {}).get(sh.name, sh.name)}: {sh.area / 1e6:.2f}M km²" for sh, _, _ in placed)
