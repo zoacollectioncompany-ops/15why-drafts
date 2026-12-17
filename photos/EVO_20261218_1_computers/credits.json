@@ -1,0 +1,183 @@
+{
+ "id": "EVO_20261218_1_computers",
+ "items": [
+  {
+   "slot": "y1951",
+   "file": null,
+   "query": "UNIVAC I",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/54494923080_3ca9b775fa_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1965",
+   "file": null,
+   "query": "PDP-8",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55266242642_05dc5cb8f7_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55267546500_91175fa160_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55267382119_dec5ed8115_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1975",
+   "file": null,
+   "query": "Altair 8800",
+   "errors": []
+  },
+  {
+   "slot": "y1977",
+   "file": null,
+   "query": "Apple II",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/5514/14565495055_fc7074054f_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/52657054521_7b72df86d8_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/52657528288_1008f31b27_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1981",
+   "file": null,
+   "query": "IBM 5150",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/52655810886_1835f2a905_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/52656117120_2acf3710ff_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51667337744_fc1f6c887a_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1982",
+   "file": null,
+   "query": "Commodore 64",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51983682238_9aae6a9a0f_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/1467/25402043933_866c3ea5f7_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/1700/25911021262_5155e91c20_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1984__1",
+   "file": "y1984__1.jpg",
+   "query": "Macintosh 128K",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/1920px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sailko",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Computer_macintosh_128k,_1984_(all_about_Apple_onlus).jpg",
+   "license": "CC BY 3.0"
+  },
+  {
+   "slot": "y1984__2",
+   "file": "y1984__2.jpg",
+   "query": "Macintosh 128K",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Macintosh_128K_-_Macintosh_mouse_%283655725631%29.jpg/1920px-Macintosh_128K_-_Macintosh_mouse_%283655725631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Marcin Wichary from San Francisco, U.S.A.",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Macintosh_128K_-_Macintosh_mouse_(3655725631).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1984__3",
+   "file": "y1984__3.jpg",
+   "query": "Macintosh 128K",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Macintosh_128K_-_Macintosh_mouse_underside_%283656524628%29.jpg/1920px-Macintosh_128K_-_Macintosh_mouse_underside_%283656524628%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Marcin Wichary from San Francisco, U.S.A.",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Macintosh_128K_-_Macintosh_mouse_underside_(3656524628).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1984__4",
+   "file": "y1984__4.jpg",
+   "query": "Macintosh 128K",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Macintosh_128K_-_Prototype_Macintosh_wirewrap_board_ii_%283656526396%29.jpg/1920px-Macintosh_128K_-_Prototype_Macintosh_wirewrap_board_ii_%283656526396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Marcin Wichary from San Francisco, U.S.A.",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Macintosh_128K_-_Prototype_Macintosh_wirewrap_board_ii_(3656526396).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1984__5",
+   "file": "y1984__5.jpg",
+   "query": "Macintosh 128K",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Macintosh_128K_-_Macintosh_mouse_connector_ii_%283656524920%29.jpg/1920px-Macintosh_128K_-_Macintosh_mouse_connector_ii_%283656524920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Marcin Wichary from San Francisco, U.S.A.",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Macintosh_128K_-_Macintosh_mouse_connector_ii_(3656524920).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1984",
+   "file": "y1984.jpg",
+   "query": "Macintosh 128K",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Steve_Jobs_and_Macintosh_computer%2C_January_1984%2C_by_Bernard_Gotfryd_-_edited.jpg/1920px-Steve_Jobs_and_Macintosh_computer%2C_January_1984%2C_by_Bernard_Gotfryd_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Photo: Bernard Gotfryd - Edited from tif by Cart",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1992",
+   "file": null,
+   "query": "ThinkPad 700C",
+   "errors": []
+  },
+  {
+   "slot": "y1998",
+   "file": null,
+   "query": "iMac G3",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/53010797441_14b3b16dd9_b.jpg"
+   ]
+  },
+  {
+   "slot": "y2008__1",
+   "file": "y2008__1.jpg",
+   "query": "MacBook Air",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MacBook_Air_keyboard_2.jpg/1920px-MacBook_Air_keyboard_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "TheumasNL",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_keyboard_2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2008__2",
+   "file": "y2008__2.jpg",
+   "query": "MacBook Air",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/MacBook_Air_keyboard_4.jpg/1920px-MacBook_Air_keyboard_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "TheumasNL",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_keyboard_4.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2008__3",
+   "file": "y2008__3.jpg",
+   "query": "MacBook Air",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/MacBook_Air_keyboard_3.jpg/1920px-MacBook_Air_keyboard_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "TheumasNL",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_keyboard_3.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2008__4",
+   "file": "y2008__4.jpg",
+   "query": "MacBook Air",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/MacBook_Air_%28Early_2015%29.jpg/1920px-MacBook_Air_%28Early_2015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ryan Morse",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(Early_2015).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y2008",
+   "file": "y2008.jpg",
+   "query": "MacBook Air",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/MacBook_Air_keyboard_1.jpg/1920px-MacBook_Air_keyboard_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "TheumasNL",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:MacBook_Air_keyboard_1.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
