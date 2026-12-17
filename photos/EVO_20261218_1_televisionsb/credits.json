@@ -1,0 +1,151 @@
+{
+ "id": "EVO_20261218_1_televisionsb",
+ "items": [
+  {
+   "slot": "y1930__1",
+   "file": "y1930__1.jpg",
+   "query": "Televisor",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Fracarro_30_Line_mechanical_television_at_the_Early_Television_Museum_June_2022.jpg/1920px-Fracarro_30_Line_mechanical_television_at_the_Early_Television_Museum_June_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "DogsRNice",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Fracarro_30_Line_mechanical_television_at_the_Early_Television_Museum_June_2022.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1930__2",
+   "file": "y1930__2.jpg",
+   "query": "Televisor",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mechanical_Television_with_LED_Strips.jpg/1920px-Mechanical_Television_with_LED_Strips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Peter Schmalenbach",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mechanical_Television_with_LED_Strips.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1930__3",
+   "file": "y1930__3.jpg",
+   "query": "Televisor",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Television_Set%2C_1954.tif/lossless-page1-960px-Television_Set%2C_1954.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Kathy Vreeland",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Television_Set,_1954.tif",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1930",
+   "file": "y1930.jpg",
+   "query": "Televisor",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mechanical_television_camera_at_the_Early_Television_Museum_June_2022.jpg/1920px-Mechanical_television_camera_at_the_Early_Television_Museum_June_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "DogsRNice",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mechanical_television_camera_at_the_Early_Television_Museum_June_2022.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1939",
+   "file": null,
+   "query": "RCA TRK-12 television",
+   "errors": []
+  },
+  {
+   "slot": "y1946",
+   "file": "y1946.jpg",
+   "query": "RCA 630TS",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/RCA_630TS_Television_Receiver_%281946%29%2C_MoMI.jpg/1920px-RCA_630TS_Television_Receiver_%281946%29%2C_MoMI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Marcin Wichary from San Francisco, U.S.A.",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:RCA_630TS_Television_Receiver_(1946),_MoMI.jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1954",
+   "file": null,
+   "query": "RCA CT-100 color television",
+   "errors": []
+  },
+  {
+   "slot": "y1958",
+   "file": null,
+   "query": "Philco Predicta television",
+   "errors": []
+  },
+  {
+   "slot": "y1960",
+   "file": null,
+   "query": "Sony TV8-301",
+   "errors": []
+  },
+  {
+   "slot": "y1968",
+   "file": null,
+   "query": "Trinitron television",
+   "errors": []
+  },
+  {
+   "slot": "y2001__1",
+   "file": "y2001__1.jpg",
+   "query": "Sharp Aquos",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/AQUOS_Familink_Image_Sample.jpg/1920px-AQUOS_Familink_Image_Sample.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mr.ちゅらさん",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:AQUOS_Familink_Image_Sample.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2001__2",
+   "file": "y2001__2.jpg",
+   "query": "Sharp Aquos",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/AQUOS_LC-37GD6.jpg/1920px-AQUOS_LC-37GD6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mr.ちゅらさん",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:AQUOS_LC-37GD6.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2001__3",
+   "file": "y2001__3.jpg",
+   "query": "Sharp Aquos",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/AQUOS_Familink_Remote_Controller_%28Compatible_product%29.jpg/1920px-AQUOS_Familink_Remote_Controller_%28Compatible_product%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mr.ちゅらさん",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:AQUOS_Familink_Remote_Controller_(Compatible_product).jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2001__4",
+   "file": "y2001__4.jpg",
+   "query": "Sharp Aquos",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/AQUOS_4K_TV_Tuner.jpg/1920px-AQUOS_4K_TV_Tuner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mr.ちゅらさん",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:AQUOS_4K_TV_Tuner.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2001__5",
+   "file": "y2001__5.jpg",
+   "query": "Sharp Aquos",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sharp_AQUOS_European_Union_energy_label%2C_Hillegersberg%2C_Rotterdam_%282021%29_03.jpg/1920px-Sharp_AQUOS_European_Union_energy_label%2C_Hillegersberg%2C_Rotterdam_%282021%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharp_AQUOS_European_Union_energy_label,_Hillegersberg,_Rotterdam_(2021)_03.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2001",
+   "file": "y2001.jpg",
+   "query": "Sharp Aquos",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sharp_AQUOS_LC-37GX2W.jpg/1920px-Sharp_AQUOS_LC-37GX2W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mr.ちゅらさん",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharp_AQUOS_LC-37GX2W.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2007",
+   "file": null,
+   "query": "XEL-1 OLED",
+   "errors": []
+  }
+ ]
+}
