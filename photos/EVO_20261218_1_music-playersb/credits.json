@@ -1,0 +1,161 @@
+{
+ "id": "EVO_20261218_1_music-playersb",
+ "items": [
+  {
+   "slot": "y1877",
+   "file": null,
+   "query": "Edison tin foil phonograph",
+   "errors": []
+  },
+  {
+   "slot": "y1898",
+   "file": null,
+   "query": "Edison Standard Phonograph",
+   "errors": []
+  },
+  {
+   "slot": "y1906",
+   "file": "y1906.jpg",
+   "query": "Victor gramophone horn",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/His_Master%27s_Voice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Francis Barraud",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:His_Master%27s_Voice.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1946",
+   "file": null,
+   "query": "Wurlitzer 1015 jukebox",
+   "errors": []
+  },
+  {
+   "slot": "y1954",
+   "file": null,
+   "query": "Regency TR-1",
+   "errors": [
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/54269977774_7cebd2e992_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/365/30910960614_b5e32c7bc3_b.jpg",
+    "403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/54270400360_6e5ec8f9b5_b.jpg"
+   ]
+  },
+  {
+   "slot": "y1963",
+   "file": null,
+   "query": "Philips cassette recorder EL 3300",
+   "errors": []
+  },
+  {
+   "slot": "y1979",
+   "file": null,
+   "query": "Sony Walkman TPS-L2",
+   "errors": []
+  },
+  {
+   "slot": "y1984__1",
+   "file": "y1984__1.jpg",
+   "query": "Sony Discman D-50",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sony_D50_Discman_Inside.JPG/1920px-Sony_D50_Discman_Inside.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Binarysequence",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_D50_Discman_Inside.JPG",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1984__2",
+   "file": "y1984__2.jpg",
+   "query": "Sony Discman D-50",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sony_D50_Discman_Open.JPG/1920px-Sony_D50_Discman_Open.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Binarysequence",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_D50_Discman_Open.JPG",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1984__3",
+   "file": "y1984__3.jpg",
+   "query": "Sony Discman D-50",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Sony_D50_Discman_Front.JPG/1920px-Sony_D50_Discman_Front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Binarysequence",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_D50_Discman_Front.JPG",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1984__4",
+   "file": "y1984__4.jpg",
+   "query": "Sony Discman D-50",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sony_D50_Discman_PCB.JPG/1920px-Sony_D50_Discman_PCB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Binarysequence",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_D50_Discman_PCB.JPG",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1984",
+   "file": "y1984.jpg",
+   "query": "Sony Discman D-50",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Discman_D-50.jpg/1920px-Discman_D-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Siren-Com",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Discman_D-50.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y2001",
+   "file": null,
+   "query": "iPod first generation",
+   "errors": []
+  },
+  {
+   "slot": "y2007__1",
+   "file": "y2007__1.jpg",
+   "query": "iPod classic",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/IPod_classic_80_GB_%28A1238%2C_YMV%29-9877.jpg/1920px-IPod_classic_80_GB_%28A1238%2C_YMV%29-9877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPod_classic_80_GB_(A1238,_YMV)-9877.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2007__2",
+   "file": "y2007__2.jpg",
+   "query": "iPod classic",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/IPod_classic_80_GB_%28A1238%2C_YMV%29-9876.jpg/1920px-IPod_classic_80_GB_%28A1238%2C_YMV%29-9876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPod_classic_80_GB_(A1238,_YMV)-9876.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2007__3",
+   "file": "y2007__3.jpg",
+   "query": "iPod classic",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/IPod_classic_80_GB_%28A1238%2C_YMV%29-2.jpg/1920px-IPod_classic_80_GB_%28A1238%2C_YMV%29-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPod_classic_80_GB_(A1238,_YMV)-2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2007__4",
+   "file": "y2007__4.jpg",
+   "query": "iPod classic",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/IPod_classic_80_GB_%28A1238%2C_YMV%29_-_case_opened-0014.jpg/1920px-IPod_classic_80_GB_%28A1238%2C_YMV%29_-_case_opened-0014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raimond Spekking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IPod_classic_80_GB_(A1238,_YMV)_-_case_opened-0014.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2007",
+   "file": "y2007.jpg",
+   "query": "iPod classic",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Ipod-classic-6th-gen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Evan-Amos",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ipod-classic-6th-gen.jpg",
+   "license": "Public domain"
+  }
+ ]
+}
