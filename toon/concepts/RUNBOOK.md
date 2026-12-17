@@ -19,6 +19,28 @@ viral faceless Shorts (see "Why these concepts"). Publish automatically until th
 When a concept is "not built yet", use its fallback. When the user or a later thread builds a tool, it updates this table.
 Episode id: `CON_<YYYYMMDD of publish date>_<slot 1|2|3>_<concept>-<topic>` (EVOLUTION days keep the `EVO_` id of the evolution runbook).
 
+## User feedback 17 Dec 2026 (applies to EVERY format, evolution included)
+"Videoların hepsinde aynı ses var arkada. Ve çok titriyor efektlerden dolayı. Bundan sonrakileri hem farklı şarkılarla yap
+hem de çok titremesin efektlerde. Aynı zamanda ilk 3 saniyede hala çok dikkat çekici yapmıyorsun. Ve bazı videolar için
+arkaya konuşma koyabilirsin."
+- **Music:** `tools/evolution/music.py` now has 7 styles (edm, trap, synthwave, lofi, epic, funk, chiptune) plus key and
+  chord-progression changes. All tools pick the style from the date + slot in the episode id, so consecutive videos differ.
+  Leave `music_style` out unless the topic clearly asks for a mood (e.g. `epic` for dinosaurs, `chiptune` for game consoles).
+  Never use the same style as the previous Casa Lumi video (check the last LOG rows, they record `music_style`).
+- **No shaking:** the tools no longer use zoom-blur punches or beat pulses. Do not add shakes, flashes, RGB splits or
+  `tools/hook/hook_strong.py` to Casa Lumi videos. Movement comes from clean camera cuts and smooth moves only.
+- **First 3 seconds:** every format opens on its most striking picture on frame 0 (evolution: the NEWEST model for 0.9 s,
+  then a cut to the oldest; true size: the mover filling the screen, then a cut to the wide map; speed race: the race is
+  already running in a close-up). Hook lines must be a bold claim or a direct question, ≤ 3 words per line.
+  `hook_check_pass` must still be true.
+- **Voiceover:** the **slot 2** video of each day gets an AI voiceover (`vo` in the episode: 4–8 short spoken lines,
+  `[start_s, "text"]`, first line at 0.0 s, numbers written as words, only facts that are in the video, conversational,
+  no "in this video"). Slots 1 and 3 stay music-only. Kokoro (free, local) speaks it; setup once:
+  `pip install kokoro-onnx soundfile` and the two model files from toon/pipeline/RUNBOOK.md §0 into `~/tts_models`.
+  The tool writes "Narration: AI voice." in the description. If Kokoro cannot be installed, make the video without `vo`
+  and note it in the LOG. Listen check: the report's `vo` list must show every line placed before the video ends.
+- Log `music_style` and `vo: yes/no` in the LOG note.
+
 ## Slots
 Same as the evolution runbook step 2: 12:30, 18:30, 00:30 UTC, first free slot ≥ 60 min from now, ≥ 5 h from every other
 Casa Lumi video (check `fw_yt_uploads where account=3` and `/stats`). The concept is the one of the publish date's weekday.

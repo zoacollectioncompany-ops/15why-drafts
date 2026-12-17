@@ -8,8 +8,12 @@ Episode JSON:
  "id": "EVO_20261217_1_cameras",
  "title_lines": ["150 YEARS OF", "CAMERAS", "IN SECONDS"],   # hook title, 2nd line is yellow
  "yt_title": "150 Years of Cameras in Seconds #shorts",
- "intro": "From a wooden box in 1839 to ... in seconds.",      # first line of the description
- "question": "Which one did you own first?",                   # second line of the description
+ "hook_line": "1839 to today: the camera shrank from a wooden box to a lens.",  # line 1 (CAPTION_STANDARD; old key "intro" still works)
+ "question": "Which one did you own first? Drop the year.",   # CTA on comment days
+ "share_line": "Send this to someone who still has a film camera.",  # CTA on share days (optional)
+ "cta_type": "comment|share|follow",                          # optional; default = cycle from the publish date in the id
+ "vo": [[0.0, "This is a camera today."], [0.95, "In 1839 it looked like this."]],  # optional AI voiceover (Kokoro), [start_s, text]
+ "music_style": "edm|trap|synthwave|lofi|epic|funk|chiptune",  # optional; default changes per date+slot
  "tags": ["camera history", ...],
  "eras": [ {"year": "1839", "what": "Daguerreotype camera",
             "photo": "photos/<REQ_ID>/<slot>.jpg",              # downloaded by the fetch-photos Action
@@ -17,7 +21,7 @@ Episode JSON:
 }
 Output: <out_dir>/<id>.mp4 (1080x1920, 30 fps, H.264 + AAC, -15..-14 LUFS, true peak <= -1 dBTP),
 <out_dir>/<id>_description.txt (credits from photos/<REQ_ID>/credits.json) and <out_dir>/<id>_report.json.
-Timing: first era 2.25 s under the hook title, then 1.5 s per era (beat-synced at 160 BPM), last era holds 3.75 s.
+Timing: 0-0.9 s the NEWEST era (hook), 0.9-2.25 s the first era under the hook title, then 1.5 s per era (beat-synced at 160 BPM), last era holds 3.75 s.
 """
 import json, os, subprocess, sys, pathlib, wave
 import numpy as np
@@ -72,6 +76,8 @@ def main():
         raise SystemExit("use 7-11 eras")
     starts = [0.0] + [FIRST + STEP * i for i in range(n - 1)]
     dur = starts[-1] + LAST
+    # hook v3 (17 Dec feedback): open on the NEWEST era for 0.9 s, then cut to the oldest one under the title
+    PREVIEW = 0.9
     credits = []
     for e in eras:
         c = credit_for(e["photo"]); lic = c.get("license", "")
@@ -82,35 +88,54 @@ def main():
     spec = {"duration": dur, "font": str(HERE / "fonts" / "Oswald-Bold.ttf"), "font_size": 200, "text_y": 0.47,
             "title": {"lines": [[t, [255, 214, 10, 255] if i == 1 else [255, 255, 255, 255]] for i, t in enumerate(title)],
                       "until": FIRST, "y": 0.07, "size": 135},
-            "pulses": [0.75, 1.5],
-            "eras": [{"img": str(ROOT / e["photo"]), "year": e["year"], "start": s, "crop": e.get("crop", [0, 0, 1, 1])} for e, s in zip(eras, starts)]}
+            "pulses": [],
+            "eras": [{"img": str(ROOT / eras[-1]["photo"]), "year": eras[-1]["year"], "start": 0.0, "crop": eras[-1].get("crop", [0, 0, 1, 1])}] +
+                    [{"img": str(ROOT / e["photo"]), "year": e["year"], "start": (PREVIEW if i == 0 else s), "crop": e.get("crop", [0, 0, 1, 1])}
+                     for i, (e, s) in enumerate(zip(eras, starts))]}
     tmp = out / f"{eid}_work"; tmp.mkdir(exist_ok=True)
     (tmp / "spec.json").write_text(json.dumps(spec, indent=1))
     sh(sys.executable, str(HERE / "render.py"), str(tmp / "spec.json"), str(tmp / "v.mp4"))
-    env = dict(os.environ, BPM=str(BPM), DROP=str(FIRST))
-    subprocess.run([sys.executable, str(HERE / "music.py"), str(tmp / "m_raw.wav"), str(dur), str(starts[-1])], check=True, env=env)
-    sfx(tmp / "sfx.wav", starts[1:], dur)
-    mp4 = out / f"{eid}.mp4"
-    sh("ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "v.mp4.video.mp4"), "-i", str(tmp / "m_raw.wav"), "-i", str(tmp / "sfx.wav"),
-       "-filter_complex", "[1:a]loudnorm=I=-14:TP=-1.5[m];[2:a]volume=0.6,aformat=channel_layouts=stereo[w];[m][w]amix=inputs=2:normalize=0,alimiter=limit=0.8,loudnorm=I=-14.5:TP=-2.5:linear=true,aresample=44100,volume=-0.4dB[a]",
-       "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4))
+    sys.path.insert(0, str(ROOT / "tools/concepts")); import audio
+    wav, style, spans = audio.build(tmp, dur, FIRST, starts[-1], eid, [PREVIEW] + starts[1:], ep.get("vo"), ep.get("music_style"))
+    mp4 = out / f"{eid}.mp4"; audio.mux(tmp / "v.mp4.video.mp4", wav, mp4)
     # description with full attribution
     lines = []
     for e, c in zip(eras, credits):
         lic = c.get("license", ""); url = LIC_URL.get(lic, "")
         lines.append(f"{e['year']} – {e['what']}: photo by {c.get('author', 'unknown').strip()}, {lic}{(' ' + url) if url else ''}, via {c.get('source', 'Wikimedia Commons')}: {c.get('page', '')}")
-    desc = (f"{ep['intro']}\n\n{ep.get('question', '')}\n\n"
+    # CAPTION_STANDARD v1 (ported from claude/project-thread-0faqcc): hook line, one CTA, search line, credits, 3 hashtags
+    pub = eid.split("_")[1]
+    try:
+        sys.path.insert(0, str(ROOT / "tools" / "caption")); import caption_check as cc
+    except ImportError:
+        cc = None
+    cta = ep.get("cta_type") or (cc.cta_for(f"{pub[:4]}-{pub[4:6]}-{pub[6:8]}") if cc else "share")
+    hook = ep.get("hook_line") or ep.get("intro", "")
+    cta_line = ep.get("cta_line") or {
+        "comment": ep.get("question") or "Which one did you own first? Drop the year.",
+        "share": ep.get("share_line") or "Send this to someone who still has one of these.",
+        "follow": "Follow for a new evolution every day.",
+    }[cta]
+    search = ", ".join(t for t in ep.get("tags", []) if t.lower() != "shorts")[:160]
+    tags3 = ["shorts", "evolution"] + ep.get("hashtags", [])[:1]
+    desc = (f"{hook}\n{cta_line}\n\n{search}\n\n"
             "Photo credits (cropped, resized, background blurred, color adjusted and year text added by Truetoon). "
             "Each adapted photo is shared under the same license as its original:\n" + "\n".join(lines) +
-            "\n\nMusic and sound effects: original, made for this video.\nFont: Oswald (SIL Open Font License).\n\n"
-            + " ".join("#" + t.replace(" ", "") for t in ["shorts", "history", "evolution"] + ep.get("hashtags", [])))
+            "\n\nMusic and sound effects: original, made for this video.\nFont: Oswald (SIL Open Font License).\n"
+            + ("Narration: AI voice.\n" if ep.get("vo") else "") + "\n"
+            + " ".join("#" + t.replace(" ", "") for t in tags3))
     desc = desc.replace("<", "").replace(">", "")
     (out / f"{eid}_description.txt").write_text(desc)
+    caps = {"channel": "evolution", "date": f"{pub[:4]}-{pub[4:6]}-{pub[6:8]}", "cta_type": cta, "title": ep["yt_title"],
+            "hook_line": hook, "cta_line": cta_line, "youtube_description": desc, "pinned_comment": cta_line if cta == "comment" else None}
+    (out / f"{eid}_captions.json").write_text(json.dumps(caps, indent=1, ensure_ascii=False))
+    cap_errs, cap_warns = cc.check(caps) if cc else ([], ["caption_check.py not found"])
     # checks
     ebur = subprocess.run(["ffmpeg", "-i", str(mp4), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     hook = subprocess.run([sys.executable, str(ROOT / "tools/hook/hook_check.py"), str(mp4)], capture_output=True, text=True).stdout
     rep = {"id": eid, "duration_s": dur, "eras": n, "desc_bytes": len(desc.encode()), "loudness": [l.strip() for l in ebur.strip().splitlines()[-12:] if l.strip().startswith(("I:", "Peak:"))],
-           "hook_check_pass": '"pass": true' in hook}
+           "hook_check_pass": '"pass": true' in hook, "music_style": style, "vo": spans,
+           "cta_type": cta, "caption_check_pass": not cap_errs, "caption_errors": cap_errs, "caption_warnings": cap_warns}
     (out / f"{eid}_report.json").write_text(json.dumps(rep, indent=1, ensure_ascii=False))
     print(json.dumps(rep, indent=1, ensure_ascii=False))
 
