@@ -1,0 +1,105 @@
+{
+ "id": "EVO_20261218_1_music-playersb",
+ "assets": [
+  {
+   "name": "y1877",
+   "query": "Edison tin foil phonograph",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1898",
+   "query": "Edison Standard Phonograph",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1906",
+   "query": "Victor gramophone horn",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1946",
+   "query": "Wurlitzer 1015 jukebox",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1954",
+   "query": "Regency TR-1",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1963",
+   "query": "Philips cassette recorder EL 3300",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1979",
+   "query": "Sony Walkman TPS-L2",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1984",
+   "query": "Sony Discman D-50",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2001",
+   "query": "iPod first generation",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2007",
+   "query": "iPod classic",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  }
+ ]
+}
