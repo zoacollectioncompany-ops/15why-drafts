@@ -1,0 +1,87 @@
+{
+ "id": "EVO_20261218_1_radiosc",
+ "items": [
+  {
+   "slot": "y2020",
+   "file": null,
+   "query": "Amazon Echo 4th generation",
+   "errors": []
+  },
+  {
+   "slot": "y2023__1",
+   "file": "y2023__1.jpg",
+   "query": "Sonos Era 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/The_Victory_by_Dr._Mostafa_Sadek%2C_Acrylic_on_canvas_SKU_AXLV1020RBGS_120%2A100%2A5_cm_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%D8%AF._%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D8%B5%D8%A7%D8%AF%D9%82.jpg/1920px-The_Victory_by_Dr._Mostafa_Sadek%2C_Acrylic_on_canvas_SKU_AXLV1020RBGS_120%2A100%2A5_cm_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%D8%AF._%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D8%B5%D8%A7%D8%AF%D9%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Dr Mostafa Sadek",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Victory_by_Dr._Mostafa_Sadek,_Acrylic_on_canvas_SKU_AXLV1020RBGS_120*100*5_cm_%D8%A7%D9%84%D9%86%D8%B5%D8%B1_%D8%AF._%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D8%B5%D8%A7%D8%AF%D9%82.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2023__2",
+   "file": "y2023__2.jpg",
+   "query": "Sonos Era 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Augustins_-_Saint_Jean_l%27%C3%89vang%C3%A9liste_et_saint_Augustin_par_il_Perugino_2004_1_25.jpg/1920px-Augustins_-_Saint_Jean_l%27%C3%89vang%C3%A9liste_et_saint_Augustin_par_il_Perugino_2004_1_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Didier Descouens",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Augustins_-_Saint_Jean_l%27%C3%89vang%C3%A9liste_et_saint_Augustin_par_il_Perugino_2004_1_25.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y2023__3",
+   "file": "y2023__3.jpg",
+   "query": "Sonos Era 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Interior_of_Chiesa_dei_Gesuiti_%28Venice%29_-_left_Transept_-_Santa_Maria_Assunta_by_Tintoretto.jpg/1920px-Interior_of_Chiesa_dei_Gesuiti_%28Venice%29_-_left_Transept_-_Santa_Maria_Assunta_by_Tintoretto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Didier Descouens",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Chiesa_dei_Gesuiti_(Venice)_-_left_Transept_-_Santa_Maria_Assunta_by_Tintoretto.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y2023__4",
+   "file": "y2023__4.jpg",
+   "query": "Sonos Era 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Church_of_the_Eremitani_%28Padua%29_-_Interior_-_Fresco_of_saint_Philip_and_saint_Augustin.jpg/1920px-Church_of_the_Eremitani_%28Padua%29_-_Interior_-_Fresco_of_saint_Philip_and_saint_Augustin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Didier Descouens",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Eremitani_(Padua)_-_Interior_-_Fresco_of_saint_Philip_and_saint_Augustin.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y2023",
+   "file": "y2023.jpg",
+   "query": "Sonos Era 100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Moros%2C_Zaragoza%2C_Espa%C3%B1a%2C_2013-01-07%2C_DD_11-13_HDR.JPG/1920px-Moros%2C_Zaragoza%2C_Espa%C3%B1a%2C_2013-01-07%2C_DD_11-13_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Diego Delso",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Moros,_Zaragoza,_Espa%C3%B1a,_2013-01-07,_DD_11-13_HDR.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y2024",
+   "file": null,
+   "query": "smart speaker",
+   "errors": []
+  },
+  {
+   "slot": "y2012__1",
+   "file": "y2012__1.jpg",
+   "query": "internet radio receiver",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/IStream2_beige_style.jpg/1920px-IStream2_beige_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "RobertsRadiouk",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IStream2_beige_style.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2012",
+   "file": "y2012.jpg",
+   "query": "internet radio receiver",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Internet_Radio_%286833422271%29.jpg/1920px-Internet_Radio_%286833422271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Reg Natarajan",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Internet_Radio_(6833422271).jpg",
+   "license": "CC BY 2.0"
+  }
+ ]
+}
