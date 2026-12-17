@@ -1,0 +1,83 @@
+{
+ "id": "CON_20261218_3_mapmyth-uk-madagascar",
+ "hook_lines": [
+  "THE UK IS",
+  "NOT THAT BIG"
+ ],
+ "mover": "GBR",
+ "mover_name": "THE UK",
+ "mover_to": [
+  -19,
+  60
+ ],
+ "target": "MDG",
+ "target_name": "MADAGASCAR",
+ "fill": [
+  "BGD",
+  "GRC",
+  "CUB",
+  "ISL",
+  "KOR",
+  "HUN",
+  "PRT",
+  "AUT",
+  "IRL",
+  "LKA",
+  "DNK",
+  "CHE",
+  "BEL",
+  "ISR"
+ ],
+ "names": {
+  "BGD": "BANGLADESH",
+  "GRC": "GREECE",
+  "CUB": "CUBA",
+  "ISL": "ICELAND",
+  "KOR": "SOUTH KOREA",
+  "HUN": "HUNGARY",
+  "PRT": "PORTUGAL",
+  "AUT": "AUSTRIA",
+  "IRL": "IRELAND",
+  "LKA": "SRI LANKA",
+  "DNK": "DENMARK",
+  "CHE": "SWITZERLAND",
+  "BEL": "BELGIUM",
+  "ISR": "ISRAEL"
+ },
+ "max_fill": 11,
+ "yt_title": "The UK Is Smaller Than Your Map Shows #shorts",
+ "tags": [
+  "true size",
+  "map projection",
+  "mercator",
+  "madagascar",
+  "united kingdom",
+  "geography"
+ ],
+ "hashtags": [
+  "maps",
+  "geography"
+ ],
+ "must": [],
+ "seeds": [
+  2
+ ],
+ "hook": "On most world maps Britain looks bigger than Madagascar. Watch them at true size.",
+ "cta_line": "Send this to a friend who still trusts their world map.",
+ "search": "true size of uk, mercator projection, uk vs madagascar, map projection explained",
+ "cta": "share",
+ "v2": {
+  "voice": "am_michael",
+  "speed": 1.12,
+  "music": "synth",
+  "seed": 11,
+  "lines": {
+   "hook": "The U.K. is not that big.",
+   "move": "This is the U.K. at its real size.",
+   "ratio": "Madagascar is more than twice as big as the whole U.K.",
+   "fill": "So what fits inside Madagascar?",
+   "end": "And there's still room left. Which one surprised you most?"
+  }
+ },
+ "ratio_text": "OVER 2X BIGGER"
+}

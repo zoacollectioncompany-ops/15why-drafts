@@ -388,7 +388,7 @@ def main():
     caps = [(0, T_HOOK, [(ep["hook_lines"][0], (255, 255, 255)), (ep["hook_lines"][1], YEL)])]
     if mover is not None:
         caps += [(T_HOOK, T_MOVE, [(mn, (255, 255, 255)), ("AT ITS REAL SIZE", YEL)]),
-                 (T_MOVE, T_ZOOM, [(f"{tn} IS", (255, 255, 255)), (f"{ratio:.0f}X BIGGER", YEL)])]
+                 (T_MOVE, T_ZOOM, [(f"{tn} IS", (255, 255, 255)), (ep.get("ratio_text") or f"{ratio:.0f}X BIGGER", YEL)])]
     caps += [(T_ZOOM, T_END, [("WHAT FITS", (255, 255, 255)), (f"INSIDE {tn}?", YEL)]),
              (T_END, dur + 1, [("AND THERE'S", (255, 255, 255)), ("STILL ROOM", YEL)])]
     def fill_now(t):
