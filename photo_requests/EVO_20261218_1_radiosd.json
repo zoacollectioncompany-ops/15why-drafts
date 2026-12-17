@@ -1,0 +1,6 @@
+{"id": "EVO_20261218_1_radiosd", "assets": [
+ {"name": "echo", "query": "Amazon Echo Dot", "orient": "portrait", "providers": ["commons", "openverse"], "n": 6},
+ {"name": "nest", "query": "Google Nest Audio", "orient": "portrait", "providers": ["commons", "openverse"], "n": 5},
+ {"name": "homepod", "query": "HomePod mini", "orient": "portrait", "providers": ["commons", "openverse"], "n": 5},
+ {"name": "echo4", "query": "Echo (4th generation)", "orient": "portrait", "providers": ["commons"], "n": 5}
+]}
