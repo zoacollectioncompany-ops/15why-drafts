@@ -1,0 +1,65 @@
+{
+ "id": "EVO_20261218_1_music-players",
+ "items": [
+  {
+   "slot": "y1877",
+   "file": null,
+   "query": "Edison tin foil phonograph",
+   "errors": []
+  },
+  {
+   "slot": "y1898",
+   "file": null,
+   "query": "Edison Standard Phonograph",
+   "errors": []
+  },
+  {
+   "slot": "y1906",
+   "file": null,
+   "query": "Victor gramophone horn",
+   "errors": []
+  },
+  {
+   "slot": "y1946",
+   "file": null,
+   "query": "Wurlitzer 1015 jukebox",
+   "errors": []
+  },
+  {
+   "slot": "y1954",
+   "file": null,
+   "query": "Regency TR-1",
+   "errors": []
+  },
+  {
+   "slot": "y1963",
+   "file": null,
+   "query": "Philips cassette recorder EL 3300",
+   "errors": []
+  },
+  {
+   "slot": "y1979",
+   "file": null,
+   "query": "Sony Walkman TPS-L2",
+   "errors": []
+  },
+  {
+   "slot": "y1984",
+   "file": null,
+   "query": "Sony Discman D-50",
+   "errors": []
+  },
+  {
+   "slot": "y2001",
+   "file": null,
+   "query": "iPod first generation",
+   "errors": []
+  },
+  {
+   "slot": "y2007",
+   "file": null,
+   "query": "iPod classic",
+   "errors": []
+  }
+ ]
+}
