@@ -1,0 +1,105 @@
+{
+ "id": "EVO_20261218_1_computers",
+ "assets": [
+  {
+   "name": "y1951",
+   "query": "UNIVAC I",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1965",
+   "query": "PDP-8",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1975",
+   "query": "Altair 8800",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1977",
+   "query": "Apple II",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1981",
+   "query": "IBM 5150",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1982",
+   "query": "Commodore 64",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1984",
+   "query": "Macintosh 128K",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1992",
+   "query": "ThinkPad 700C",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y1998",
+   "query": "iMac G3",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  },
+  {
+   "name": "y2008",
+   "query": "MacBook Air",
+   "orient": "portrait",
+   "providers": [
+    "commons",
+    "openverse"
+   ],
+   "n": 6
+  }
+ ]
+}

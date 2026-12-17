@@ -7,8 +7,8 @@ Skip weapons, war machines, medical/tragic subjects and anything where one brand
 
 - [x] EVO_20261217_0_phones — telephone (1876 → 2026)
 - [x] EVO_20261217_3_cameras — cameras (daguerreotype box 1839 → mirrorless)
-- [x] EVO_20261218_1_televisions — televisions (mechanical TV 1928 → OLED)
-- [ ] computers (ENIAC-era → laptop)
+- [ ] televisions (mechanical TV 1928 → OLED) — 17 Dec: 2 Commons requests gave <7 usable model photos (only RCA 630TS 1946); retry with other models or skip
+- [x] EVO_20261218_1_computers — computers (ENIAC-era → laptop)
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player)
 - [ ] radios (crystal set → cathedral radio → transistor → digital)
 - [ ] typewriters to keyboards
