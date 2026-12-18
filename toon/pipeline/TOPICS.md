@@ -26,7 +26,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 22. Mad Jack Churchill: longbow, bagpipes, WWII — ZAMANLANDI (S3 2026-12-10)
 23. The Carrington Event (1859): the sky sets telegraphs on fire
 24. Elephants on the menu: the Siege of Paris (1870)
-25. Sergeant Stubby, the dog soldier
+25. Sergeant Stubby, the dog soldier — ZAMANLANDI (S4 2026-12-19, format_lock_v1) — https://www.si.edu/object/nmah_439710 ; https://connecticuthistory.org/a-true-dog-of-war-sergeant-stubby
 26. Cher Ami, the pigeon who saved a battalion
 27. The Kentucky Meat Shower (1876)
 28. Napoleon vs the rabbits (1807) — verify, may be anecdotal
