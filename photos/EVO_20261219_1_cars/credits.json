@@ -1,0 +1,441 @@
+{
+ "id": "EVO_20261219_1_cars",
+ "items": [
+  {
+   "slot": "y1886__1",
+   "file": "y1886__1.jpg",
+   "query": "Benz Patent-Motorwagen",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/1885Benz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Supplied by Benz to William Worby Beaumont and used in his book Motor Vehicles a",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:1885Benz.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1886__2",
+   "file": "y1886__2.jpg",
+   "query": "Benz Patent-Motorwagen",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Replicas_of_Benz_Patent-Motorwagen_Model_1_Classic-Gala_2021_1X7A0062.jpg/1920px-Replicas_of_Benz_Patent-Motorwagen_Model_1_Classic-Gala_2021_1X7A0062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander Migl",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Replicas_of_Benz_Patent-Motorwagen_Model_1_Classic-Gala_2021_1X7A0062.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1886__3",
+   "file": "y1886__3.jpg",
+   "query": "Benz Patent-Motorwagen",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Benz_Patent_Motorwagen_1886_3.jpg/1920px-Benz_Patent_Motorwagen_1886_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Stas Kozlovskiy",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Benz_Patent_Motorwagen_1886_3.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1886__4",
+   "file": "y1886__4.jpg",
+   "query": "Benz Patent-Motorwagen",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Benz_Patent_Motorwagen_1886.jpg/1920px-Benz_Patent_Motorwagen_1886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Stas Kozlovskiy",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Benz_Patent_Motorwagen_1886.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1886",
+   "file": "y1886.jpg",
+   "query": "Benz Patent-Motorwagen",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "DaimlerChrysler AG",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1908__1",
+   "file": "y1908__1.jpg",
+   "query": "Ford Model T",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1924_Ford_Model_T_Flivver_IAA_2023_1X7A0610.jpg/1920px-1924_Ford_Model_T_Flivver_IAA_2023_1X7A0610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:1924_Ford_Model_T_Flivver_IAA_2023_1X7A0610.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1908__2",
+   "file": "y1908__2.jpg",
+   "query": "Ford Model T",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ford_Model_T_BW_2018-07-15_13-17-32.jpg/1920px-Ford_Model_T_BW_2018-07-15_13-17-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Berthold Werner",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Model_T_BW_2018-07-15_13-17-32.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1908__3",
+   "file": "y1908__3.jpg",
+   "query": "Ford Model T",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ford_Model_T_BW_2018-07-15_13-17-15.jpg/1920px-Ford_Model_T_BW_2018-07-15_13-17-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Berthold Werner",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Model_T_BW_2018-07-15_13-17-15.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1908__4",
+   "file": "y1908__4.jpg",
+   "query": "Ford Model T",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ford_Model_T_%281925%29_Classic-Gala_2021_1X7A0217.jpg/1920px-Ford_Model_T_%281925%29_Classic-Gala_2021_1X7A0217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander Migl",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Model_T_(1925)_Classic-Gala_2021_1X7A0217.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1908",
+   "file": "y1908.jpg",
+   "query": "Ford Model T",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/1928_Model_A_Ford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Richard Smith",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1938__1",
+   "file": "y1938__1.jpg",
+   "query": "Volkswagen Beetle",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/D%C3%BClmen%2C_Kirchspiel%2C_VW_1303_--_2017_--_2279.jpg/1920px-D%C3%BClmen%2C_Kirchspiel%2C_VW_1303_--_2017_--_2279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Dietmar Rabich",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_VW_1303_--_2017_--_2279.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1938__2",
+   "file": "y1938__2.jpg",
+   "query": "Volkswagen Beetle",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Red_Volkswagen_Beetle_side_view.jpg/1920px-Red_Volkswagen_Beetle_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Renée Kools",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Volkswagen_Beetle_side_view.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1938__3",
+   "file": "y1938__3.jpg",
+   "query": "Volkswagen Beetle",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Blue_Volkswagen_Beetle_side_view.jpg/1920px-Blue_Volkswagen_Beetle_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Renée Kools",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Volkswagen_Beetle_side_view.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1938__4",
+   "file": "y1938__4.jpg",
+   "query": "Volkswagen Beetle",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Red_Volkswagen_Beetle_three-quarter_front_view.jpg/1920px-Red_Volkswagen_Beetle_three-quarter_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Renée Kools",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Volkswagen_Beetle_three-quarter_front_view.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1938",
+   "file": "y1938.jpg",
+   "query": "Volkswagen Beetle",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/1957_Volkswagen_Beetle%2C_export_model%2C_in_front_of_Porta_Nigra_in_Trier_2023-05-01.jpg/1920px-1957_Volkswagen_Beetle%2C_export_model%2C_in_front_of_Porta_Nigra_in_Trier_2023-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Palauenc05",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:1957_Volkswagen_Beetle,_export_model,_in_front_of_Porta_Nigra_in_Trier_2023-05-01.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1955__1",
+   "file": "y1955__1.jpg",
+   "query": "Citroen DS",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Citroen_DS_Cabriolet_Classic-Days_2022_IMG_7243.jpg/1920px-Citroen_DS_Cabriolet_Classic-Days_2022_IMG_7243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander Migl",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Citroen_DS_Cabriolet_Classic-Days_2022_IMG_7243.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1955__2",
+   "file": "y1955__2.jpg",
+   "query": "Citroen DS",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Citro%C3%ABn_Kombi_Oldtimer.jpg/1920px-Citro%C3%ABn_Kombi_Oldtimer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Hydro",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Kombi_Oldtimer.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1955__3",
+   "file": "y1955__3.jpg",
+   "query": "Citroen DS",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Citroen_DS_2012-07-15_15-01-39.JPG/1920px-Citroen_DS_2012-07-15_15-01-39.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Berthold Werner",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Citroen_DS_2012-07-15_15-01-39.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1955__4",
+   "file": "y1955__4.jpg",
+   "query": "Citroen DS",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Citroen_DS_Chapron%2C_TC_24%2C_Essen_%28TCE43422%29.jpg/1920px-Citroen_DS_Chapron%2C_TC_24%2C_Essen_%28TCE43422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Matti Blume",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Citroen_DS_Chapron,_TC_24,_Essen_(TCE43422).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1955",
+   "file": "y1955.jpg",
+   "query": "Citroen DS",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Citroen_DS21_Majesty_Chapron%2C_TC_24%2C_Essen_%28TCE43423%29.jpg/1920px-Citroen_DS21_Majesty_Chapron%2C_TC_24%2C_Essen_%28TCE43423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Matti Blume",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Citroen_DS21_Majesty_Chapron,_TC_24,_Essen_(TCE43423).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1959",
+   "file": null,
+   "query": "Mini Cooper 1959",
+   "errors": []
+  },
+  {
+   "slot": "y1964__1",
+   "file": "y1964__1.jpg",
+   "query": "Ford Mustang 1964",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ford_Mustang_Kulmbach_2018_6170295.jpg/1920px-Ford_Mustang_Kulmbach_2018_6170295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ermell",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Kulmbach_2018_6170295.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1964__2",
+   "file": "y1964__2.jpg",
+   "query": "Ford Mustang 1964",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ford_Mustang_Oldtimertreffen_Ebern_2019_6200300.jpg/1920px-Ford_Mustang_Oldtimertreffen_Ebern_2019_6200300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ermell",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Oldtimertreffen_Ebern_2019_6200300.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1964__3",
+   "file": "y1964__3.jpg",
+   "query": "Ford Mustang 1964",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ford_Mustang_Sachs_Franken_Classic_2018_P5201303.jpg/1920px-Ford_Mustang_Sachs_Franken_Classic_2018_P5201303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ermell",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Sachs_Franken_Classic_2018_P5201303.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1964__4",
+   "file": "y1964__4.jpg",
+   "query": "Ford Mustang 1964",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ford_Mustang_convertible_5312550.jpg/1920px-Ford_Mustang_convertible_5312550.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ermell",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_convertible_5312550.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1964",
+   "file": "y1964.jpg",
+   "query": "Ford Mustang 1964",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Ford_Mustang_5312121.jpg/1920px-Ford_Mustang_5312121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ermell",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_5312121.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1997__1",
+   "file": "y1997__1.jpg",
+   "query": "Toyota Prius 1997",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Toyota_Prius_%28XW60%29_Plug-in_Hybrid_IMG_9905.jpg/1920px-Toyota_Prius_%28XW60%29_Plug-in_Hybrid_IMG_9905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_(XW60)_Plug-in_Hybrid_IMG_9905.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1997__2",
+   "file": "y1997__2.jpg",
+   "query": "Toyota Prius 1997",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1997-2000_Toyota_Prius_rear.jpg/1920px-1997-2000_Toyota_Prius_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "TTTNIS",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:1997-2000_Toyota_Prius_rear.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1997",
+   "file": "y1997.jpg",
+   "query": "Toyota Prius 1997",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/1997_Toyota_Prius_Sedan.jpg/1920px-1997_Toyota_Prius_Sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Coolalabright",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:1997_Toyota_Prius_Sedan.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y2012__1",
+   "file": "y2012__1.jpg",
+   "query": "Tesla Model S",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9321.jpg/1920px-Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9321.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2012__2",
+   "file": "y2012__2.jpg",
+   "query": "Tesla Model S",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg/1920px-Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2012__3",
+   "file": "y2012__3.jpg",
+   "query": "Tesla Model S",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tesla_Model_S_%282023%29_Motorworld_Munich_1X7A0025.jpg/1920px-Tesla_Model_S_%282023%29_Motorworld_Munich_1X7A0025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(2023)_Motorworld_Munich_1X7A0025.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2012__4",
+   "file": "y2012__4.jpg",
+   "query": "Tesla Model S",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2021_Tesla_Model_S_P2_Long_Range_front_right_view.jpg/1920px-2021_Tesla_Model_S_P2_Long_Range_front_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Dllu",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Tesla_Model_S_P2_Long_Range_front_right_view.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2012",
+   "file": "y2012.jpg",
+   "query": "Tesla Model S",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20180630_Tesla_Model_S_70D_2015_midnight_blue_left_front.jpg/1920px-20180630_Tesla_Model_S_70D_2015_midnight_blue_left_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Granada",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:20180630_Tesla_Model_S_70D_2015_midnight_blue_left_front.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__1",
+   "file": "y2024__1.jpg",
+   "query": "Tesla Cybertruck",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Foundation_series_Cybertruck_at_dusk_in_San_Jose_dllu.jpg/1920px-Foundation_series_Cybertruck_at_dusk_in_San_Jose_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Dllu",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Foundation_series_Cybertruck_at_dusk_in_San_Jose_dllu.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__2",
+   "file": "y2024__2.jpg",
+   "query": "Tesla Cybertruck",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2024_Tesla_Cybertruck_Foundation_Series_IMG_0642.jpg/1920px-2024_Tesla_Cybertruck_Foundation_Series_IMG_0642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series_IMG_0642.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__3",
+   "file": "y2024__3.jpg",
+   "query": "Tesla Cybertruck",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2024_Tesla_Cybertruck_Foundation_Series_IMG_0634.jpg/1920px-2024_Tesla_Cybertruck_Foundation_Series_IMG_0634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series_IMG_0634.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__4",
+   "file": "y2024__4.jpg",
+   "query": "Tesla Cybertruck",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2024_Tesla_Cybertruck_Foundation_Series_IMG_0576.jpg/1920px-2024_Tesla_Cybertruck_Foundation_Series_IMG_0576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series_IMG_0576.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024",
+   "file": "y2024.jpg",
+   "query": "Tesla Cybertruck",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2024_Tesla_Cybertruck_Foundation_Series_IMG_0634_%28cropped%29.jpg/1920px-2024_Tesla_Cybertruck_Foundation_Series_IMG_0634_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Alexander-93",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series_IMG_0634_(cropped).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025__1",
+   "file": "y2025__1.jpg",
+   "query": "2025 electric car",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Electric_car_in_Ghana.jpg/1920px-Electric_car_in_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Esthee2010",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_car_in_Ghana.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025__2",
+   "file": "y2025__2.jpg",
+   "query": "2025 electric car",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Waverley%2C_BS_8113%2C_London_to_Brighton_Veteran_Car_Run_2025_-_geograph.org.uk_-_8192082.jpg/1920px-Waverley%2C_BS_8113%2C_London_to_Brighton_Veteran_Car_Run_2025_-_geograph.org.uk_-_8192082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Peter Trimming ",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Waverley,_BS_8113,_London_to_Brighton_Veteran_Car_Run_2025_-_geograph.org.uk_-_8192082.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y2025__3",
+   "file": "y2025__3.jpg",
+   "query": "2025 electric car",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Electric_car_advocacy_in_Ghana.jpg/1920px-Electric_car_advocacy_in_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Esthee2010",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_car_advocacy_in_Ghana.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025__4",
+   "file": "y2025__4.jpg",
+   "query": "2025 electric car",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Electric_car_charge_gyumri_18.08.2025.jpg/1920px-Electric_car_charge_gyumri_18.08.2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Oldgayracist",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_car_charge_gyumri_18.08.2025.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2025",
+   "file": "y2025.jpg",
+   "query": "2025 electric car",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Electric_car_charging_points%2C_Trenwith_Car_Park%2C_St_Ives%2C_Cornwall_-_May_2025.jpg/1920px-Electric_car_charging_points%2C_Trenwith_Car_Park%2C_St_Ives%2C_Cornwall_-_May_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mutney",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Electric_car_charging_points,_Trenwith_Car_Park,_St_Ives,_Cornwall_-_May_2025.jpg",
+   "license": "CC BY 4.0"
+  }
+ ]
+}
