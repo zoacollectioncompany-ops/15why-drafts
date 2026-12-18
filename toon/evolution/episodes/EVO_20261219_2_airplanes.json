@@ -1,0 +1,137 @@
+{
+ "id": "EVO_20261219_2_airplanes",
+ "title_lines": [
+  "121 YEARS OF",
+  "PLANES",
+  "IN SECONDS"
+ ],
+ "yt_title": "121 Years of Airplanes in Seconds #shorts",
+ "hook_line": "The first flight lasted twelve seconds. Watch what came next.",
+ "question": "Which one would you board? Drop the year.",
+ "share_line": "Send this to the friend who always takes the window seat.",
+ "vo": [
+  [
+   0.0,
+   "This is a plane today."
+  ],
+  [
+   1.0,
+   "Nineteen oh three: twelve seconds in the air."
+  ],
+  [
+   6.8,
+   "Concorde flew at twice the speed of sound."
+  ],
+  [
+   9.8,
+   "The A380. Biggest airliner ever."
+  ],
+  [
+   12.0,
+   "Which one would you board?"
+  ]
+ ],
+ "tags": [
+  "airplane history",
+  "evolution of airplanes",
+  "aviation",
+  "Wright Flyer",
+  "Concorde",
+  "shorts"
+ ],
+ "hashtags": [
+  "aviation",
+  "airplanes"
+ ],
+ "eras": [
+  {
+   "year": "1903",
+   "what": "Wright Flyer (first flight, Kitty Hawk)",
+   "photo": "photos/EVO_20261219_2_airplanes/y1903.jpg",
+   "crop": [
+    0.12,
+    0.12,
+    0.92,
+    0.82
+   ]
+  },
+  {
+   "year": "1927",
+   "what": "Ryan NYP Spirit of St. Louis",
+   "photo": "photos/EVO_20261219_2_airplanes/y1927.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "year": "1936",
+   "what": "Douglas DC-3",
+   "photo": "photos/EVO_20261219_2_airplanes/y1936__2.jpg",
+   "crop": [
+    0.08,
+    0.25,
+    0.95,
+    0.92
+   ]
+  },
+  {
+   "year": "1958",
+   "what": "Boeing 707",
+   "photo": "photos/EVO_20261219_2_airplanes/y1958__1.jpg",
+   "crop": [
+    0.0,
+    0.1,
+    0.8,
+    0.82
+   ]
+  },
+  {
+   "year": "1976",
+   "what": "Concorde",
+   "photo": "photos/EVO_20261219_2_airplanes/y1976__3.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "year": "1989",
+   "what": "Boeing 747-400",
+   "photo": "photos/EVO_20261219_2_airplanes/y1970.jpg",
+   "crop": [
+    0.05,
+    0.0,
+    1.0,
+    0.9
+   ]
+  },
+  {
+   "year": "2007",
+   "what": "Airbus A380",
+   "photo": "photos/EVO_20261219_2_airplanes/y2007.jpg",
+   "crop": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  },
+  {
+   "year": "2024",
+   "what": "Airbus A321XLR",
+   "photo": "photos/EVO_20261219_2_airplanes/y2024.jpg",
+   "crop": [
+    0.05,
+    0.05,
+    0.95,
+    0.98
+   ]
+  }
+ ],
+ "music_style": "epic"
+}
