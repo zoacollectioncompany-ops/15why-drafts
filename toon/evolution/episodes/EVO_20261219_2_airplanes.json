@@ -58,12 +58,12 @@
   {
    "year": "1927",
    "what": "Ryan NYP Spirit of St. Louis",
-   "photo": "photos/EVO_20261219_2_airplanes/y1927.jpg",
+   "photo": "photos/EVO_20261219_2_airplanes/y1927__4.jpg",
    "crop": [
     0.0,
     0.0,
     1.0,
-    1.0
+    0.85
    ]
   },
   {
