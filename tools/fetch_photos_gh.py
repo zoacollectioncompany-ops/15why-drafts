@@ -20,16 +20,22 @@ def openverse(q):
 
 def commons(q):
     import time
-    for attempt in range(4):
+    for attempt in range(5):
         try:
             return _commons(q)
         except ValueError:
-            time.sleep(3 * (attempt + 1))
+            time.sleep(10 * (attempt + 1))
     return []
 
 def _commons(q):
+    import time
+    time.sleep(2)  # Commons throttles bursts from the Action runner (17-18 Dec: whole requests came back empty)
     r = requests.get("https://commons.wikimedia.org/w/api.php", params={"action": "query", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"}, headers=UA, timeout=20)
-    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    js = r.json()
+    if r.status_code != 200 or "error" in js:
+        print("  ! commons", q, r.status_code, str(js.get("error"))[:120])
+        raise ValueError("commons error / rate limit")  # commons() retries with backoff
+    pages = sorted((js.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})

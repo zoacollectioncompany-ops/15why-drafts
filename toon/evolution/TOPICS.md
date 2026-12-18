@@ -12,8 +12,8 @@ Skip weapons, war machines, medical/tragic subjects and anything where one brand
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player) — 17 Dec: 2 Commons requests gave 3 eras (Discman D-50, iPod classic, HMV painting); Commons returned 0 for most queries, maybe rate-limited; retry later
 - [x] EVO_20261218_1_radios — radios (crystal set → cathedral radio → transistor → digital)
 - [ ] typewriters to keyboards — 18 Dec: 2 Commons requests gave 6 eras (Sholes & Glidden 1874, Corona 3, Smith-Corona Sterling 1946, Selectric 1961, Model M, Apple wireless) but no 2024–26 keyboard and Magic Keyboard photos < 700 px tall
-- [x] EVO_20261219_1_bicycles — bicycles (draisine 1817 → penny-farthing → safety bicycle → e-bike)
-- [ ] cars (Benz Patent-Motorwagen 1886 → electric car)
+- [ ] bicycles (draisine 1817 → penny-farthing → safety bicycle → e-bike) — 18 Dec: 2 Commons requests gave Niépce draisienne 1818, Michaux 1865, Rover 1885, Raleigh Chopper, Orbea Orca 2020 but no penny-farthing and no 2024–26 model (Commons returned 0 for many queries)
+- [x] EVO_20261219_1_cars — cars (Benz Patent-Motorwagen 1886 → electric car)
 - [ ] airplanes (Wright Flyer 1903 → modern jet)
 - [ ] light bulbs (Edison lamp → fluorescent → LED)
 - [ ] video game consoles / controllers
