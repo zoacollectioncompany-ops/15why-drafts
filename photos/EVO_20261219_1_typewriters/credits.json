@@ -1,0 +1,187 @@
+{
+ "id": "EVO_20261219_1_typewriters",
+ "items": [
+  {
+   "slot": "y1874",
+   "file": null,
+   "query": "Sholes and Glidden typewriter",
+   "errors": []
+  },
+  {
+   "slot": "y1878",
+   "file": null,
+   "query": "Remington No. 2 typewriter",
+   "errors": []
+  },
+  {
+   "slot": "y1900",
+   "file": null,
+   "query": "Underwood No. 5",
+   "errors": []
+  },
+  {
+   "slot": "y1912",
+   "file": null,
+   "query": "Corona 3 typewriter",
+   "errors": []
+  },
+  {
+   "slot": "y1950",
+   "file": null,
+   "query": "Olivetti Lettera 22",
+   "errors": []
+  },
+  {
+   "slot": "y1961__1",
+   "file": "y1961__1.jpg",
+   "query": "IBM Selectric",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/IBM_Selectric_I_%284%29.jpg/1920px-IBM_Selectric_I_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "steve lodefink",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_Selectric_I_(4).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1961__2",
+   "file": "y1961__2.jpg",
+   "query": "IBM Selectric",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/IBM_Electronic_Selectric_Composer_%281%29.jpg/1920px-IBM_Electronic_Selectric_Composer_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tekniska museet - Ekeström, Sven",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_Electronic_Selectric_Composer_(1).jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1961__3",
+   "file": "y1961__3.jpg",
+   "query": "IBM Selectric",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/IBM_Selectric_II_greek_kbd.jpg/1920px-IBM_Selectric_II_greek_kbd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Typophile~commonswiki",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_Selectric_II_greek_kbd.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1961__4",
+   "file": "y1961__4.jpg",
+   "query": "IBM Selectric",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/IBM_Electronic_Selectric_Composer_accessories.jpg/1920px-IBM_Electronic_Selectric_Composer_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tekniska museet - Ekeström, Sven",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_Electronic_Selectric_Composer_accessories.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1961",
+   "file": "y1961.jpg",
+   "query": "IBM Selectric",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/IBM_72_im_Unterricht_%28Sp%29.JPG/1920px-IBM_72_im_Unterricht_%28Sp%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Lothar Spurzem",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:IBM_72_im_Unterricht_(Sp).JPG",
+   "license": "CC BY-SA 2.0 de"
+  },
+  {
+   "slot": "y1985",
+   "file": null,
+   "query": "IBM Model M keyboard",
+   "errors": []
+  },
+  {
+   "slot": "y2007",
+   "file": null,
+   "query": "Apple Keyboard aluminium",
+   "errors": []
+  },
+  {
+   "slot": "y2015__1",
+   "file": "y2015__1.jpg",
+   "query": "Apple Magic Keyboard",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Apple_Magic_Keyboard_with_Numeric_Keypad_Traditional_Chinese_%28Zhuyin_%26_Cangjie%29.jpg/1920px-Apple_Magic_Keyboard_with_Numeric_Keypad_Traditional_Chinese_%28Zhuyin_%26_Cangjie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Shujenchang",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_with_Numeric_Keypad_Traditional_Chinese_(Zhuyin_%26_Cangjie).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2015__2",
+   "file": "y2015__2.jpg",
+   "query": "Apple Magic Keyboard",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Apple_Magic_Keyboard_-_US_remix_transparent.png/1920px-Apple_Magic_Keyboard_-_US_remix_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "File:Apple_Magic_Keyboard_-_US.jpg by Fletcher\nDerivative work: AGreuet (talk · ",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_-_US_remix_transparent.png",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y2015__3",
+   "file": "y2015__3.jpg",
+   "query": "Apple Magic Keyboard",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mac_Studio_with_Studio_Display%2C_Magic_Keyboard%2C_and_Magic_Trackpad_in_Apple_Store.jpg/1920px-Mac_Studio_with_Studio_Display%2C_Magic_Keyboard%2C_and_Magic_Trackpad_in_Apple_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Dancingpolishcow",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mac_Studio_with_Studio_Display,_Magic_Keyboard,_and_Magic_Trackpad_in_Apple_Store.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2015__4",
+   "file": "y2015__4.jpg",
+   "query": "Apple Magic Keyboard",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mostly_useless_eject_key_on_2020_MLA22LL-A_US_Magic_Keyboard.jpg/1920px-Mostly_useless_eject_key_on_2020_MLA22LL-A_US_Magic_Keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Syced",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mostly_useless_eject_key_on_2020_MLA22LL-A_US_Magic_Keyboard.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2015",
+   "file": "y2015.jpg",
+   "query": "Apple Magic Keyboard",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Apple_Magic_Keyboard_-_US.jpg/1920px-Apple_Magic_Keyboard_-_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Fletcher",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_-_US.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y2024__1",
+   "file": "y2024__1.jpg",
+   "query": "mechanical keyboard 2024",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Windows-Tastatur_mit_E1-Tastenkappen.jpg/1920px-Windows-Tastatur_mit_E1-Tastenkappen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Typografie.info",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Windows-Tastatur_mit_E1-Tastenkappen.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__2",
+   "file": "y2024__2.jpg",
+   "query": "mechanical keyboard 2024",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Office_typing_instruction%2C_correct_hands_position.jpg/1920px-Office_typing_instruction%2C_correct_hands_position.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Queensland State Archives",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Office_typing_instruction,_correct_hands_position.jpg",
+   "license": "PDM-owner"
+  },
+  {
+   "slot": "y2024__3",
+   "file": "y2024__3.jpg",
+   "query": "mechanical keyboard 2024",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Angelus_advertisement_%28early_20th_c.%29_by_Wilcox_%26_White_Co.jpg/1920px-Angelus_advertisement_%28early_20th_c.%29_by_Wilcox_%26_White_Co.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "The Wilcox &amp; White Co., Meriden, CT",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Angelus_advertisement_(early_20th_c.)_by_Wilcox_%26_White_Co.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y2024",
+   "file": "y2024.jpg",
+   "query": "mechanical keyboard 2024",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mechanical_keyboard_caps_at_Comic_Fiesta_2024.jpg/1920px-Mechanical_keyboard_caps_at_Comic_Fiesta_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "PeaceSeekers",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Mechanical_keyboard_caps_at_Comic_Fiesta_2024.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
