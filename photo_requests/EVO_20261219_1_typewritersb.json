@@ -1,0 +1,77 @@
+{
+ "id": "EVO_20261219_1_typewritersb",
+ "assets": [
+  {
+   "name": "y1874",
+   "query": "Sholes Glidden",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1878",
+   "query": "Remington typewriter",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1900",
+   "query": "Underwood typewriter",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1912",
+   "query": "Corona typewriter",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1950",
+   "query": "Olivetti Lettera",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1985",
+   "query": "Model M keyboard",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2007",
+   "query": "Apple Keyboard",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2024",
+   "query": "Logitech keyboard",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  }
+ ]
+}
