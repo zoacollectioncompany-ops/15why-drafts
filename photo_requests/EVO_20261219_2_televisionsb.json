@@ -1,0 +1,68 @@
+{
+ "id": "EVO_20261219_2_televisionsb",
+ "assets": [
+  {
+   "name": "y1954",
+   "query": "RCA color television CT-100",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1968",
+   "query": "Sony Trinitron",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1977",
+   "query": "Sony Trinitron 1977",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2024",
+   "query": "LG OLED evo",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2024b",
+   "query": "OLED TV 2024",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2025",
+   "query": "television CES 2025",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2025b",
+   "query": "Samsung Neo QLED",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  }
+ ]
+}
