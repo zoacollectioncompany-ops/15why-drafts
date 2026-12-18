@@ -1,0 +1,108 @@
+{
+ "id": "EVO_20261219_2_televisionsb",
+ "items": [
+  {
+   "slot": "y1954",
+   "file": null,
+   "query": "RCA color television CT-100",
+   "errors": []
+  },
+  {
+   "slot": "y1968__1",
+   "file": "y1968__1.jpg",
+   "query": "Sony Trinitron",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sony_portable_90s_TV_rear_info_with_BEAB_Approved_%28i%29.jpg/1920px-Sony_portable_90s_TV_rear_info_with_BEAB_Approved_%28i%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Multicherry",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_portable_90s_TV_rear_info_with_BEAB_Approved_(i).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1968__2",
+   "file": "y1968__2.jpg",
+   "query": "Sony Trinitron",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sony_FD_Trinitron_KV-20FV300.jpg/1920px-Sony_FD_Trinitron_KV-20FV300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "DrNegative",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_FD_Trinitron_KV-20FV300.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1968",
+   "file": "y1968.jpg",
+   "query": "Sony Trinitron",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sony_Trinitron_KV-27FS100.jpg/1920px-Sony_Trinitron_KV-27FS100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Roboat06",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Sony_Trinitron_KV-27FS100.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1977",
+   "file": null,
+   "query": "Sony Trinitron 1977",
+   "errors": [
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Televisore_CR",
+    "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/5/58/Televisore_CR"
+   ]
+  },
+  {
+   "slot": "y2024",
+   "file": null,
+   "query": "LG OLED evo",
+   "errors": []
+  },
+  {
+   "slot": "y2024b",
+   "file": null,
+   "query": "OLED TV 2024",
+   "errors": []
+  },
+  {
+   "slot": "y2025__1",
+   "file": "y2025__1.jpg",
+   "query": "television CES 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Squid_Game_player_cosplay%2C_Shibuya_Halloween_2021_%28October_31%29.jpg/1920px-Squid_Game_player_cosplay%2C_Shibuya_Halloween_2021_%28October_31%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Dick Thomas Johnson",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Squid_Game_player_cosplay,_Shibuya_Halloween_2021_(October_31).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y2025__2",
+   "file": "y2025__2.jpg",
+   "query": "television CES 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Squid_game_logo_latvia.png/1920px-Squid_game_logo_latvia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "CDeleted",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Squid_game_logo_latvia.png",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2025__3",
+   "file": "y2025__3.jpg",
+   "query": "television CES 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Supanova_2022_Squid_Game.jpg/1920px-Supanova_2022_Squid_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Paul Carmona",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Supanova_2022_Squid_Game.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2025",
+   "file": "y2025.jpg",
+   "query": "television CES 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/In_a_Squid_Game_costume_on_Halloween_night_2021_in_Waikiki%2C_Hawaii.jpg/1920px-In_a_Squid_Game_costume_on_Halloween_night_2021_in_Waikiki%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Flip Flops Hawaii",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:In_a_Squid_Game_costume_on_Halloween_night_2021_in_Waikiki,_Hawaii.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y2025b",
+   "file": null,
+   "query": "Samsung Neo QLED",
+   "errors": []
+  }
+ ]
+}
