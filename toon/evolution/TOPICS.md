@@ -11,7 +11,7 @@ Skip weapons, war machines, medical/tragic subjects and anything where one brand
 - [ ] computers (ENIAC-era → laptop) — 17 Dec: 2 Commons requests gave 5 usable eras (UNIVAC I, PDP-8, Altair, IBM 5150, Mac 128K); need Apple II / C64 / iMac G3 / ThinkPad photos
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player) — 17 Dec: 2 Commons requests gave 3 eras (Discman D-50, iPod classic, HMV painting); Commons returned 0 for most queries, maybe rate-limited; retry later
 - [x] EVO_20261218_1_radios — radios (crystal set → cathedral radio → transistor → digital)
-- [ ] typewriters to keyboards
+- [x] EVO_20261219_1_typewriters — typewriters to keyboards
 - [ ] bicycles (draisine 1817 → penny-farthing → safety bicycle → e-bike)
 - [ ] cars (Benz Patent-Motorwagen 1886 → electric car)
 - [ ] airplanes (Wright Flyer 1903 → modern jet)

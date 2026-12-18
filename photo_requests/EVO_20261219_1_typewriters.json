@@ -1,0 +1,95 @@
+{
+ "id": "EVO_20261219_1_typewriters",
+ "assets": [
+  {
+   "name": "y1874",
+   "query": "Sholes and Glidden typewriter",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1878",
+   "query": "Remington No. 2 typewriter",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1900",
+   "query": "Underwood No. 5",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1912",
+   "query": "Corona 3 typewriter",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1950",
+   "query": "Olivetti Lettera 22",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1961",
+   "query": "IBM Selectric",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1985",
+   "query": "IBM Model M keyboard",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2007",
+   "query": "Apple Keyboard aluminium",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2015",
+   "query": "Apple Magic Keyboard",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2024",
+   "query": "mechanical keyboard 2024",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  }
+ ]
+}
