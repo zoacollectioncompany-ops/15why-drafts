@@ -1,0 +1,104 @@
+{
+ "id": "EVO_20261219_2_televisions",
+ "assets": [
+  {
+   "name": "y1928",
+   "query": "Baird Televisor",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1939",
+   "query": "RCA TRK-12",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1946",
+   "query": "RCA 630TS",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1954",
+   "query": "RCA CT-100",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1959",
+   "query": "Philco Predicta",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1960",
+   "query": "Sony TV8-301",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1970",
+   "query": "Panasonic television 1970",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y1997",
+   "query": "plasma television",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2007",
+   "query": "Sony Bravia",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2013",
+   "query": "LG OLED TV",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  },
+  {
+   "name": "y2024",
+   "query": "Samsung The Frame",
+   "orient": "portrait",
+   "providers": [
+    "commons"
+   ],
+   "n": 5
+  }
+ ]
+}

@@ -7,7 +7,7 @@ Skip weapons, war machines, medical/tragic subjects and anything where one brand
 
 - [x] EVO_20261217_0_phones — telephone (1876 → 2026)
 - [x] EVO_20261217_3_cameras — cameras (daguerreotype box 1839 → mirrorless)
-- [ ] televisions (mechanical TV 1928 → OLED) — 17 Dec: 2 Commons requests gave <7 usable model photos (only RCA 630TS 1946); retry with other models or skip
+- [x] EVO_20261219_2_televisions — televisions (mechanical TV 1928 → OLED) — retry 18 Dec after the Commons fetch fix
 - [ ] computers (ENIAC-era → laptop) — 17 Dec: 2 Commons requests gave 5 usable eras (UNIVAC I, PDP-8, Altair, IBM 5150, Mac 128K); need Apple II / C64 / iMac G3 / ThinkPad photos
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player) — 17 Dec: 2 Commons requests gave 3 eras (Discman D-50, iPod classic, HMV painting); Commons returned 0 for most queries, maybe rate-limited; retry later
 - [x] EVO_20261218_1_radios — radios (crystal set → cathedral radio → transistor → digital)
