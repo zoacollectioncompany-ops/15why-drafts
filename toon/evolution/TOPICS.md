@@ -7,14 +7,14 @@ Skip weapons, war machines, medical/tragic subjects and anything where one brand
 
 - [x] EVO_20261217_0_phones — telephone (1876 → 2026)
 - [x] EVO_20261217_3_cameras — cameras (daguerreotype box 1839 → mirrorless)
-- [x] EVO_20261219_2_televisions — televisions (mechanical TV 1928 → OLED) — retry 18 Dec after the Commons fetch fix
+- [ ] televisions (mechanical TV 1928 → OLED) — 18 Dec retry: good photos for Baird televisor, RCA TRK-12 1939, RCA 630TS 1946, Philco Predicta 1958-59, Sony TV8-301, Pioneer plasma, Sony Bravia 2008, LG OLED 2012/2014 (photos/EVO_20261219_2_televisions*), but no 2024–26 TV on Commons; add a current model photo, then reuse
 - [ ] computers (ENIAC-era → laptop) — 17 Dec: 2 Commons requests gave 5 usable eras (UNIVAC I, PDP-8, Altair, IBM 5150, Mac 128K); need Apple II / C64 / iMac G3 / ThinkPad photos
 - [ ] music players (phonograph 1877 → gramophone → jukebox → cassette Walkman → CD player → MP3 player) — 17 Dec: 2 Commons requests gave 3 eras (Discman D-50, iPod classic, HMV painting); Commons returned 0 for most queries, maybe rate-limited; retry later
 - [x] EVO_20261218_1_radios — radios (crystal set → cathedral radio → transistor → digital)
 - [ ] typewriters to keyboards — 18 Dec: 2 Commons requests gave 6 eras (Sholes & Glidden 1874, Corona 3, Smith-Corona Sterling 1946, Selectric 1961, Model M, Apple wireless) but no 2024–26 keyboard and Magic Keyboard photos < 700 px tall
 - [ ] bicycles (draisine 1817 → penny-farthing → safety bicycle → e-bike) — 18 Dec: 2 Commons requests gave Niépce draisienne 1818, Michaux 1865, Rover 1885, Raleigh Chopper, Orbea Orca 2020 but no penny-farthing and no 2024–26 model (Commons returned 0 for many queries)
 - [x] EVO_20261219_1_cars — cars (Benz Patent-Motorwagen 1886 → electric car)
-- [ ] airplanes (Wright Flyer 1903 → modern jet)
+- [x] EVO_20261219_2_airplanes — airplanes (Wright Flyer 1903 → modern jet)
 - [ ] light bulbs (Edison lamp → fluorescent → LED)
 - [ ] video game consoles / controllers
 - [ ] headphones
