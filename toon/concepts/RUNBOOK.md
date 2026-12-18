@@ -4,17 +4,13 @@ User decision (ZOA Agency, 17 Dec 2026, card "3 slot da günün konsepti"): ever
 concept**, and all 3 daily slots of that day use that day's concept (3 different topics). Based on the 17 Dec research of
 viral faceless Shorts (see "Why these concepts"). Publish automatically until the user says stop. Never repeat a topic.
 
-**17 Dec 2026: every video uses the v2 edit (`toon/STANDARD_v2.md`): narrator from 0.00 s, claim hook, varied motion,
-rotating music. TRUE SIZE / MAP MYTH episodes need a `v2` block (below); their files are `<id>_v2.mp4` / `<id>_v2_description.txt`.
-SPEED RACE has no v2 yet, so Wednesdays use TRUE SIZE until it does.**
-
 ## Concept of the day (by the UTC date of `publish_at`)
 
 | Day | Concept | Tool | Status |
 |---|---|---|---|
 | Mon | EVOLUTION of an object ("150 Years of Cameras in Seconds") | `toon/evolution/RUNBOOK.md` | ready |
 | Tue | TRUE SIZE — what fits inside a big country/continent ("What Fits Inside Africa?") | `tools/concepts/truesize.py`, steps below | ready |
-| Wed | SPEED RACE — 100 m race at real top speeds, real-time clock ("Usain Bolt vs Cheetah vs Sloth") | `tools/concepts/speedrace.py`, steps below | no v2 yet → fallback: TRUE SIZE |
+| Wed | SPEED RACE — 100 m race at real top speeds, real-time clock ("Usain Bolt vs Cheetah vs Sloth") | `tools/concepts/speedrace.py`, steps below | ready |
 | Thu | SIZE TO SCALE — smallest → biggest line-up ("wait for the last one") | not built yet | fallback: TRUE SIZE |
 | Fri | MAP MYTH — a country slides to its real size next to another (Greenland vs Africa, Alaska vs USA, UK vs …) | `truesize.py` with `mover` | ready |
 | Sat | EVOLUTION | `toon/evolution/RUNBOOK.md` | ready |
@@ -22,6 +18,28 @@ SPEED RACE has no v2 yet, so Wednesdays use TRUE SIZE until it does.**
 
 When a concept is "not built yet", use its fallback. When the user or a later thread builds a tool, it updates this table.
 Episode id: `CON_<YYYYMMDD of publish date>_<slot 1|2|3>_<concept>-<topic>` (EVOLUTION days keep the `EVO_` id of the evolution runbook).
+
+## User feedback 17 Dec 2026 (applies to EVERY format, evolution included)
+"Videoların hepsinde aynı ses var arkada. Ve çok titriyor efektlerden dolayı. Bundan sonrakileri hem farklı şarkılarla yap
+hem de çok titremesin efektlerde. Aynı zamanda ilk 3 saniyede hala çok dikkat çekici yapmıyorsun. Ve bazı videolar için
+arkaya konuşma koyabilirsin."
+- **Music:** `tools/evolution/music.py` now has 7 styles (edm, trap, synthwave, lofi, epic, funk, chiptune) plus key and
+  chord-progression changes. All tools pick the style from the date + slot in the episode id, so consecutive videos differ.
+  Leave `music_style` out unless the topic clearly asks for a mood (e.g. `epic` for dinosaurs, `chiptune` for game consoles).
+  Never use the same style as the previous Casa Lumi video (check the last LOG rows, they record `music_style`).
+- **No shaking:** the tools no longer use zoom-blur punches or beat pulses. Do not add shakes, flashes, RGB splits or
+  `tools/hook/hook_strong.py` to Casa Lumi videos. Movement comes from clean camera cuts and smooth moves only.
+- **First 3 seconds:** every format opens on its most striking picture on frame 0 (evolution: the NEWEST model for 0.9 s,
+  then a cut to the oldest; true size: the mover filling the screen, then a cut to the wide map; speed race: the race is
+  already running in a close-up). Hook lines must be a bold claim or a direct question, ≤ 3 words per line.
+  `hook_check_pass` must still be true.
+- **Voiceover:** the **slot 2** video of each day gets an AI voiceover (`vo` in the episode: 4–8 short spoken lines,
+  `[start_s, "text"]`, first line at 0.0 s, numbers written as words, only facts that are in the video, conversational,
+  no "in this video"). Slots 1 and 3 stay music-only. Kokoro (free, local) speaks it; setup once:
+  `pip install kokoro-onnx soundfile` and the two model files from toon/pipeline/RUNBOOK.md §0 into `~/tts_models`.
+  The tool writes "Narration: AI voice." in the description. If Kokoro cannot be installed, make the video without `vo`
+  and note it in the LOG. Listen check: the report's `vo` list must show every line placed before the video ends.
+- Log `music_style` and `vo: yes/no` in the LOG note.
 
 ## Slots
 Same as the evolution runbook step 2: 12:30, 18:30, 00:30 UTC, first free slot ≥ 60 min from now, ≥ 5 h from every other
@@ -38,7 +56,7 @@ Casa Lumi video (check `fw_yt_uploads where account=3` and `/stats`). The concep
    `target_name`, `fill` (8–14 candidates, biggest first; famous countries the audience knows), optional `hints`
    {code: [lat, lon, spin]} for the 2–3 biggest, `must` (codes that have to fit), `seeds` [1,2,3,4], `max_fill` ≤ 11.
    MYTH days add `mover` (code), `mover_name`, `mover_to` [lat, lon] next to the target at its latitude.
-   `hook_lines` 2 short lines (2nd yellow; e.g. "YOUR MAP" / "LIED TO YOU", "RUSSIA IS" / "NOT THAT BIG"), matching the spoken hook,
+   `hook_lines` 2 short lines (2nd yellow; e.g. "YOUR MAP" / "LIED TO YOU", "RUSSIA IS" / "NOT THAT BIG"),
    `yt_title` ≤ 60 chars no question mark ("What Really Fits Inside Russia #shorts"), and caption lines:
    `hook` (≤ 90 chars, does not repeat the title or give the answer), `cta_line` (one CTA of the day's type from
    `python3 tools/caption/caption_check.py --cta-for <publish date>` if that file exists, else share), `search`
@@ -46,8 +64,7 @@ Casa Lumi video (check `fw_yt_uploads where account=3` and `/stats`). The concep
 5. Stills first: `ONLY=0.5,4,9,14,20 python3 tools/concepts/truesize.py <episode> /tmp/con` and LOOK at them: shapes
    inside the target (little spill), labels readable, no label on top of another, title not covering the map's key part.
    If a seed gives a poor fill, set `seeds` to the best one so the final render matches the stills.
-6. Render: same command without ONLY (Kokoro set up first, see `toon/STANDARD_v2.md`). Use `<id>_v2.mp4` and
-   `<id>_v2_description.txt`. Report must show `hook_check_pass: true`, I between −16 and −14 LUFS, true peak
+6. Render: same command without ONLY. Report must show `hook_check_pass: true`, I between −16 and −14 LUFS, true peak
    ≤ −1 dBTP, `filled_pct` ≥ 50. Extract 4 frames from the mp4 and look at them. Max 2 fix rounds.
 7. Publish exactly as evolution runbook step 9 (copy to `toon/videos/<id>.mp4` on main, `/health`, `/whoami`,
    `/upload` with account `kids`, category_id `27`, language `en`, made_for_kids false, contains_synthetic_media false,

@@ -1,0 +1,114 @@
+{
+ "id": "EVO_20261219_1_cars",
+ "title_lines": [
+  "138 YEARS OF",
+  "CARS",
+  "IN SECONDS"
+ ],
+ "yt_title": "138 Years of Cars in Seconds #shorts",
+ "hook_line": "From a three-wheeled carriage to a steel pickup that looks like a video game.",
+ "question": "Which one would you drive? Drop the year.",
+ "share_line": "Send this to someone who still dreams of a classic car.",
+ "tags": [
+  "car history",
+  "evolution of cars",
+  "classic cars",
+  "vintage cars",
+  "electric car",
+  "shorts"
+ ],
+ "hashtags": [
+  "cars",
+  "classiccars"
+ ],
+ "eras": [
+  {
+   "year": "1886",
+   "what": "Benz Patent-Motorwagen",
+   "photo": "photos/EVO_20261219_1_cars/y1886.jpg",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "year": "1925",
+   "what": "Ford Model T",
+   "photo": "photos/EVO_20261219_1_cars/y1908__4.jpg",
+   "crop": [
+    0.18,
+    0.0,
+    1.0,
+    0.95
+   ]
+  },
+  {
+   "year": "1928",
+   "what": "Ford Model A",
+   "photo": "photos/EVO_20261219_1_cars/y1908.jpg",
+   "crop": [
+    0.0,
+    0.22,
+    1.0,
+    0.97
+   ]
+  },
+  {
+   "year": "1955",
+   "what": "Citroën DS",
+   "photo": "photos/EVO_20261219_1_cars/y1955__3.jpg",
+   "crop": [
+    0.0,
+    0.35,
+    0.42,
+    0.98
+   ]
+  },
+  {
+   "year": "1964",
+   "what": "Ford Mustang",
+   "photo": "photos/EVO_20261219_1_cars/y1964.jpg",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.85
+   ]
+  },
+  {
+   "year": "1997",
+   "what": "Toyota Prius",
+   "photo": "photos/EVO_20261219_1_cars/y1997.jpg",
+   "crop": [
+    0.12,
+    0.1,
+    0.92,
+    0.95
+   ]
+  },
+  {
+   "year": "2015",
+   "what": "Tesla Model S",
+   "photo": "photos/EVO_20261219_1_cars/y2012.jpg",
+   "crop": [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ]
+  },
+  {
+   "year": "2024",
+   "what": "Tesla Cybertruck",
+   "photo": "photos/EVO_20261219_1_cars/y2024__2.jpg",
+   "crop": [
+    0.0,
+    0.15,
+    1.0,
+    0.95
+   ]
+  }
+ ]
+}

@@ -67,17 +67,14 @@ for fi in range(F):
     t=fi/FPS
     k=max(i for i,e in enumerate(eras) if e["start"]<=t+1e-9); e=eras[k]; im=imgs[k]
     d=e["end"]-e["start"]; u=(t-e["start"])/d
-    z=1.0+0.07*u  # slow push-in
+    z=1.0+0.05*u  # slow push-in
     out_in=e["end"]-t; since=t-e["start"]
-    if k+1<len(eras) and out_in<TR:   # punch in + blur on the way out
-        s=1-out_in/TR; frame=zblur(im,z*(1+0.35*s*s),0.10*s)
-    elif since<TR:             # land from zoomed-in blur
-        s=1-since/TR; frame=zblur(im,z*(1+0.25*s*s),0.08*s)
+    # 17 Dec user feedback ("çok titriyor"): no zoom-blur punches any more. Clean cut on the beat, then a short,
+    # gentle settle (4 % -> 0) so the new era lands softly; the slow push-in keeps it alive.
+    if since<0.3 and k>0:
+        s_=1-since/0.3; frame=zoomed(im,z*(1+0.04*s_*s_))
     else:
-        pz=1.0
-        for pt in PULSES:
-            if 0<=t-pt<0.25: pz=1+0.10*(1-(t-pt)/0.25)**2
-        frame=zoomed(im,z*pz)
+        frame=zoomed(im,z)
     frame=frame.convert("RGBA")
     if TITLE and t<TITLE["until"]:
         ts=1.0 if t>0.2 else 0.85+0.15*(t/0.2)+0.06*np.sin(np.pi*t/0.2)

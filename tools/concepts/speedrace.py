@@ -6,7 +6,8 @@
 Episode JSON:
 {
  "id": "CON_20261223_1_speedrace-animals",
- "hook_lines": ["100 M RACE", "WHO WINS?"],             # 2nd line yellow
+ "hook_lines": ["100 M RACE", "WHO WINS?"],             # 2nd line yellow; shown 0-2.6 s while the race already runs
+ "vo": [[0.0, "Cheetah, horse, Usain Bolt and a sloth."], ...],   # optional AI voiceover lines [start_s, text]
  "distance_m": 100,
  "racers": [ {"name": "CHEETAH", "emoji": "🐆", "kmh": 104, "source": "<url>"}, ... ],   # 5-8 racers, real top speeds
  "max_race_s": 11,                                      # clock stops here; slower racers show the metres they made
@@ -87,31 +88,24 @@ def frame(i):
             text(d, (x1 - 10, y - S["lane_h"] / 2 + 26), lab, 38, fill=YEL if rank == 1 else (255, 255, 255), anchor="rm")
         elif t >= S["t_end"]:
             text(d, (x1 - 10, y - S["lane_h"] / 2 + 26), f"ONLY {dist:.1f} M", 36, fill=(255, 140, 140), anchor="rm")
+    # camera (hook v3): starts close on the start line, follows the leader, pulls back when the winner finishes
+    z, fx, fy = S["cam"](t)
+    if z > 1.001:
+        cw, ch = W / z, H / z; cx0 = min(max(fx - cw / 2, 0), W - cw); cy0 = min(max(fy - ch / 2, 0), H - ch)
+        im = im.crop((int(cx0), int(cy0), int(cx0 + cw), int(cy0 + ch))).resize((W, H), Image.BICUBIC); d = ImageDraw.Draw(im)
     # clock
     if t >= go - 0.01:
         text(d, (W / 2, 1800), f"{rt:05.2f} s", 96, fill=(255, 255, 255))
     # captions
-    if t < go:
-        cd = 3 - int(t / (go / 3)) if t > 0.05 else 3
-        a = S["hook"]
-        text(d, (W / 2, 190), a[0], fit(a[0], 120, 980)); text(d, (W / 2, 320), a[1], fit(a[1], 120, 980), fill=YEL)
-        loc = t % (go / 3) / (go / 3); sz = 230 * (1.3 - 0.3 * ease_out(loc * 3))
-        text(d, (W / 2, 1790), str(cd), sz, fill=YEL)
+    if t < S["t_end"] and t < 2.6:
+        a = S["hook"]; pop = 1 + 0.25 * (1 - ease_out(t / 0.3))
+        text(d, (W / 2, 190), a[0], fit(a[0], 120, 980) * pop); text(d, (W / 2, 320), a[1], fit(a[1], 120, 980) * pop, fill=YEL)
     elif t < S["t_end"]:
-        lead = min(range(n), key=lambda k: rs[k]["finish"])
         msg = S["mid"]
         text(d, (W / 2, 250), msg, fit(msg, 110, 980), fill=YEL)
-        if t - go < 0.6:
-            text(d, (W / 2, 1100), "GO!", 300 * (1.4 - 0.4 * ease_out((t - go) / 0.3)), fill=YEL)
     else:
         e = S["end"]
         text(d, (W / 2, 190), e[0], fit(e[0], 110, 980)); text(d, (W / 2, 315), e[1], fit(e[1], 110, 980), fill=YEL)
-    z = 1.0
-    for b in S["punch"]:
-        if 0 <= t - b < 0.3:
-            z = max(z, 1 + 0.06 * (1 - (t - b) / 0.3))
-    if z > 1.001:
-        cw, ch = int(W / z), int(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.BILINEAR)
     return im.tobytes()
 
 
@@ -123,7 +117,7 @@ def main():
     max_race = ep.get("max_race_s", 11)
     for r in rs:
         r["ms"] = r["kmh"] / 3.6; r["finish"] = dist / r["ms"]
-    go = 2.25
+    go = 0.0  # hook v3: the race is already running on frame 0 (17 Dec feedback)
     last_fin = max([r["finish"] for r in rs if r["finish"] <= max_race] or [max_race])
     race_len = min(max_race, max(last_fin, 0)) + 0.4
     t_end = go + race_len; dur = t_end + 3.0
@@ -147,14 +141,23 @@ def main():
         xx = x0 + (x1 - x0) * m / dist; d.line([(xx, top), (xx, bot)], fill=(255, 255, 255, 60), width=1)
     icons = [icon(r["emoji"], min(130, lane_h * 0.62)) for r in rs]
     fins = sorted(r["finish"] for r in rs if r["finish"] <= max_race)
-    punch = [0, 0.75, 1.5, go] + [go + f for f in fins]
-    t = go + 0.75
-    while t < go + (fins[0] if fins else race_len):
-        punch.append(t); t += 0.75
-    punch += [t_end]
+    punch = [go + f for f in fins] + [t_end]
+    lead = max(rs, key=lambda r: r["ms"]); f1 = fins[0] if fins else race_len
+    ymid = (top + bot) / 2
+    def cam(t):  # clean camera cuts (no shake): start close-up, wide start, follow the leader, finish-line close-up, full view
+        lx = x0 + (x1 - x0) * min(1, lead["ms"] * max(0, t - go) / dist) - 60
+        if t < 0.6:
+            return (2.0, 0, top + lane_h * 1.5)
+        if t < 1.5:
+            return (1.35, 0, ymid)
+        if t < min(2.5, go + f1 - 0.9):
+            return (1.6, lx, ymid)
+        if t < go + f1 + 0.35:
+            return (1.8, x1 - 200, ymid - lane_h)
+        return (1.0, W / 2, H / 2)
     state = dict(bg=bg, racers=rs, x0=x0, x1=x1, go=go, max_race=race_len - 0.4 if last_fin >= max_race else max_race, dist=dist,
                  lane_y=lane_y, lane_h=lane_h, icons=icons, t_end=t_end, hook=ep["hook_lines"], mid=ep.get("mid_line", f"{dist} M AT TOP SPEED"),
-                 end=ep.get("end_lines", ["THE SLOWEST ONE", "IS STILL RUNNING"]), punch=punch)
+                 end=ep.get("end_lines", ["THE SLOWEST ONE", "IS STILL RUNNING"]), punch=punch, cam=cam)
     state["max_race"] = min(max_race, race_len - 0.4)
     tmp = out / f"{eid}_work"; tmp.mkdir(exist_ok=True)
     only = os.environ.get("ONLY")
@@ -170,25 +173,21 @@ def main():
         for b in pool.imap(frame, range(int(dur * FPS)), chunksize=8):
             ff.stdin.write(b)
     ff.stdin.close(); ff.wait()
-    env = dict(os.environ, BPM="160", DROP=str(go))
-    subprocess.run([sys.executable, str(ROOT / "tools/evolution/music.py"), str(tmp / "m.wav"), str(dur), str(t_end)], check=True, env=env)
-    sys.path.insert(0, str(ROOT / "tools/evolution")); import make as evo
-    evo.sfx(tmp / "sfx.wav", [go] + [go + f for f in fins] + [t_end], dur)
-    mp4 = out / f"{eid}.mp4"
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp / "v.mp4"), "-i", str(tmp / "m.wav"), "-i", str(tmp / "sfx.wav"),
-                    "-filter_complex", "[1:a]loudnorm=I=-14:TP=-1.5[m];[2:a]volume=0.6,aformat=channel_layouts=stereo[w];[m][w]amix=inputs=2:normalize=0,alimiter=limit=0.8,loudnorm=I=-14.5:TP=-2.5:linear=true,aresample=44100[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4)], check=True)
+    sys.path.insert(0, str(HERE)); import audio
+    wav, style, spans = audio.build(tmp, dur, 0.0, t_end, eid, [0.05] + [go + f for f in fins] + [t_end], ep.get("vo"), ep.get("music_style"))
+    mp4 = out / f"{eid}.mp4"; audio.mux(tmp / "v.mp4", wav, mp4)
     rows = "\n".join(f"{r['name'].title()}: {r['kmh']} km/h ({r['source']})" for r in sorted(rs, key=lambda r: -r["kmh"]))
     desc = (f"{ep['hook']}\n{ep['cta_line']}\n\n{ep['search']}\n\nTop speeds used:\n{rows}\n\n"
             f"Each racer runs {dist} m at its recorded top speed the whole way (real runners need time to speed up, and most animals "
             "cannot hold top speed for long), so finish times are a fun estimate, not race results.\n\n"
-            "Icons: Noto Color Emoji (SIL Open Font License). Music and sound effects: original, made for this video. Font: Oswald (SIL Open Font License).\n\n"
+            "Icons: Noto Color Emoji (SIL Open Font License). Music and sound effects: original, made for this video. Font: Oswald (SIL Open Font License).\n"
+            + ("Narration: AI voice.\n" if ep.get("vo") else "") + "\n"
             + " ".join("#" + h for h in ["shorts"] + ep.get("hashtags", [])[:2]))
     (out / f"{eid}_description.txt").write_text(desc)
     ebur = subprocess.run(["ffmpeg", "-i", str(mp4), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     hook = subprocess.run([sys.executable, str(ROOT / "tools/hook/hook_check.py"), str(mp4)], capture_output=True, text=True).stdout
     rep = {"id": eid, "duration_s": round(dur, 2), "finish": {r["name"]: round(r["finish"], 2) for r in rs},
-           "loudness": [l.strip() for l in ebur.strip().splitlines()[-12:] if l.strip().startswith(("I:", "Peak:"))], "hook_check_pass": '"pass": true' in hook}
+           "loudness": [l.strip() for l in ebur.strip().splitlines()[-12:] if l.strip().startswith(("I:", "Peak:"))], "hook_check_pass": '"pass": true' in hook, "music_style": style, "vo": spans}
     (out / f"{eid}_report.json").write_text(json.dumps(rep, indent=1)); print(json.dumps(rep, indent=1))
 
 
