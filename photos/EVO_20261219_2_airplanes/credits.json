@@ -1,0 +1,421 @@
+{
+ "id": "EVO_20261219_2_airplanes",
+ "items": [
+  {
+   "slot": "y1903__1",
+   "file": "y1903__1.jpg",
+   "query": "Wright Flyer",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wrightflyer.jpg/1920px-Wrightflyer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "John T. Daniels",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1903__2",
+   "file": "y1903__2.jpg",
+   "query": "Wright Flyer",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wright_1903_Flyer_9464.jpg/1920px-Wright_1903_Flyer_9464.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Chris Light",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_1903_Flyer_9464.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1903__3",
+   "file": "y1903__3.jpg",
+   "query": "Wright Flyer",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Wright_1903_Flyer_9465.jpg/1920px-Wright_1903_Flyer_9465.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Chris Light",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_1903_Flyer_9465.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1903__4",
+   "file": "y1903__4.jpg",
+   "query": "Wright Flyer",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wright_Flyer_1903.jpg/1920px-Wright_Flyer_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Aviation poseidon",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Wright_Flyer_1903.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1903",
+   "file": "y1903.jpg",
+   "query": "Wright Flyer",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "John T. Daniels",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1927__1",
+   "file": "y1927__1.jpg",
+   "query": "Spirit of St. Louis",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Spirit_of_St._Louis_airplane_LCCN2016823252.jpg/1920px-Spirit_of_St._Louis_airplane_LCCN2016823252.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "National Photo Company Collection",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis_airplane_LCCN2016823252.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1927__2",
+   "file": "y1927__2.jpg",
+   "query": "Spirit of St. Louis",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Spirit_of_St._Louis_Modell_%2838037449372%29.jpg/1920px-Spirit_of_St._Louis_Modell_%2838037449372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Triple-green",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis_Modell_(38037449372).jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1927__3",
+   "file": "y1927__3.jpg",
+   "query": "Spirit of St. Louis",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Spirit_of_St._Louis_Nose_Cone_1.jpg/1920px-Spirit_of_St._Louis_Nose_Cone_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Toytoy at English Wikipedia",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis_Nose_Cone_1.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1927__4",
+   "file": "y1927__4.jpg",
+   "query": "Spirit of St. Louis",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Spirit_of_St_Louis_Smithsonian_01_2012_258.jpg/1920px-Spirit_of_St_Louis_Smithsonian_01_2012_258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_St_Louis_Smithsonian_01_2012_258.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1927",
+   "file": "y1927.jpg",
+   "query": "Spirit of St. Louis",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Spirit_of_St._Louis1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "unknown",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_St._Louis1.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1936__1",
+   "file": "y1936__1.jpg",
+   "query": "Douglas DC-3",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Douglas_DC-3_of_BOAC_at_Gibraltar%2C_silhouetted_by_searchlights_on_the_Rock.jpg/1920px-Douglas_DC-3_of_BOAC_at_Gibraltar%2C_silhouetted_by_searchlights_on_the_Rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "\nRoyal Air Force official photographer",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3_of_BOAC_at_Gibraltar,_silhouetted_by_searchlights_on_the_Rock.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1936__2",
+   "file": "y1936__2.jpg",
+   "query": "Douglas DC-3",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2017-08-27_Icelandair_Douglas_DC-3_%28TF-NPK%29_at_Reykjavik%2C_Iceland.jpg/1920px-2017-08-27_Icelandair_Douglas_DC-3_%28TF-NPK%29_at_Reykjavik%2C_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Gordon Leggett",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2017-08-27_Icelandair_Douglas_DC-3_(TF-NPK)_at_Reykjavik,_Iceland.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1936__3",
+   "file": "y1936__3.jpg",
+   "query": "Douglas DC-3",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2017-08-27_02_Icelandair_Douglas_DC-3_%28TF-NPK%29_at_Reykjavik%2C_Iceland.jpg/1920px-2017-08-27_02_Icelandair_Douglas_DC-3_%28TF-NPK%29_at_Reykjavik%2C_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Gordon Leggett",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2017-08-27_02_Icelandair_Douglas_DC-3_(TF-NPK)_at_Reykjavik,_Iceland.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1936__4",
+   "file": "y1936__4.jpg",
+   "query": "Douglas DC-3",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Douglas_DC-3_N983DC_FDK_MD5.jpg/1920px-Douglas_DC-3_N983DC_FDK_MD5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3_N983DC_FDK_MD5.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1936",
+   "file": "y1936.jpg",
+   "query": "Douglas DC-3",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2019-03-01_01_Armada_Argentina_Douglas_DC-3_-_5_Tango_22_%285-T-22%29_Cabo_de_Hornos.jpg/1920px-2019-03-01_01_Armada_Argentina_Douglas_DC-3_-_5_Tango_22_%285-T-22%29_Cabo_de_Hornos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Gordon Leggett",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-01_01_Armada_Argentina_Douglas_DC-3_-_5_Tango_22_(5-T-22)_Cabo_de_Hornos.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1952__1",
+   "file": "y1952__1.jpg",
+   "query": "de Havilland Comet",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/DH.106_Comet%2C_De_Havilland_Aircraft_Museum.jpg/1920px-DH.106_Comet%2C_De_Havilland_Aircraft_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "www.mgaylard.co.uk and thanks for looking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:DH.106_Comet,_De_Havilland_Aircraft_Museum.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1952__2",
+   "file": "y1952__2.jpg",
+   "query": "de Havilland Comet",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/De_Havilland_DH106_Comet_4_G-APDB_Cockpit.JPG/1920px-De_Havilland_DH106_Comet_4_G-APDB_Cockpit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Geni",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:De_Havilland_DH106_Comet_4_G-APDB_Cockpit.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1952__3",
+   "file": "y1952__3.jpg",
+   "query": "de Havilland Comet",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/DH88_Comet_Racer_%28Replica%29%2C_De_Havilland_Aircraft_Museum.jpg/1920px-DH88_Comet_Racer_%28Replica%29%2C_De_Havilland_Aircraft_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "www.mgaylard.co.uk and thanks for looking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:DH88_Comet_Racer_(Replica),_De_Havilland_Aircraft_Museum.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1952",
+   "file": "y1952.jpg",
+   "query": "de Havilland Comet",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/DH106_Comet_interior%2C_De_Havilland_Aircraft_Museum.jpg/1920px-DH106_Comet_interior%2C_De_Havilland_Aircraft_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "www.mgaylard.co.uk and thanks for looking",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:DH106_Comet_interior,_De_Havilland_Aircraft_Museum.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1958__1",
+   "file": "y1958__1.jpg",
+   "query": "Boeing 707",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Egypt_Air_Boeing_707_in_Malta.jpg/1920px-Egypt_Air_Boeing_707_in_Malta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "SSGT David Nolan",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Egypt_Air_Boeing_707_in_Malta.jpg",
+   "license": "Public domain"
+  },
+  {
+   "slot": "y1958__2",
+   "file": "y1958__2.jpg",
+   "query": "Boeing 707",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Boeing_707-330B_%28Lufthansa_D-ABUF_%22Hannover%22%2C_Anfang_1980er_Jahre%29.jpg/1920px-Boeing_707-330B_%28Lufthansa_D-ABUF_%22Hannover%22%2C_Anfang_1980er_Jahre%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Roland Arhelger",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_707-330B_(Lufthansa_D-ABUF_%22Hannover%22,_Anfang_1980er_Jahre).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1958",
+   "file": "y1958.jpg",
+   "query": "Boeing 707",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Boeing_narrow_body_noses.jpg/1920px-Boeing_narrow_body_noses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Raminagrobis",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_narrow_body_noses.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1970__1",
+   "file": "y1970__1.jpg",
+   "query": "Boeing 747-100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Qantas_Boeing_747-400_VH-OJU_over_Starbeyevo_Kustov.jpg/1920px-Qantas_Boeing_747-400_VH-OJU_over_Starbeyevo_Kustov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sergey Kustov",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Qantas_Boeing_747-400_VH-OJU_over_Starbeyevo_Kustov.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1970__2",
+   "file": "y1970__2.jpg",
+   "query": "Boeing 747-100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Atlas_Air_Boeing_747-400_N481MC_BWI_MD21.jpg/1920px-Atlas_Air_Boeing_747-400_N481MC_BWI_MD21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_Air_Boeing_747-400_N481MC_BWI_MD21.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1970__3",
+   "file": "y1970__3.jpg",
+   "query": "Boeing 747-100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Atlas_Air_Boeing_747-400_N481MC_BWI_MD1.jpg/1920px-Atlas_Air_Boeing_747-400_N481MC_BWI_MD1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_Air_Boeing_747-400_N481MC_BWI_MD1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1970",
+   "file": "y1970.jpg",
+   "query": "Boeing 747-100",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Thai_Airways_International_Boeing_747-4D7_HS-TGP_MUC_2015_03.jpg/1920px-Thai_Airways_International_Boeing_747-4D7_HS-TGP_MUC_2015_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Julian Herzog (Website)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_Airways_International_Boeing_747-4D7_HS-TGP_MUC_2015_03.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y1976__1",
+   "file": "y1976__1.jpg",
+   "query": "Concorde",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Eduard Marmet",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1976__2",
+   "file": "y1976__2.jpg",
+   "query": "Concorde",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Concorde%2C_Franc-Picard%2C_Vron%2C_Somme%2CFr.JPG/1920px-Concorde%2C_Franc-Picard%2C_Vron%2C_Somme%2CFr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "APictche",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Concorde,_Franc-Picard,_Vron,_Somme,Fr.JPG",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1976__3",
+   "file": "y1976__3.jpg",
+   "query": "Concorde",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/00_4916_Concorde_of_Air_France.jpg/1920px-00_4916_Concorde_of_Air_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "W. Bulach",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:00_4916_Concorde_of_Air_France.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1976__4",
+   "file": "y1976__4.jpg",
+   "query": "Concorde",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Fontaine_fleuves_Concorde_detail_Gechter.jpg/1920px-Fontaine_fleuves_Concorde_detail_Gechter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Jebulon",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Fontaine_fleuves_Concorde_detail_Gechter.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1976",
+   "file": "y1976.jpg",
+   "query": "Concorde",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/H%C3%B4tel_Le_Concorde_Qu%C3%A9bec.jpg/1920px-H%C3%B4tel_Le_Concorde_Qu%C3%A9bec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Le_Concorde_Qu%C3%A9bec.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y2007__1",
+   "file": "y2007__1.jpg",
+   "query": "Airbus A380",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Singapore_Airlines_Airbus_A380_at_Sydney_Airport_room_added.jpg/1920px-Singapore_Airlines_Airbus_A380_at_Sydney_Airport_room_added.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Damien Aiello, room added by Jebulon",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Airbus_A380_at_Sydney_Airport_room_added.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2007__2",
+   "file": "y2007__2.jpg",
+   "query": "Airbus A380",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Air_France_A380_F-HPJA.jpg/1920px-Air_France_A380_F-HPJA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "\nJoe Ravi",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_France_A380_F-HPJA.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y2007__3",
+   "file": "y2007__3.jpg",
+   "query": "Airbus A380",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Emirates_Airbus_A380-861_A6-EER_MUC_2015_04.jpg/1920px-Emirates_Airbus_A380-861_A6-EER_MUC_2015_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Julian Herzog (Website)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Emirates_Airbus_A380-861_A6-EER_MUC_2015_04.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y2007__4",
+   "file": "y2007__4.jpg",
+   "query": "Airbus A380",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/A380_F-WWEA_LEGT_2.jpg/1920px-A380_F-WWEA_LEGT_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Keta",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:A380_F-WWEA_LEGT_2.jpg",
+   "license": "CC BY-SA 2.5"
+  },
+  {
+   "slot": "y2007",
+   "file": "y2007.jpg",
+   "query": "Airbus A380",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Emirates_Airbus_A380-861_A6-EER_MUC_2015_01.jpg/1920px-Emirates_Airbus_A380-861_A6-EER_MUC_2015_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Julian Herzog (Website)",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Emirates_Airbus_A380-861_A6-EER_MUC_2015_01.jpg",
+   "license": "CC BY 4.0"
+  },
+  {
+   "slot": "y2011",
+   "file": null,
+   "query": "Boeing 787",
+   "errors": []
+  },
+  {
+   "slot": "y2024__1",
+   "file": "y2024__1.jpg",
+   "query": "Airbus A321XLR",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00615%29.jpg/1920px-Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_%28DSC00615%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "MarcelX42",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_Airbus_Industrie_Riyadh_Air_Airbus_A321-271NY_XLR_F-WWBZ_(DSC00615).jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__2",
+   "file": "y2024__2.jpg",
+   "query": "Airbus A321XLR",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/United_Airbus_A321XLR_N64324_IAD_VA1.jpg/1920px-United_Airbus_A321XLR_N64324_IAD_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Airbus_A321XLR_N64324_IAD_VA1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__3",
+   "file": "y2024__3.jpg",
+   "query": "Airbus A321XLR",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/United_Airbus_A321XLR_N64321_IAD_VA1.jpg/1920px-United_Airbus_A321XLR_N64321_IAD_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:United_Airbus_A321XLR_N64321_IAD_VA1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024__4",
+   "file": "y2024__4.jpg",
+   "query": "Airbus A321XLR",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aer_Lingus_Airbus_A321XLR_EI-XLX_IAD_VA4.jpg/1920px-Aer_Lingus_Airbus_A321XLR_EI-XLX_IAD_VA4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_Airbus_A321XLR_EI-XLX_IAD_VA4.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024",
+   "file": "y2024.jpg",
+   "query": "Airbus A321XLR",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Iberia_Airbus_A321XLR_EC-OIL_IAD_VA1.jpg/1920px-Iberia_Airbus_A321XLR_EC-OIL_IAD_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acroterion",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Iberia_Airbus_A321XLR_EC-OIL_IAD_VA1.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
