@@ -1,0 +1,295 @@
+{
+ "id": "EVO_20261219_1_bicycles",
+ "items": [
+  {
+   "slot": "y1817",
+   "file": null,
+   "query": "Laufmaschine",
+   "errors": []
+  },
+  {
+   "slot": "y1869__1",
+   "file": "y1869__1.jpg",
+   "query": "velocipede Michaux",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Michaux-Perreaux_steam_velocip%C3%A8de.jpg/1920px-Michaux-Perreaux_steam_velocip%C3%A8de.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "ROGERIOMACHADO from Brazil",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Michaux-Perreaux_steam_velocip%C3%A8de.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1869__2",
+   "file": "y1869__2.jpg",
+   "query": "velocipede Michaux",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Velocipede_Michaux-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "tetedelacourse",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Velocipede_Michaux-4.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1869__3",
+   "file": "y1869__3.jpg",
+   "query": "velocipede Michaux",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Velocipede_Michaux-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "tetedelacourse",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Velocipede_Michaux-3.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1869",
+   "file": "y1869.jpg",
+   "query": "velocipede Michaux",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/L0654_-_Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_V%C3%A9locip%C3%A8de_Michaux_%C3%A0_corps_ondul%C3%A9_-_1865.jpg/1920px-L0654_-_Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_V%C3%A9locip%C3%A8de_Michaux_%C3%A0_corps_ondul%C3%A9_-_1865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Lomita",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:L0654_-_Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_V%C3%A9locip%C3%A8de_Michaux_%C3%A0_corps_ondul%C3%A9_-_1865.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y1885",
+   "file": null,
+   "query": "penny-farthing",
+   "errors": []
+  },
+  {
+   "slot": "y1886",
+   "file": null,
+   "query": "Rover safety bicycle",
+   "errors": []
+  },
+  {
+   "slot": "y1963__1",
+   "file": "y1963__1.jpg",
+   "query": "Schwinn Sting-Ray",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Schwinn_Sting-Ray_Chopper_02.jpg/1920px-Schwinn_Sting-Ray_Chopper_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Joe Mabel",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwinn_Sting-Ray_Chopper_02.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1963__2",
+   "file": "y1963__2.jpg",
+   "query": "Schwinn Sting-Ray",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Schwinn_Sting-Ray_10_Av_52_jeh.jpg/1920px-Schwinn_Sting-Ray_10_Av_52_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Jim.henderson",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwinn_Sting-Ray_10_Av_52_jeh.jpg",
+   "license": "CC0"
+  },
+  {
+   "slot": "y1963__3",
+   "file": "y1963__3.jpg",
+   "query": "Schwinn Sting-Ray",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/63_Chevrolet_Corvette_StingRay_%26_59_Schwinn_Corvette_%289678146440%29.jpg/1920px-63_Chevrolet_Corvette_StingRay_%26_59_Schwinn_Corvette_%289678146440%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Greg Gjerdingen from Willmar, USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:63_Chevrolet_Corvette_StingRay_%26_59_Schwinn_Corvette_(9678146440).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1963__4",
+   "file": "y1963__4.jpg",
+   "query": "Schwinn Sting-Ray",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/63_Chevrolet_Corvette_StingRay_%26_59_Schwinn_Corvette_%289674912203%29.jpg/1920px-63_Chevrolet_Corvette_StingRay_%26_59_Schwinn_Corvette_%289674912203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Greg Gjerdingen from Willmar, USA",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:63_Chevrolet_Corvette_StingRay_%26_59_Schwinn_Corvette_(9674912203).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1963",
+   "file": "y1963.jpg",
+   "query": "Schwinn Sting-Ray",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Schwinn_Sting-Ray_Chopper_01.jpg/1920px-Schwinn_Sting-Ray_Chopper_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Joe Mabel",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Schwinn_Sting-Ray_Chopper_01.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1969__1",
+   "file": "y1969__1.jpg",
+   "query": "Raleigh Chopper",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Raleigh_Chopper_yellow.jpg/1920px-Raleigh_Chopper_yellow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Chris Sampson",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Raleigh_Chopper_yellow.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1969__2",
+   "file": "y1969__2.jpg",
+   "query": "Raleigh Chopper",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Raleigh_Chopper_hi-rise.jpg/1920px-Raleigh_Chopper_hi-rise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "John Shepherd",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Raleigh_Chopper_hi-rise.jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1969__3",
+   "file": "y1969__3.jpg",
+   "query": "Raleigh Chopper",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Raleigh_Chopper_bicycles%2C_Design_Museum%2C_SE1.jpg/1920px-Raleigh_Chopper_bicycles%2C_Design_Museum%2C_SE1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Sludge G",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Raleigh_Chopper_bicycles,_Design_Museum,_SE1.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y1969__4",
+   "file": "y1969__4.jpg",
+   "query": "Raleigh Chopper",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Raleigh_Chopper_outside_Poppies_Fish_%26_Chips_Old_Compton_Street_2019-02-28.jpg/1920px-Raleigh_Chopper_outside_Poppies_Fish_%26_Chips_Old_Compton_Street_2019-02-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Nick Page",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Raleigh_Chopper_outside_Poppies_Fish_%26_Chips_Old_Compton_Street_2019-02-28.jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1969",
+   "file": "y1969.jpg",
+   "query": "Raleigh Chopper",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Raleigh_Chopper_Mk2_Blue_2012_IMG2123.JPG/1920px-Raleigh_Chopper_Mk2_Blue_2012_IMG2123.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "WwwFrank",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Raleigh_Chopper_Mk2_Blue_2012_IMG2123.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1981__1",
+   "file": "y1981__1.jpg",
+   "query": "Stumpjumper",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_Big_Showoff-Take_2_%287877077878%29.jpg/1920px-The_Big_Showoff-Take_2_%287877077878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Zach Dischner",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Big_Showoff-Take_2_(7877077878).jpg",
+   "license": "CC BY 2.0"
+  },
+  {
+   "slot": "y1981",
+   "file": "y1981.jpg",
+   "query": "Stumpjumper",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/P1080421_resize.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Marnez",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:P1080421_resize.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y1990",
+   "file": null,
+   "query": "Brompton bicycle",
+   "errors": []
+  },
+  {
+   "slot": "y2016__1",
+   "file": "y2016__1.jpg",
+   "query": "carbon road bike",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Diamondback_Podium_7_-_8661662884.jpg/1920px-Diamondback_Podium_7_-_8661662884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Richard Masoner / Cyclelicious",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Diamondback_Podium_7_-_8661662884.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y2016__2",
+   "file": "y2016__2.jpg",
+   "query": "carbon road bike",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Orbea_carbon_TT_bike.JPG/1920px-Orbea_carbon_TT_bike.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Keanu @ no:wp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Orbea_carbon_TT_bike.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "slot": "y2016__3",
+   "file": "y2016__3.jpg",
+   "query": "carbon road bike",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fyxation_Carbon_Adventure.jpg/1920px-Fyxation_Carbon_Adventure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Tim Reddington",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyxation_Carbon_Adventure.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2016__4",
+   "file": "y2016__4.jpg",
+   "query": "carbon road bike",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Diamondback_Podium_7_-_8661680570.jpg/1920px-Diamondback_Podium_7_-_8661680570.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Richard Masoner / Cyclelicious",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Diamondback_Podium_7_-_8661680570.jpg",
+   "license": "CC BY-SA 2.0"
+  },
+  {
+   "slot": "y2016",
+   "file": "y2016.jpg",
+   "query": "carbon road bike",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Road_bike_Orbea_Orca_Aero_2020.jpg/1920px-Road_bike_Orbea_Orca_Aero_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Pieter Werken",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Road_bike_Orbea_Orca_Aero_2020.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2024",
+   "file": null,
+   "query": "e-bike 2024",
+   "errors": []
+  },
+  {
+   "slot": "y2025__1",
+   "file": "y2025__1.jpg",
+   "query": "electric bicycle 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lime_bicycle_electric_motor_cycle_dumped_at_Broadwater_Farm_Estate_Tottenham_2025_06_04_A.jpg/1920px-Lime_bicycle_electric_motor_cycle_dumped_at_Broadwater_Farm_Estate_Tottenham_2025_06_04_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acabashi",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Lime_bicycle_electric_motor_cycle_dumped_at_Broadwater_Farm_Estate_Tottenham_2025_06_04_A.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025__2",
+   "file": "y2025__2.jpg",
+   "query": "electric bicycle 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lime_bicycle_electric_motor_cycle_Broadwater_Farm_Estate_Tottenham_09_2025_01_10.jpg/1920px-Lime_bicycle_electric_motor_cycle_Broadwater_Farm_Estate_Tottenham_09_2025_01_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acabashi",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Lime_bicycle_electric_motor_cycle_Broadwater_Farm_Estate_Tottenham_09_2025_01_10.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025__3",
+   "file": "y2025__3.jpg",
+   "query": "electric bicycle 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Lime_bicycle_electric_motor_cycle_dumped_at_Broadwater_Farm_Estate_Tottenham_2025_06_04_B.jpg/1920px-Lime_bicycle_electric_motor_cycle_dumped_at_Broadwater_Farm_Estate_Tottenham_2025_06_04_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acabashi",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Lime_bicycle_electric_motor_cycle_dumped_at_Broadwater_Farm_Estate_Tottenham_2025_06_04_B.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025__4",
+   "file": "y2025__4.jpg",
+   "query": "electric bicycle 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Dumped_Lime_bicycle_electric_motor_cycle_Broadwater_Farm_Estate_Tottenham_01.jpg/1920px-Dumped_Lime_bicycle_electric_motor_cycle_Broadwater_Farm_Estate_Tottenham_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Acabashi",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Dumped_Lime_bicycle_electric_motor_cycle_Broadwater_Farm_Estate_Tottenham_01.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "slot": "y2025",
+   "file": "y2025.jpg",
+   "query": "electric bicycle 2025",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bird_Global_scooter_and_bicycle_at_riverfront%2C_Windsor%2C_Ontario%2C_2025-05-30.jpg/1920px-Bird_Global_scooter_and_bicycle_at_riverfront%2C_Windsor%2C_Ontario%2C_2025-05-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Crisco 1492",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bird_Global_scooter_and_bicycle_at_riverfront,_Windsor,_Ontario,_2025-05-30.jpg",
+   "license": "CC BY-SA 4.0"
+  }
+ ]
+}
