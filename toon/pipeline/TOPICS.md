@@ -27,7 +27,7 @@ Her aday UYGULAMADAN ÖNCE RUNBOOK §3'e göre 2 bağımsız kaynakla doğrulan�
 23. The Carrington Event (1859): the sky sets telegraphs on fire
 24. Elephants on the menu: the Siege of Paris (1870)
 25. Sergeant Stubby, the dog soldier — ZAMANLANDI (S4 2026-12-19, format_lock_v1) — https://www.si.edu/object/nmah_439710 ; https://connecticuthistory.org/a-true-dog-of-war-sergeant-stubby
-26. Cher Ami, the pigeon who saved a battalion
+26. Cher Ami, the pigeon who saved a battalion — ZAMANLANDI (S3 2026-12-20, format_lock_v1) — https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/ ; https://www.army.mil/article/278886/animals_in_war_and_peace_signal_corps_pigeon_recognition
 27. The Kentucky Meat Shower (1876)
 28. Napoleon vs the rabbits (1807) — verify, may be anecdotal — ZAMANLANDI (S3 2026-12-19, format_lock_v1; framed as "according to a general's memoir") — https://www.mentalfloss.com/article/51364/time-napoleon-was-attacked-rabbits ; https://www.deseret.com/u-s-world/2023/10/4/23901896/the-battle-napoleon-bonaparte-lost-to-rabbits
 29. Marie Curie's notebooks are still radioactive
