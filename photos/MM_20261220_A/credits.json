@@ -7,6 +7,59 @@
    "source": "Canva AI MAHeN3s4pH4",
    "license": "Canva AI generated (user account)",
    "author": ""
+  },
+  {
+   "slot": "gate",
+   "file": "gate.jpg",
+   "source": "Canva AI MAHeH2EkrQ0",
+   "license": "Canva AI generated (user account)",
+   "author": "",
+   "note": "reused from MM_20261219_A"
+  },
+  {
+   "slot": "plane",
+   "file": "plane.jpg",
+   "source": "Canva AI (generate-image) media MAHdYCSAM8c design DAHdYDb0BmA",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261211_A"
+  },
+  {
+   "slot": "street",
+   "file": "street.jpg",
+   "source": "reused photos/TT_20261212_3/london.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261215_A"
+  },
+  {
+   "slot": "porch",
+   "file": "porch.jpg",
+   "source": "Canva AI (generate-image) media MAHdYL0FBFk design DAHdYNkuLOk",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261211_A"
+  },
+  {
+   "slot": "adoffice",
+   "file": "adoffice.jpg",
+   "source": "reused photos/TT_20261212_2/inspect.jpg (Canva AI generate-image)",
+   "license": "Canva AI generated (user account)",
+   "author": ""
+  },
+  {
+   "slot": "office",
+   "file": "office.jpg",
+   "source": "reused photos/TT_20261212_2/office.jpg (Canva AI generate-image media MAHdheYFjmU)",
+   "license": "Canva AI generated (user account)",
+   "author": ""
+  },
+  {
+   "slot": "store",
+   "file": "store.jpg",
+   "source": "reused photos/MM_20261217_A/store.jpg (Canva AI MAHd7_K-YQU)",
+   "license": "Canva AI generated (user account)",
+   "author": ""
   }
  ]
 }
