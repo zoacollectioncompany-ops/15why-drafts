@@ -1,0 +1,1 @@
+Önceki görev talimatı (FORMAT LOCK v1, 18 Ara 2026) — geri dönmek için: list_triggers çıktısındaki metin; slot numarası ve saatler dışında 3 slotta aynı. Özet: toon/pipeline/RUNBOOK.md + format lock 10 madde. Tam metin memory casa-lumi-format-lock.md ve bu dosyada.
