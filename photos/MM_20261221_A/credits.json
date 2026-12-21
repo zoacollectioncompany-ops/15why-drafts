@@ -7,6 +7,62 @@
    "source": "Canva AI MAHeTzQ9YUQ",
    "license": "Canva AI generated (user account)",
    "author": ""
+  },
+  {
+   "slot": "gate",
+   "file": "gate.jpg",
+   "source": "Canva AI MAHeH2EkrQ0",
+   "license": "Canva AI generated (user account)",
+   "author": "",
+   "note": "reused from MM_20261220_A"
+  },
+  {
+   "slot": "plane",
+   "file": "plane.jpg",
+   "source": "Canva AI (generate-image) media MAHdYCSAM8c design DAHdYDb0BmA",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261220_A"
+  },
+  {
+   "slot": "porch",
+   "file": "porch.jpg",
+   "source": "Canva AI (generate-image) media MAHdYL0FBFk design DAHdYNkuLOk",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261220_A"
+  },
+  {
+   "slot": "office",
+   "file": "office.jpg",
+   "source": "Canva AI media MAHdheYFjmU",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261220_A"
+  },
+  {
+   "slot": "adoffice",
+   "file": "adoffice.jpg",
+   "source": "reused photos/TT_20261212_2/inspect.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261220_A"
+  },
+  {
+   "slot": "workshop",
+   "file": "workshop.jpg",
+   "source": "Canva AI media MAHduzgHUto (photos/TT_20261215_3/hall.jpg)",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused"
+  },
+  {
+   "slot": "postoffice",
+   "file": "postoffice.jpg",
+   "source": "Canva AI media MAHdpwJ72JM design DAHdjwrZfSA",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused from MM_20261214_A"
   }
  ]
 }
