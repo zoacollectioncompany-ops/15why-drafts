@@ -7,6 +7,53 @@
    "source": "Canva AI MAHeZxXvc7k",
    "license": "Canva AI generated (user account)",
    "author": ""
+  },
+  {
+   "slot": "intersection",
+   "file": "intersection.jpg",
+   "source": "code-drawn in house (PIL): night intersection with red traffic light",
+   "license": "Owned by Money Mechanics",
+   "author": ""
+  },
+  {
+   "slot": "court",
+   "file": "court.jpg",
+   "source": "reused photos/MM_20261216_A/court.jpg (Canva AI generate-image, from MM_20261215_A/hq.jpg)",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused"
+  },
+  {
+   "slot": "lawoffice",
+   "file": "lawoffice.jpg",
+   "source": "reused photos/MM_20261215_A/lawoffice.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused"
+  },
+  {
+   "slot": "porch",
+   "file": "porch.jpg",
+   "source": "Canva AI (generate-image) media MAHdYL0FBFk design DAHdYNkuLOk",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused"
+  },
+  {
+   "slot": "office",
+   "file": "office.jpg",
+   "source": "Canva AI media MAHdheYFjmU",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused"
+  },
+  {
+   "slot": "adoffice",
+   "file": "adoffice.jpg",
+   "source": "reused photos/TT_20261212_2/inspect.jpg (Canva AI generate-image)",
+   "license": "Canva content license",
+   "author": "",
+   "note": "reused"
   }
  ]
 }
