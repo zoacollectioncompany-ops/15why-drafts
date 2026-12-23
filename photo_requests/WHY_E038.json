@@ -1,0 +1,11 @@
+{
+ "id": "WHY_E038",
+ "assets": [],
+ "urls": {
+  "livingroom": {
+   "url": "https://export-download.canva.com/klv50/DAHdiLklv50/-1/0/0002-f2647253af214b45ba0accad770e5af4.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T111024Z&X-Amz-Expires=25237&X-Amz-Signature=eda4c8b7be010706134150e4f3dfec6921ee2dd7d1e3b9df1d59c020356fdcab&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2023%20Dec%202026%2018%3A11%3A01%20GMT",
+   "source": "Canva AI (generate-image), media id MAHekGFA9Zc",
+   "license": "Canva content license"
+  }
+ }
+}
