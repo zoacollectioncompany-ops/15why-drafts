@@ -207,14 +207,14 @@ def build_audio():
         m = int(.09 * SR); x = np.arange(m) / SR; return (np.sin(2 * np.pi * f * x) * np.exp(-x * 60) * vol).astype(np.float32)
     def kick(vol):
         m = int(.25 * SR); x = np.arange(m) / SR; return (np.sin(2 * np.pi * (120 * np.exp(-x * 18) + 45) * x) * np.exp(-x * 9) * vol).astype(np.float32)
-    # dark minimal pulse in D minor at 118 bpm: synth pad, ticking clock-like plucks, soft kick (new style for the channel)
-    beat = 60 / 118; chords = [(146.8, 174.6, 220.0), (116.5, 146.8, 174.6), (130.8, 164.8, 196.0), (110.0, 138.6, 164.8)]
-    arp = [587.3, 698.5, 880.0, 698.5]; tt = 0; b = 0
+    # soft ambient bed in D minor, NO percussion and no ticks (user 24 Dec: the "tak tak tak" was disturbing): slow pad + gentle bell-like melody
+    beat = 60 / 72; chords = [(146.8, 174.6, 220.0), (116.5, 146.8, 174.6), (130.8, 164.8, 196.0), (110.0, 138.6, 164.8)]
+    def bell(f, d, vol):
+        m = int(d * SR); x = np.arange(m) / SR; return ((np.sin(2 * np.pi * f * x) + .25 * np.sin(2 * np.pi * f * 2 * x)) * np.minimum(1, x / .08) * np.exp(-x * 1.6) * vol).astype(np.float32)
+    mel = [587.3, 523.3, 440.0, 523.3, 466.2, 440.0, 392.0, 440.0]; tt = 0; b = 0
     while tt < DUR:
-        add(mix, pad(chords[b % 4], beat * 4, .06), tt)
-        for j in range(4):
-            add(mix, kick(.35), tt + j * beat)
-            for h in range(2): add(mix, tick(arp[(j * 2 + h + b) % 4] * (.5 if b % 4 == 3 else 1), .09), tt + j * beat + h * beat / 2)
+        add(mix, pad(chords[b % 4], beat * 4 + .5, .075), tt)
+        for j in range(2): add(mix, bell(mel[(b * 2 + j) % 8], beat * 2.2, .05), tt + j * beat * 2)
         tt += beat * 4; b += 1
     mix *= .5; sfx = np.zeros(n, np.float32)
     # no beat clacks and no transition whooshes (user 24 Dec: transition sounds were bad)
