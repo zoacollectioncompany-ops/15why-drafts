@@ -1,6 +1,8 @@
 # İLK 5 SANİYE STANDARDI (hook v2)
 
-> 15 Aralık 2026 (aynı gün): v1 (`hook_boost.py`, %7–14 zoom) kullanıcıya gösterildi, "hiçbir fark yok" dedi. **v2 = `hook_strong.py`**: flaş + 1,7x snap zoom, her 1 sn'de hareket bulanıklıklı whip-pan kesme, geniş/yakın plan sırası, sarsıntı, RGB kayması, duyulur whoosh/vuruş sesleri (-5 dB). Aşağıdaki §3 v2 ile uygulanır; hook_boost yalnız yedek.
+> 15 Aralık 2026 (aynı gün): v1 (`hook_boost.py`, %7–14 zoom) kullanıcıya gösterildi, "hiçbir fark yok" dedi. **v2 = `hook_strong.py`**: her 1 sn'de hareket bulanıklıklı whip-pan kesme, geniş/yakın plan sırası, sarsıntı, RGB kayması, duyulur whoosh/vuruş sesleri (-5 dB). Aşağıdaki §3 v2 ile uygulanır; hook_boost yalnız yedek.
+
+> 24 Aralık 2026: 0. karedeki beyaz flaş ve 1,7x zoom KALDIRILDI (0. kare Shorts akışında küçük resimdir; flaş görüntüyü ağartıyor, zoom başlığı kırpıyordu). 0. kare artık temiz ve okunur; hareket ilk kesmeyle (~0,9 sn) başlar.
 
 Tarih: 15 Aralık 2026. Geçerli kanallar: Money Mechanics (A/B), 15 WHY? (A/B), Truetoon (1–4).
 STORY_STANDARD.md §2 (sözlü kanca) aynen geçerli; bu dosya kancanın **görsel ve ses** tarafını ekler.
@@ -27,7 +29,7 @@ Shorts/Reels/TikTok'ta kaydırma kararı ilk 1–2 sn'de veriliyor; durağan aç
 3. **Ses kancası** (0,00 sn): seslendirme 0,00'da başlar (STORY_STANDARD §2) + 0,00'da whoosh, her vuruşta kısa vuruş efekti (sesin altında, ≈-9 dB).
 
 ## 2. Hareket kuralları (0–5 sn)
-- 0. karede hareket başlamış olmalı (snap-in zoom ya da hareket eden karakter/nesne).
+- 0. kare temiz ve okunur: flaş, bulanıklık ya da kırpılmış başlık yok. Hareketi karakterin/nesnenin kendisi başlatır.
 - **Her 1,0–1,4 sn'de bir görsel olay**: kesme, punch-in/punch-out zoom, kamera kayması ya da yeni insert. 0–5 sn'de en az 3 olay.
 - 1,8 sn'den uzun durağan an yok.
 - Altyazının kelime kelime değişmesi olay sayılmaz.
