@@ -1,0 +1,11 @@
+{
+ "id": "WHY_E039",
+ "assets": [],
+ "urls": {
+  "workshop": {
+   "url": "https://export-download.canva.com/klv50/DAHdiLklv50/-1/0/0002-77c069251486465e8c19ec236e8bc5c6.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T195559Z&X-Amz-Expires=81473&X-Amz-Signature=bd71b46f1f3263230532136c91899d2a2abd26ce1aaa5a0dc2b5295bad67a789&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2024%20Dec%202026%2018%3A33%3A52%20GMT",
+   "source": "Canva AI (generate-image), media id MAHeqNOGfoU",
+   "license": "Canva content license"
+  }
+ }
+}
