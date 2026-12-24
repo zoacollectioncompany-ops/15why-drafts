@@ -7,7 +7,8 @@ Usage:
 
 Why: hook_boost.py (v1) zooms 7-14 %, which reads as "no change" on a phone.
 This version is built to be seen:
-  * frame 0      white flash + 1.7x snap zoom that crashes back in 0.35 s
+  * frame 0      clean and fully readable (it is the feed thumbnail): no flash, only a
+                 small 1.06x zoom that settles in 0.35 s
   * every BEAT   whip-pan cut: the frame flies sideways with motion blur,
                  lands on a new framing (wide / tight 1.4x alternating), camera
                  shake and an RGB split on impact, a light flash on every 2nd cut
@@ -15,7 +16,7 @@ This version is built to be seen:
   * SFX          whoosh into every cut + hit on landing (default -5 dB, clearly
                  audible under the voice)
   * --headline   title drawn AFTER the camera moves, so it never gets cropped
-                 and it pops in (scale 1.35 -> 1.0) on frame 0
+                 and it settles in (scale 1.05 -> 1.0) without touching the edges
   * tight shots  also tilt down to the characters so a burned-in top title
                  leaves the frame cleanly instead of being half cut
   * --gentle     15 WHY quiz layout: tight 1.12x, no tilt, smaller whips
@@ -53,11 +54,9 @@ def camera(t, beat, gentle):
     ts = t - shot * beat
     base = wide if shot % 2 == 0 else tight
     z = base * (1 + 0.035 * ts / beat)                       # slow push-in, never static
-    if shot == 0:                                             # snap-in on frame 0
-        z = z + ((1.45 if gentle else 1.7) - z) * (1 - ease_out(ts / 0.35))
+    if shot == 0:                                             # frame 0 is the thumbnail: keep it whole
+        z = max(z, 1.0 + 0.06 * (1 - ease_out(ts / 0.35)))
     flash = 0.0
-    if t < 0.15:
-        flash = 0.75 * (1 - t / 0.15)
     whip, shake, rgb = 0.0, 0.0, 0
     d = 1 if shot % 2 == 0 else -1
     # whip out over the last 0.12 s of a shot, whip in over the first 0.12 s of the next
@@ -181,7 +180,7 @@ def build(inp, out, headline=None, gentle=False, beat=1.0, window=5.0, sfx_db=-5
         if flash > 0.01:
             arr = (arr.astype(np.uint16) + ((255 - arr.astype(np.uint16)) * flash)).astype(np.uint8)
         if hl is not None and t < hl_until:
-            s = 1.0 + 0.35 * (1 - ease_out(t / 0.25))
+            s = 1.0 + 0.05 * (1 - ease_out(t / 0.25))
             layer = hl if s <= 1.001 else hl.resize((int(W * s), int(H * s)), Image.BICUBIC).crop(
                 (int((W * s - W) / 2), int((H * s - H) * 0.11), int((W * s - W) / 2) + W, int((H * s - H) * 0.11) + H))
             base = Image.fromarray(arr).convert("RGBA")
