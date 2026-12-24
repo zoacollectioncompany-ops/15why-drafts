@@ -138,12 +138,11 @@ def scene(l, t):
     n = l["scene"]; lk = (t - l["start"]) / (l["end"] - l["start"]); e = EV[n]; s = room(t)
     if n == "hook":
         p = press(t, 3); s += cage(540, 1400) + lever(760, 1390, p, p) + rat(470, 1390, 1.15, t, "press", eyes="wide") + spark(760, 1350, (t * 3) % 1)
-        s += txt("THIS RAT COULDN'T", 540, 470, 74, "#fff") + txt("STOP PRESSING", 540, 570, 92, RED)
-        s += tag("THOUSANDS / HOUR", 540, 700, lk - e[1], AMBER, 50)
+
     elif n == "lab":
         s += cage(540, 1400) + rat(520, 1390, 1.0, t, "sit") + scientist(140, 1560, .9, t, arm=20) + scientist(940, 1560, .9, t, flip=True)
         if lk > e[1]: s += wire(560, 1220, t) + spark(560, 1220, (lk - e[1]) * 3, 50, RED)
-        s += tag("MONTREAL · 1950s", 540, 470, lk - e[0], LAMP, 54) + tag("TINY WIRE IN BRAIN", 540, 600, lk - e[1], RED, 46)
+        s += tag("MONTREAL · 1950s", 540, 560, lk - e[0], LAMP, 54) + tag("TINY WIRE IN BRAIN", 540, 690, lk - e[1], RED, 46)
     elif n == "buzz":
         p = press(t, 1.2); s += cage(540, 1400) + wire(470, 1220, t) + lever(760, 1390, p, p) + rat(470, 1390, 1.1, t, "press" if p > .2 else "sit", eyes="wide" if p > .5 else "ok")
         s += spark(470, 1230, (t * 1.2) % 1, 70, GREEN) + tag("PRESS = BUZZ", 540, 470, lk - e[0], GREEN, 56) + tag("PLEASURE CENTER", 540, 600, lk - e[1], LAMP, 46)
@@ -181,13 +180,20 @@ def caption(l, t):  # one word at a time, key words red (as in the reference)
     return ""
 def frame_svg(t):
     l = cur(t); tl = t - l["s0"]; first = l["s0"] == 0
-    z = 1.02 + (0 if first else .1 * (1 - ease(tl / .18))) + .05 * (tl / (l["s1"] - l["s0"]))
-    for it in IMP:
-        d = t - it
-        if 0 <= d < .3: z += (.14 if it < 6 else .05) * math.exp(-d * 12)   # punch zoom on beats (no shake, no flash)
+    z = 1.02 + .04 * (tl / (l["s1"] - l["s0"]))   # slow steady push, no punch/shake (user 24 Dec)
+    cx, cy = 540, 1000
+    if l["scene"] in ("hook", "lab"):   # still camera, hard cuts between wide and close framing on the beats
+        nb = sum(1 for it in IMP if l["s0"] <= it <= t)
+        if nb % 2 == 1:
+            if l["scene"] == "hook": z = 1.45 + .03 * (tl / (l["s1"] - l["s0"])); cx, cy = 560, 1180
+            else: z = 1.25 + .03 * (tl / (l["s1"] - l["s0"])); cx, cy = 540, 1020   # keep the place/date tags in frame
     fade = "" if first else f'<rect width="{W}" height="{H}" fill="{INK}" opacity="{.85 * (1 - ease(tl / .12)):.2f}"/>'
+    hk = ""
+    if l["scene"] == "hook":  # hook title stays fixed on screen (outside the camera cuts)
+        hl = (t - l["start"]) / (l["end"] - l["start"])
+        hk = txt("THIS RAT COULDN'T", 540, 470, 74, "#fff", 14) + txt("STOP PRESSING", 540, 570, 92, RED, 14) + tag("THOUSANDS / HOUR", 540, 700, hl - .55, AMBER, 50)
     bar = f'<rect x="0" y="{H - 10}" width="{W * t / DUR:.0f}" height="10" fill="{RED}"/>'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><rect width="{W}" height="{H}" fill="{BG2}"/><g transform="translate(540,1000) scale({z:.4f}) translate(-540,-1000)">{scene(l, t)}</g>{fade}{counter(t, l)}{caption(l, t)}{bar}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><rect width="{W}" height="{H}" fill="{BG2}"/><g transform="translate(540,1000) scale({z:.4f}) translate({-cx},{-cy})">{scene(l, t)}</g>{fade}{hk}{counter(t, l)}{caption(l, t)}{bar}</svg>'
 def render(i): cairosvg.svg2png(bytestring=frame_svg(i / FPS).encode(), write_to=f"{OUT}/frames/f{i:05d}.png", output_width=W, output_height=H)
 def build_audio():
     n = int(DUR * SR) + SR; mix = np.zeros(n, np.float32); rng = np.random.default_rng(1954)
@@ -211,10 +217,7 @@ def build_audio():
             for h in range(2): add(mix, tick(arp[(j * 2 + h + b) % 4] * (.5 if b % 4 == 3 else 1), .09), tt + j * beat + h * beat / 2)
         tt += beat * 4; b += 1
     mix *= .5; sfx = np.zeros(n, np.float32)
-    for it in IMP:  # lever clack on beats
-        m = int(.12 * SR); x = np.arange(m) / SR; c = (np.sin(2 * np.pi * 900 * x) * .4 + rng.standard_normal(m) * .5) * np.exp(-x * 45) * .5; add(sfx, c.astype(np.float32), it)
-    for l in lines[1:]:
-        m = int(.22 * SR); x = np.arange(m) / m; wh = np.convolve(rng.standard_normal(m), np.ones(12) / 12, "same") * np.sin(np.pi * x) ** 2 * .35; add(sfx, wh.astype(np.float32), l["s0"] - .1)
+    # no beat clacks and no transition whooshes (user 24 Dec: transition sounds were bad)
     vo = np.zeros(n, np.float32)
     for l in lines: add(vo, l["audio"], l["start"])
     duck = np.convolve((np.abs(vo) > .02).astype(np.float32), np.ones(SR // 5) / (SR // 5), "same"); mix *= (1 - .5 * np.minimum(1, duck * 3))
