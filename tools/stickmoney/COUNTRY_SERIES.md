@@ -22,7 +22,7 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 "Hazır" = 25 Aralık 2026'da 2 kaynak açıldı. "1 kaynak" = yapmadan önce ikincisini aç. Aynı bölge ve aynı tür (ör. bahşiş) art arda gelmez.
 | # | Ülke | Açılış | Neden | Durum ve kaynak |
 |---|---|---|---|---|
-| 1 | Polonya | Never say thank you when you pay in Poland | "Dziękuję" para üstü kalsın demek sayılır | ÜRETİLDİ, 26 Aralık yayını |
+| 1 | Polonya | Never say thank you when you pay in Poland | "Dziękuję" para üstü kalsın demek sayılır | YAPILDI, 2026-12-26 (YouTube BnsYjHU9PSY) |
 | 2 | Çin | Never put this number in a red envelope in China | 4, "ölüm" kelimesine benzer; 8 iyi | Hazır: chinahighlights.com/festivals/chinese-new-year-gift-giving-etiquette.htm, npr.org/sections/codeswitch/2013/02/08/171480909 |
 | 3 | Portekiz | Never touch the bread first in Portugal | Masaya gelen couvert bedava değil; dokunmazsan genelde ödemezsin | Hazır: idealista.pt/en/news/node/75246, planetware.com/2167058 |
 | 4 | Rusya | Never give an empty wallet in Russia | Boş cüzdan yoksulluk çeker; içine para konur | Hazır: theculturetrip.com (11-superstitions-russians-still-believe), news.itmo.ru/en/news/7301 |
