@@ -16,3 +16,6 @@ Rules for this look: no shake, no punch zoom, no whoosh, no percussive music, da
 ## Shared engine (from 25 Dec 2026)
 New episodes use the shared `lib.js`, `scene.html`, `rend.js`, `audio.py` and `make.sh`; the episode folder holds only `script.py`, `ep.js` and `captions.json`.
 The Japan episode keeps its own copies. Rules, topic queue and steps: `COUNTRY_SERIES.md`.
+
+## Casa Lumi theme (from 26 Dec 2026)
+`THEME=casa` makes `rend.js` load `casa.js` after `lib.js`: night-blue world, orange as the only colour, Lumi and the robe helpers. Without THEME nothing changes for MM. Rules and topics: `toon/japan/`.
