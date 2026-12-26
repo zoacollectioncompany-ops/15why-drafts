@@ -1,6 +1,6 @@
 // run inside an episode folder: node ../../rend.js still [t ...] | node ../../rend.js FROM TO out.mp4
 const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_process');
-(async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/scene.html');await p.addScriptTag({path:'ep.js'});
+(async()=>{const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/scene.html');if(process.env.THEME)await p.addScriptTag({path:__dirname+'/'+process.env.THEME+'.js'});await p.addScriptTag({path:'ep.js'});
 await p.evaluate(()=>Promise.all([document.fonts.load('80px Dela'),document.fonts.load('80px Yusei','酒寿')]));
 const inf=await p.evaluate(t=>setup(t),JSON.parse(fs.readFileSync('vo/timing.json')));
 const F=async(t,q)=>Buffer.from((await p.evaluate(([t,q])=>{render(t);return c.toDataURL('image/jpeg',q)},[t,q])).split(',')[1],'base64');

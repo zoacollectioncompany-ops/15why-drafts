@@ -1,6 +1,6 @@
 // stickmoney drawing library (canvas). An episode defines TITLE, KEY, CUR and mk(); see README.md
 const c=document.getElementById('c'),g=c.getContext('2d',{alpha:false});
-const BG='#101013',D1='#1b1b20',D2='#2a2a31',D3='#45454f',D4='#7a7a86',W='#f6f4ee',K='#101013',G='#35d07f',GD='#0f7a43',GL='#b9f5d3';
+let BG='#101013',D1='#1b1b20',D2='#2a2a31',D3='#45454f',D4='#7a7a86',W='#f6f4ee',K='#101013',G='#35d07f',GD='#0f7a43',GL='#b9f5d3';
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),E=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,p)=>a+(b-a)*p,S=Math.sin,PI=Math.PI;
 function line(p,w=10,col=W,close){g.strokeStyle=col;g.lineWidth=w;g.lineCap=g.lineJoin='round';g.beginPath();p.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));if(close)g.closePath();g.stroke()}
 function poly(p,f,st,w=8){g.beginPath();p.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();if(f){g.fillStyle=f;g.fill()}if(st){g.strokeStyle=st;g.lineWidth=w;g.lineJoin='round';g.stroke()}}
@@ -32,10 +32,10 @@ function man(x,y,s,o={}){const t=T;g.save();g.translate(x,y);g.scale(s*(o.flip?-
  if(!o.nosh)ell(0,4,95,14,'rgba(0,0,0,.35)');
  // back arm + legs
  const leg=(ph,side)=>{let f;if(o.walk!=null){const a=ph,st=o.stride||70;f=[Math.cos(a)*st,-Math.max(0,S(a))*(o.lift||45)]}else f=[side*42,0];const[k,e]=ik(hip,f,80,80,-1);line([hip,k,e],LW,col);line([e,[e[0]+26,e[1]]],LW,col)};
- const arm=(h,b)=>{const[k,e]=ik(sh,[sh[0]+h[0],sh[1]+h[1]],92,92,b);line([sh,k,e],LW,col);return e};
+ const arm=(h,b,q)=>{const a=o.slv?[sh[0]+q*44,sh[1]+24]:sh,[k,e]=ik(a,[a[0]+h[0],a[1]+h[1]],92,92,b);line([a,k,e],LW,col);if(o.slv){const m=[(k[0]+e[0])/2,(k[1]+e[1])/2];line([a,k,m],60,K);line([a,k,m],46,o.slv)}return e};
  const w=o.walk;let aL=o.aL||(w!=null?[Math.cos(w+PI)*70,110]:[-52,140]),aR=o.aR||(w!=null?[Math.cos(w)*70,110]:[52,140]);
  if(o.out==='tourist'){rr(sh[0]-92,sh[1]+4,78,130,24,D3,W,8);line([[sh[0]-80,sh[1]+70],[sh[0]-28,sh[1]+70]],6)}
- leg((w||0)+PI,-1);const eL=arm(aL,o.bL??1);
+ leg((w||0)+PI,-1);const eL=arm(aL,o.bL??1,-1);
  leg(w||0,1);
  line([sh,hip],o.out==='mourn'||o.out==='kimono'?30:34,col);
  if(o.out==='waiter'||o.out==='server'){poly([[hip[0]-46,hip[1]-62],[hip[0]+46,hip[1]-62],[hip[0]+58,hip[1]+62],[hip[0]-58,hip[1]+62]],D3,W,8);line([[hip[0]-46,hip[1]-62],[hip[0]+46,hip[1]-62]],14)}
@@ -43,6 +43,7 @@ function man(x,y,s,o={}){const t=T;g.save();g.translate(x,y);g.scale(s*(o.flip?-
  if(o.out==='mourn')poly([[sh[0]-34,sh[1]+6],[sh[0]+34,sh[1]+6],[hip[0]+66,hip[1]+66],[hip[0]-66,hip[1]+66]],D1,W,9);
  if(o.out==='suit'||o.out==='groom'){poly([[sh[0]-40,sh[1]+6],[sh[0]+40,sh[1]+6],[hip[0]+42,hip[1]+14],[hip[0]-42,hip[1]+14]],D2,W,9);poly([[sh[0]-16,sh[1]+4],[sh[0]+16,sh[1]+4],[sh[0],sh[1]+70]],W);if(o.out==='groom')poly([[sh[0]-24,sh[1]+4],[sh[0]+24,sh[1]+34],[sh[0]+24,sh[1]+4],[sh[0]-24,sh[1]+34]],K);else line([[sh[0],sh[1]+16],[sh[0],sh[1]+58]],12,K)}
  if(o.out==='server')poly([[sh[0]-26,sh[1]+2],[sh[0]+26,sh[1]+34],[sh[0]+26,sh[1]+2],[sh[0]-26,sh[1]+34]],D3,W,6);
+ if(o.body)o.body(sh,hip);   // custom clothes (casa.js robe)
  // head
  const R=98;if(o.out==='bride'){g.fillStyle='rgba(246,244,238,.28)';g.beginPath();g.moveTo(hd[0],hd[1]-R-14);g.quadraticCurveTo(hd[0]-190,hd[1]-20,hd[0]-150,hd[1]+250);g.lineTo(hd[0]+150,hd[1]+250);g.quadraticCurveTo(hd[0]+190,hd[1]-20,hd[0],hd[1]-R-14);g.fill()}
  g.save();g.translate(hd[0],hd[1]);g.rotate(lean*.5+(o.nod||0)*.8+(o.tilt||0));
@@ -51,6 +52,7 @@ function man(x,y,s,o={}){const t=T;g.save();g.translate(x,y);g.scale(s*(o.flip?-
  circ(0,0,R,col,K,7);
  if(o.hair){g.save();g.beginPath();g.arc(0,0,R-3,0,7);g.clip();g.fillStyle=D2;g.beginPath();if(o.hair==='old'){g.rect(-R,-30,26,70);g.rect(R-26,-30,26,70)}else{g.moveTo(-R,-R);g.lineTo(R,-R);g.lineTo(R,-20);g.quadraticCurveTo(30,-30,o.hair==='short'?-10:10,-66);g.quadraticCurveTo(-40,-30,-R,-10)}g.fill();g.restore()}
  if(o.out==='tourist'){g.fillStyle=D3;g.beginPath();g.arc(0,-22,R-2,PI,0);g.closePath();g.fill();g.strokeStyle=K;g.lineWidth=7;g.stroke();rr(20,-34,R+42,20,10,D3,K,7)}
+ if(o.hat)o.hat(R);
  if(o.out==='waiter'){rr(-R-4,-62,2*R+8,34,10,W,K,7);circ(0,-45,11,D3);poly([[-R,-50],[-R-52,-78],[-R-40,-44]],W,K,6);poly([[-R,-44],[-R-58,-30],[-R-34,-14]],W,K,6)}
  const lk=(o.look??.25)*30,ly=(o.lookY||0)*22,ey=2+ly,bl=((t*1+x*.013)%3.1)<.11&&o.eyes!=='happy'&&o.eyes!=='wide';
  for(const q of[-1,1]){const ex=q*34+lk,e=o.eyes||'dot';
@@ -68,7 +70,7 @@ function man(x,y,s,o={}){const t=T;g.save();g.translate(x,y);g.scale(s*(o.flip?-
  if(m==='grin'){g.beginPath();g.arc(lk,my-12,30,0,PI);g.closePath();g.fillStyle=K;g.fill()}
  if(o.tear){const k=(t*.6)%1;ell(-34+lk,ey+26+k*50,7,11,D4)}
  g.restore();
- if(o.hold)o.hold(sh);const eR=arm(aR,o.bR??-1);circ(eR[0],eR[1],17,col);circ(eL[0],eL[1],17,col);if(o.top)o.top(eR,eL);
+ if(o.hold)o.hold(sh);const eR=arm(aR,o.bR??-1,1);circ(eR[0],eR[1],17,col);circ(eL[0],eL[1],17,col);if(o.top)o.top(eR,eL);
  g.restore();return{}}
 // ---- sets
 function bg(col=BG){g.fillStyle=col;g.fillRect(-300,-300,1700,2600)}
