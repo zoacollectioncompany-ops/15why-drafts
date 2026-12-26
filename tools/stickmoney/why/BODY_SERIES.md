@@ -1,0 +1,42 @@
+# 15 WHY? beden serisi (body_never_v1)
+
+Başlangıç: 26 Aralık 2026. Kullanıcı "15 why hep aynı, büyümüyor" dedi; hedef video başına 10.000+ izlenme.
+Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatte ~1.100 izlenme), nesne bölümü E039 %28,4 (~370), 16–23 Aralık efsane soruları %21–35. Money Mechanics'in "Never…" çizgi adam videosu %57,6. Bunlar az sayıda video; işarettir, kanıt değildir.
+
+## Format
+- Herkesin yaptığı TEK gündelik hareket + bedenin İÇİNDE olan şey + belgelenmiş gerçek bir vaka ya da çalışma.
+- Açılış cümlesi: "Never <hareket>." (≤9 kelime, soru değil). Başlık aynı kalıp, 4–8 kelime, soru işareti yok.
+- İskelet: yasak → gerçek kişi/çalışma ne yaşadı → "You see," + bedenin içinde ne oluyor → en çarpıcı an → dürüst ölçü (nadirse "It's rare") + ne yapmalı.
+- 13–17 sn, 42–56 kelime, tek konu. Kokoro af_heart, `--speed 1.12 --gap 0.14`. Videoda takip çağrısı ve quiz yok.
+- Görüntü: siyah zemin, beyaz çizgi adam, renkli tek şey KIRMIZI (bedenin içindeki şey). En az 3 plan içini gösteren röntgen (`bust()`) ya da o organa özel yakın plan olsun. 0. karede başlık + hareket + kırmızı birlikte görünür. 1–2 sn'de bir yeni plan. Sarsıntı, zoom patlaması, whoosh, hook_strong/hook_boost yok. Sayaç ve logo `over()` ile gelir.
+
+## Doğruluk
+- Her olgu için en az 2 kaynak AÇILIR (dergi, üniversite hastanesi, CDC/NHS, büyük haber kurumu). Vaka nadirse videoda söylenir. Yaş, yıl, sonuç uydurulmaz.
+- Teşhis, tedavi, ilaç, kilo ve hamilelik konusu yok. Kan, yara ve ölüm görüntüsü yok. Korkutmak için abartma yok.
+- Açıklamada: `Narration: AI voice. Educational content, not medical advice.`
+
+## Konu sırası
+"Kaynak bulundu" = arama sonucunda güvenilir kaynak var ama sayfa AÇILMADI; yapmadan önce en az 2'sini aç.
+| # | Açılış | İçeride olan | Durum ve kaynak |
+|---|---|---|---|
+| 1 | Never hold in a sneeze like this | Hava boğazı yırtıp göğse sızdı (34 yaş, 2018) | YAPILDI, 2026-12-26 (E041): eurekalert.org/news-releases/702031, NPR 2018 |
+| 2 | Never lick a metal pole in winter | Dilin nemi bir anda donar, çekince deri kopar | Kaynak bulundu: PMC12870143, norwegianscitechnews.com/2026/03/tundra-tongue |
+| 3 | Never fall asleep on your arm like this | Radial sinir sıkışır, bilek düşer | Kaynak bulundu: statpearls.com (Wrist Drop), medschool.umaryland.edu pearls id=1564. "Uyuşan ayak" bölümünden farkı: bilek düşmesi |
+| 4 | Never stare at a solar eclipse | Retinada hilal biçiminde yanık | Kaynak bulundu: mountsinai.org 2017, npr.org 2017/12/07, aao.org |
+| 5 | Never sleep in your contact lenses | Kornea enfeksiyonu, 6 vaka | Kaynak bulundu: cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm, NPR 2016 |
+| 6 | Never clean your ears with this | Kulak çubuğu kiri içeri iter; ABD'de günde ~34 çocuk acile | Kaynak bulundu: nationwidechildrens.org 2017, time.com/4771637 |
+| 7 | Never pop a pimple here | Burun-ağız üçgeni; damarlar kafanın içine bağlanır (çok nadir) | Kaynak bulundu: health.clevelandclinic.org/danger-triangle, nationalgeographic.com |
+
+3'ten az konu kalınca 5 yeni konu bul, kaynağıyla ekle. Önce data.json'da daha önce işlenmediğini doğrula.
+
+## Üretim
+Klasör: `tools/stickmoney/why/E0XX_<konu>/`. Örnek: `E041_never-hold-a-sneeze`.
+1. `script.py` (LINES, SAY, BELLS) → `python3 ../../../cartoon/make_vo.py script.py vo --voice af_heart --speed 1.12 --gap 0.14` ("ADJUST" uyarısı geçersiz).
+2. `ep.js`: TITLE, KEY, mk(). Parçalar `../../lib.js` ve `../body.js`: bust (pres, leak, bulge, pinch, eyes, mouth), air, burst, man, room, glow. Yeni organ gerekince `body.js`'e yeni fonksiyon ekle; var olanı bozma.
+3. `node ../../rend.js still` → `st/` karelerine gözle bak: taşan ya da yüze binen yazı, kenardan kesilen şekil, anlaşılmayan hareket yok.
+4. `../../make.sh out.mp4`, sonra ses −15…−14 LUFS değilse `-c:v copy -af volume=<fark>dB` (E041'de −1,6 dB gerekti). `freeze_` satırı olmamalı.
+5. `captions.json` → caption_check PASS.
+
+## Karar kuralı
+- 48 saatte 200+ görüntülenmede "izlemeye devam" %50+ → aynı tür hareketle 3 bölüm daha. %30 altı → o konu türünü bırak.
+- Format 10 bölüm sabit. 10 bölümde hiçbiri 3.000'i geçmezse kayda `formula_review_needed` yaz.

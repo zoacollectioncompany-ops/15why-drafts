@@ -1,6 +1,7 @@
 // stickmoney drawing library (canvas). An episode defines TITLE, KEY, CUR and mk(); see README.md
 const c=document.getElementById('c'),g=c.getContext('2d',{alpha:false});
-const BG='#101013',D1='#1b1b20',D2='#2a2a31',D3='#45454f',D4='#7a7a86',W='#f6f4ee',K='#101013',G='#35d07f',GD='#0f7a43',GL='#b9f5d3';
+const BG='#101013',D1='#1b1b20',D2='#2a2a31',D3='#45454f',D4='#7a7a86',W='#f6f4ee',K='#101013';
+let G='#35d07f',GD='#0f7a43',GL='#b9f5d3';   // the one accent colour; an episode may reassign it (15 WHY uses red)
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),E=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,p)=>a+(b-a)*p,S=Math.sin,PI=Math.PI;
 function line(p,w=10,col=W,close){g.strokeStyle=col;g.lineWidth=w;g.lineCap=g.lineJoin='round';g.beginPath();p.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));if(close)g.closePath();g.stroke()}
 function poly(p,f,st,w=8){g.beginPath();p.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();if(f){g.fillStyle=f;g.fill()}if(st){g.strokeStyle=st;g.lineWidth=w;g.lineJoin='round';g.stroke()}}
@@ -111,4 +112,5 @@ function render(t){T=t;let i=SH.length-1;while(i&&t<SH[i][0])i--;const a=SH[i][0
  g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;
  if(t<L[1].s-.08){TITLE.forEach((s,i)=>{g.font='100px Dela';const z=Math.min(102,100*990/g.measureText(s).width);txt(s,540,255+i*123,z,i?G:W,'Dela','center',30)})}
  const k=CAP.find(q=>t>=q.s-.03&&t<q.end-.03);
- if(k){g.font='84px Dela';const tx=k.w.map(w=>w.w.replace(/[.,:]$/,'')),sp=26,wd=tx.map(q=>g.measureText(q).width),tot=wd.reduce((a,b)=>a+b)+sp*(tx.length-1),z=Math.min(1,960/tot)*mix(.94,1,E(k.s-.03,k.s+.09,t));at(540,1440,0,z,()=>{let x=-tot/2;tx.forEach((q,j)=>{txt(q,x,0,84,KEY.test(q)?G:W,'Dela','left',24);x+=wd[j]+sp})})}}
+ if(k){g.font='84px Dela';const tx=k.w.map(w=>w.w.replace(/[.,:]$/,'')),sp=26,wd=tx.map(q=>g.measureText(q).width),tot=wd.reduce((a,b)=>a+b)+sp*(tx.length-1),z=Math.min(1,960/tot)*mix(.94,1,E(k.s-.03,k.s+.09,t));at(540,1440,0,z,()=>{let x=-tot/2;tx.forEach((q,j)=>{txt(q,x,0,84,KEY.test(q)?G:W,'Dela','left',24);x+=wd[j]+sp})})}
+ if(typeof over==='function')over(t)}
