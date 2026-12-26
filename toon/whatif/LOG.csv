@@ -1,0 +1,2 @@
+date_utc,slot,episode,topic_no,topic,type,status,video_id,publish_at_utc,duration_s,note
+2026-12-25,S1,WI_20261225_ten-million-by-mistake,1,"$10M refund by mistake",SIR,ready,,,65.6,"whatif_v1; örnek video, kullanıcı incelemesinde; kaynaklar: fortune.com 2022-08-31 crypto-com, engadget cryptocom-72-million-refund, blockworks excel bungle, experian bank error; hook_check PASS (ilk olay 0.7 s, 3 olay, en uzun durağan 1.63 s; 2 render kaldı, 3. geçti); -14.5 LUFS"
