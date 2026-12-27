@@ -25,3 +25,22 @@ function bust(x,y,s,o={}){const pr=o.pres||0,b=(o.bulge||0)*70,sh=pr>.6?S(T*40)*
   line(A,66,K);line(A,46,W);F.forEach(f=>line(f,50,K));circ(hx+112,hy+112,56,W,K,9);F.forEach(f=>line(f,34,W))}
  })}
 function burst(x,y,r,k,s){if(k<=0)return;at(x,y,-.06,k,()=>{const P=[];for(let i=0;i<22;i++){const a=i/22*2*PI,R=i%2?r*.66:r;P.push([Math.cos(a)*R*1.25,S(a)*R])}poly(P,G,K,12);fit(s,0,6,r*.62,r*1.5,K)})}
+// ---- E042 winter / tongue parts (added 27 Dec 2026)
+function snow(u,n=60,a=.55){g.globalAlpha=a;for(let i=0;i<n;i++){const x=(i*137.5)%1100-10+S(u*1.3+i)*14,y=((i*263+u*(90+i%5*25))%2000)-40;circ(x,y,4+i%4*2,W)}g.globalAlpha=1}
+// frosted lamp post; x centre, y0 top (lamp), y1 ground
+function post(x,y0,y1,w=56){rr(x-w/2,y0,w,y1-y0,14,D3,W,10);for(let y=y0+60;y<y1-40;y+=95)line([[x-w/2+10,y],[x-w/2+22,y+26]],6,W);
+ poly([[x-70,y0],[x+70,y0],[x+44,y0-80],[x-44,y0-80]],D2,W,9);glow(x,y0+20,140,.12);rr(x-w,y1-24,2*w,24,8,D3,W,8)}
+// tongue sticking out of a mouth at (mx,my) towards +x, length len
+function tongueOut(mx,my,len,th=46){g.beginPath();g.moveTo(mx,my-th/2);g.lineTo(mx+len-th/2,my-th/2);g.arc(mx+len-th/2,my,th/2,-PI/2,PI/2);g.lineTo(mx,my+th/2);g.closePath();g.fillStyle=G;g.fill();g.strokeStyle=K;g.lineWidth=8;g.stroke();line([[mx+10,my],[mx+len-th*.8,my]],5,GD)}
+// metal slab close-up (top surface at y)
+function slab(x,y,w,h=260,frost=1){rr(x-w/2,y,w,h,18,D3,W,12);for(let i=0;i<5;i++)line([[x-w/2+60+i*w/5,y+40],[x-w/2+120+i*w/5,y+h-40]],8,D4);if(frost>0){g.globalAlpha=frost;for(let i=0;i<14;i++){const fx=x-w/2+40+i*(w-80)/13;line([[fx,y+6],[fx+10,y+24]],5,W)}g.globalAlpha=1}}
+// big tongue seen from the side, resting on a surface at y; lift raises it; tear marks a missing patch
+function bigTongue(x,y,w,h,lift=0,o={}){const yb=y-lift;g.beginPath();g.moveTo(x-w/2,yb);g.lineTo(x+w/2-h/2,yb);g.quadraticCurveTo(x+w/2,yb,x+w/2,yb-h/2);g.quadraticCurveTo(x+w/2,yb-h,x+w/2-h/2,yb-h);g.lineTo(x-w/2,yb-h*.9);g.closePath();g.fillStyle=o.cold?mixc(o.cold):G;g.fill();g.strokeStyle=K;g.lineWidth=10;g.stroke();
+ line([[x-w/2+30,yb-h*.55],[x+w/2-h*.7,yb-h*.6]],7,GD);for(let i=0;i<7;i++)circ(x-w/2+60+i*(w-140)/6,yb-h*.8+(i%2)*10,6,GL)}
+function mixc(k){const a=[255,90,60],b=[200,210,225];return `rgb(${a.map((v,i)=>Math.round(mix(v,b[i],k))).join(',')})`}
+// ice crystals along a line from x0 to x1 at y, k 0..1 grows
+function ice(x0,x1,y,k){if(k<=0)return;const n=12;for(let i=0;i<n;i++){const z=E(i/n*.6,i/n*.6+.4,k);if(z<=0)continue;const cx=mix(x0,x1,(i+.5)/n),r=26*z;for(let a=0;a<3;a++){const an=a*PI/3;line([[cx-Math.cos(an)*r,y-S(an)*r],[cx+Math.cos(an)*r,y+S(an)*r]],7,W)}}
+ g.globalAlpha=.7*k;rr(x0,y-10,x1-x0,20,8,W);g.globalAlpha=1}
+// cup tilted by a (radians) pouring water from its lip when pour>0
+function cup(x,y,a,pour,u){at(x,y,a,1,()=>{poly([[-60,-80],[60,-80],[46,80],[-46,80]],D2,W,10);ell(0,-80,60,16,D3,W,8);line([[60,-30],[96,-30],[96,30],[50,30]],12)});
+ if(pour>0){const lx=x+Math.cos(a)*-60-S(a)*-80,ly=y+S(a)*-60+Math.cos(a)*-80;g.globalAlpha=.8*pour;for(let i=0;i<5;i++){const ph=(u*2.5+i/5)%1;circ(lx-8+S(i*3)*10,ly+ph*260,9-ph*3,W)}line([[lx,ly],[lx-6,ly+240*pour]],8,W);g.globalAlpha=1}}

@@ -20,7 +20,7 @@ Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatt
 | # | Açılış | İçeride olan | Durum ve kaynak |
 |---|---|---|---|
 | 1 | Never hold in a sneeze like this | Hava boğazı yırtıp göğse sızdı (34 yaş, 2018) | YAPILDI, 2026-12-26 (E041): eurekalert.org/news-releases/702031, NPR 2018 |
-| 2 | Never lick a metal pole in winter | Dilin nemi bir anda donar, çekince deri kopar | Kaynak bulundu: PMC12870143, norwegianscitechnews.com/2026/03/tundra-tongue |
+| 2 | Never lick a metal pole in winter | Dilin nemi bir anda donar, çekince deri kopar | YAPILDI, 2026-12-27 (E042): PMC12870143, eurekalert.org/news-releases/1118538 |
 | 3 | Never fall asleep on your arm like this | Radial sinir sıkışır, bilek düşer | Kaynak bulundu: statpearls.com (Wrist Drop), medschool.umaryland.edu pearls id=1564. "Uyuşan ayak" bölümünden farkı: bilek düşmesi |
 | 4 | Never stare at a solar eclipse | Retinada hilal biçiminde yanık | Kaynak bulundu: mountsinai.org 2017, npr.org 2017/12/07, aao.org |
 | 5 | Never sleep in your contact lenses | Kornea enfeksiyonu, 6 vaka | Kaynak bulundu: cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm, NPR 2016 |
