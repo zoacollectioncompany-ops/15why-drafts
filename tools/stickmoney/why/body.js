@@ -44,3 +44,27 @@ function ice(x0,x1,y,k){if(k<=0)return;const n=12;for(let i=0;i<n;i++){const z=E
 // cup tilted by a (radians) pouring water from its lip when pour>0
 function cup(x,y,a,pour,u){at(x,y,a,1,()=>{poly([[-60,-80],[60,-80],[46,80],[-46,80]],D2,W,10);ell(0,-80,60,16,D3,W,8);line([[60,-30],[96,-30],[96,30],[50,30]],12)});
  if(pour>0){const lx=x+Math.cos(a)*-60-S(a)*-80,ly=y+S(a)*-60+Math.cos(a)*-80;g.globalAlpha=.8*pour;for(let i=0;i<5;i++){const ph=(u*2.5+i/5)%1;circ(lx-8+S(i*3)*10,ly+ph*260,9-ph*3,W)}line([[lx,ly],[lx-6,ly+240*pour]],8,W);g.globalAlpha=1}}
+// ---- E043 arm / radial nerve parts (added 28 Dec 2026)
+// office chair side view: seat top at (x,y), back on the left side, backrest top at y-ht
+function chair(x,y,s=1,ht=330){at(x,y,0,s,()=>{rr(-150,-10,300,40,14,D3,W,9);rr(-170,-ht,40,ht+20,14,D3,W,9);line([[0,30],[0,150]],18,W);line([[-110,170],[110,170]],14,W);circ(-110,182,14,D3,W,6);circ(110,182,14,D3,W,6)})}
+// sleeper sitting on the chair above, facing right, right arm hung back over the backrest
+// o.nerve 0..1 shows the red nerve on the upper arm, o.press glows the pressure point, o.z shows Zz
+function sleeper(x,y,s=1,o={}){at(x,y,0,s,()=>{const hip=[-40,-40],sh=[-90,-300],hd=[-30,-400];
+ const top=[-150,-330],el=[-205,-300],wr=[-215,-140],hn=[-200,-60];
+ line([hip,[140,-40],[150,140],[190,140]],24);line([sh,top,el],24);line([el,wr],24);line([wr,hn],20);
+ line([sh,hip],34);line([sh,[40,-200],[120,-170]],24);
+ if(o.nerve>0){g.globalAlpha=o.nerve;line([sh,top,el,wr],9,G);g.globalAlpha=1;if(o.press>0){glow(top[0],top[1]+12,90*o.press,.25);circ(top[0],top[1]+12,16*o.press,G,K,4)}}
+ at(hd[0],hd[1],.35,1,()=>{circ(0,0,98,W,K,7);g.strokeStyle=K;g.lineWidth=10;g.lineCap='round';for(const q of[-1,1]){g.beginPath();g.arc(q*34+10,-6,16,PI*.1,PI*.9);g.stroke()}line([[0,44],[34,40]],8,K)});
+ if(o.z){g.globalAlpha=.85;for(let i=0;i<3;i++){const ph=(T*.6+i/3)%1;txt('z',70+ph*70,-470-ph*80,30+ph*26,W,'Dela','center',8)}g.globalAlpha=1}})}
+// big arm close-up, shoulder at left (x0), elbow at right (x1), centre line y; nerve spiral drawn up to k (0..1)
+function armXray(x0,x1,y,k=1,o={}){const h=150;rr(x0,y-h,x1-x0,2*h,h,D1,W,12);
+ // humerus
+ g.beginPath();g.moveTo(x0+70,y-38);g.lineTo(x1-90,y-30);g.quadraticCurveTo(x1-40,y-70,x1-30,y-20);g.quadraticCurveTo(x1-20,y+40,x1-70,y+44);g.lineTo(x0+70,y+38);g.quadraticCurveTo(x0+20,y+70,x0+20,y);g.quadraticCurveTo(x0+20,y-70,x0+70,y-38);g.fillStyle=W;g.fill();g.strokeStyle=K;g.lineWidth=7;g.stroke();
+ const N=120,P=[];for(let i=0;i<=N;i++){const t=i/N,xx=mix(x0+30,x1-60,t),ph=E(.25,.75,t)*PI*2+PI/2,yy=y+Math.cos(ph)*70*(t>.25&&t<.75?1:.9)*(t<.2?t/.2:t>.85?(1-t)/.15:1);P.push([xx,yy,S(ph)])}
+ const n=Math.floor(N*k);for(let i=1;i<=n;i++){const a=P[i-1],b=P[i],front=b[2]<=0||i<N*.25||i>N*.75;g.globalAlpha=front?1:.45;line([[a[0],a[1]],[b[0],b[1]]],front?16:12,front?G:GD)}g.globalAlpha=1;
+ if(o.press>0){const px=mix(x0,x1,.5);rr(px-70,y-h-150+60*o.press,140,170,16,D3,W,9);glow(px,y-30,160*o.press,.2)}
+ return P}
+// signal dots travelling along path P (from arm close-up) blocked after fraction stop
+function signals(P,u,stop=1,n=7){for(let i=0;i<n;i++){const f=((u*.55+i/n)%1);if(f>stop)continue;const q=P[Math.floor(f*(P.length-1))];circ(q[0],q[1],13,W,G,5)}}
+// forearm + hand side view; wrist at (x,y); droop angle a (0 straight, ~1.2 hanging)
+function hand(x,y,a,s=1){at(x,y,0,s,()=>{rr(-560,-46,560,92,46,D1,W,10);at(0,0,a,1,()=>{rr(-20,-50,190,100,44,D1,W,10);for(let i=0;i<3;i++)line([[150,-30+i*28],[230,-26+i*28+a*14]],26,W);line([[60,-44],[130,-86]],24,W)});circ(0,0,20,G,K,5)})}
