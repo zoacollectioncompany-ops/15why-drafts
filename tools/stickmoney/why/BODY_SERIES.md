@@ -3,10 +3,12 @@
 Başlangıç: 26 Aralık 2026. Kullanıcı "15 why hep aynı, büyümüyor" dedi; hedef video başına 10.000+ izlenme.
 Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatte ~1.100 izlenme), nesne bölümü E039 %28,4 (~370), 16–23 Aralık efsane soruları %21–35. Money Mechanics'in "Never…" çizgi adam videosu %57,6. Bunlar az sayıda video; işarettir, kanıt değildir.
 
+**29 Aralık 2026'dan itibaren önce `tools/hook/HOOK3.md` (ilk 3 saniye kuralı, ZORUNLU): açılış, konu kapısı ve konu sırası oradadır. Vaka ya da çalışma 3. cümleden önce anlatılmaz.**
+
 ## Format
 - Herkesin yaptığı TEK gündelik hareket + bedenin İÇİNDE olan şey + belgelenmiş gerçek bir vaka ya da çalışma.
 - Açılış cümlesi: "Never <hareket>." (≤9 kelime, soru değil). Başlık aynı kalıp, 4–8 kelime, soru işareti yok.
-- İskelet: yasak → gerçek kişi/çalışma ne yaşadı → "You see," + bedenin içinde ne oluyor → en çarpıcı an → dürüst ölçü (nadirse "It's rare") + ne yapmalı.
+- İskelet: yasak → bedenine ne olabileceği (2. cümle, "you") → gerçek kişi/çalışma ne yaşadı → "You see," + bedenin içinde ne oluyor → en çarpıcı an → dürüst ölçü (nadirse "It's rare") + ne yapmalı.
 - 13–17 sn, 42–56 kelime, tek konu. Kokoro af_heart, `--speed 1.12 --gap 0.14`. Videoda takip çağrısı ve quiz yok.
 - Görüntü: siyah zemin, beyaz çizgi adam, renkli tek şey KIRMIZI (bedenin içindeki şey). En az 3 plan içini gösteren röntgen (`bust()`) ya da o organa özel yakın plan olsun. 0. karede başlık + hareket + kırmızı birlikte görünür. 1–2 sn'de bir yeni plan. Sarsıntı, zoom patlaması, whoosh, hook_strong/hook_boost yok. Sayaç ve logo `over()` ile gelir.
 

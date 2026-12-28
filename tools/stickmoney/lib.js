@@ -98,7 +98,7 @@ function table(x,y,w,h=230){line([[x-w*.38,y],[x-w*.38,y+h]],16);line([[x+w*.38,
 function plate(x,y,s){at(x,y,0,s,()=>{ell(0,0,120,30,W,K,6);ell(0,-4,78,17,D4);line([[-160,-20],[-160,22]],8);line([[160,-20],[160,22]],8)})}
 // end card: signpost + FOLLOW pill. done = countries already covered, last arm is always "NEXT ?"
 function follow(u,p,done){cam(p,1,1.05,()=>{bg();glow(540,760,850,.18);floor(1230,D1,D4);
- line([[760,1230],[760,560]],30);const A=[...done,'NEXT ?'];A.forEach((s,i)=>{const k=E(i*.12,.25+i*.12,u),y=640+i*135,n=i==A.length-1;at(760,y,(i%2?1:-1)*.03,k,()=>{poly([[-185,-50],[150,-50],[205,0],[150,50],[-185,50]],n?W:D2,n?K:W,8);txt(s,-14,2,s.length>8?42:50,n?K:W)})});
+ line([[760,1230],[760,560]],30);const A=[...done,'NEXT ?'];A.forEach((s,i)=>{const k=E(i*.12,.25+i*.12,u),y=640+i*135,n=i==A.length-1;at(760,y,(i%2?1:-1)*.03,k,()=>{poly([[-185,-50],[150,-50],[205,0],[150,50],[-185,50]],n?W:D2,n?K:W,8);txt(s,-14,2,s.length>7?42:50,n?K:W)})});
  man(mix(-120,310,E(0,.8,u)),1245,1.35,{out:'tourist',...(u<.8?{walk:u*9}:{}),eyes:u>.8?'happy':'dot',mouth:'grin',look:.6,aR:u>.8?[165,20]:[90,90],bR:-1});
  const z=E(.05,.3,u)*(1+.03*S(u*6));at(540,370,0,z,()=>{rr(-300,-85,600,170,85,W,K,8);txt('FOLLOW',0,6,104,K)})})}
 let T=0,TM,L,W0;

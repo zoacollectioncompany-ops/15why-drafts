@@ -3,11 +3,13 @@
 Kullanıcı kararı, 25 Aralık 2026: Money Mechanics'te artık yalnız bu tarz yapılır; önceki para hikâyesi / çizgi film (cartoon_v2) formatı kapandı.
 Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmesi ve 23 beğeni aldı (kanalın en yükseği). Tek videodur; kanıt değil, güçlü işarettir.
 
+**29 Aralık 2026'dan itibaren önce `tools/hook/HOOK3.md` (ilk 3 saniye kuralı, ZORUNLU): açılış, konu kapısı ve konu sırası oradadır.**
+
 ## Format
 - Tek ülke, tek para kuralı, tek neden. İkinci âdet eklenmez (kullanıcı ilk videoda "bir sürü konu değinilmiş" dedi).
 - 22–32 sn, 75–105 kelime, Kokoro am_michael, `--speed 1.2 --gap 0.16`. make_vo'nun "ADJUST" uyarısı (55–66 sn) burada geçersiz.
 - Açılış cümlesi: "Never <gündelik hareket> in <ülke>." İzleyicinin seyahatte gerçekten yapacağı bir hareket olmalı. Soru yok.
-- İskelet: yasak → hareketi yapınca ne olur (izleyici "you") → "You see," + gerçek neden → bedeli (somut rakam ya da utanç) → doğrusu ne → takip çağrısı.
+- İskelet: yasak → BEDELİ (2. cümle, "you") → ikinci düğüm → "You see," + gerçek neden → doğrusu ne → takip çağrısı.
 - Son cümle hem seste hem ekranda: "Follow, so you don't get the next country wrong." (`follow()` kartı, tabelada yapılan son 2 ülke + NEXT ?).
 - Görüntü: siyah zemin, beyaz çizgi adamlar, renkli tek şey yeşil para. Sarsıntı, ani zoom, whoosh, vurmalı müzik yok. 0. karede başlık + para + hareket birlikte görünür. 1,5–3 sn'de bir yeni plan.
 - Başlık: "Never ... in <Country>" + " #shorts", 4–10 kelime. Ekran başlığı 2 satır (TITLE).
@@ -30,7 +32,7 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 | 6 | Hindistan | Never give a round number at an Indian wedding | 500 değil 501: sıfır son, bir başlangıç | Hazır: tribuneindia.com (7-reasons...599818), journeys.dartmouth.edu/folklorearchive (superstition-16) |
 | 7 | İran | Never believe "it's free" in an Iranian shop | Taarof: nezaket reddi, yine de ödenir | Hazır: theculturalatlas.org/iranian-culture/iranian-culture-etiquette, theculturetrip.com (breakdown-tarof-iran-navigate) |
 | 8 | İtalya | Never call this line on an Italian bill a tip | Coperto: oturma ücreti, bahşiş değil | Hazır: thelocal.it/20240612, solosophie.com/?p=31894 |
-| 9 | Güney Kore | Never hand over money with one hand in Korea | İki el saygı işareti | Hazır: koreabybike.com/tips/culture/etiquette-in-korea, stripes.com/living/how-to-hand-it-to-you-1.64197 (köken iddiası tek kaynakta) |
+| 9 | Güney Kore | Never pay like this in Korea | İki el saygı işareti | VİDEO HAZIR, 2026-12-29 (`MM_20261229_A_never-pay-like-this-korea`): koreabybike.com/tips/culture/etiquette-in-korea, stripes.com/living/how-to-hand-it-to-you-1.64197 (köken iddiası tek kaynakta) |
 | 10 | Almanya | Never leave the tip on the table in Germany | Tutar garsona söylenir | Hazır: berlin.de (tipping.en), ricksteves.com/travel-tips/money/tipping-in-europe. Japonya'ya çok benzer, en sona |
 | 11 | Myanmar | Never fold a dollar before you go to Myanmar | Kırışık dolar reddedilir | 1 kaynak, 2013: npr.org/sections/money/2013/05/10/182309623. Güncelliğini doğrula |
 | 12 | Kamboçya | Never accept a torn dollar in Cambodia | Yırtık dolar geri alınmaz | 1 kaynak: movetocambodia.com (cambodia-scams-us-dollar...). 11 ile art arda yapma |
