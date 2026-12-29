@@ -68,3 +68,16 @@ function armXray(x0,x1,y,k=1,o={}){const h=150;rr(x0,y-h,x1-x0,2*h,h,D1,W,12);
 function signals(P,u,stop=1,n=7){for(let i=0;i<n;i++){const f=((u*.55+i/n)%1);if(f>stop)continue;const q=P[Math.floor(f*(P.length-1))];circ(q[0],q[1],13,W,G,5)}}
 // forearm + hand side view; wrist at (x,y); droop angle a (0 straight, ~1.2 hanging)
 function hand(x,y,a,s=1){at(x,y,0,s,()=>{rr(-560,-46,560,92,46,D1,W,10);at(0,0,a,1,()=>{rr(-20,-50,190,100,44,D1,W,10);for(let i=0;i<3;i++)line([[150,-30+i*28],[230,-26+i*28+a*14]],26,W);line([[60,-44],[130,-86]],24,W)});circ(0,0,20,G,K,5)})}
+// ---- E044 ear / cotton swab parts (added 29 Dec 2026)
+// cotton swab, tip at (x,y), pointing left (angle a), length len
+function swab(x,y,a=0,len=300,s=1){at(x,y,a,s,()=>{line([[30,0],[len,0]],12,W);ell(0,0,38,20,W,K,5);ell(len+20,0,38,20,W,K,5)})}
+// ear on the side of a head at (x,y), facing right; red marks the canal
+function earSide(x,y,s=1){at(x,y,0,s,()=>{g.beginPath();g.ellipse(14,0,34,58,0,-PI/2,PI/2);g.fillStyle=W;g.fill();g.strokeStyle=K;g.lineWidth=7;g.stroke();circ(10,4,11,G,K,4)})}
+// x-ray ear canal: opening at x0 (left), eardrum at x1, centre y; o.wax x-position (null = none), o.swab tip x, o.bulge 0..1, o.arrows (out-flow 0..1)
+function earXray(x0,x1,y,o={}){const h=110;rr(x0-120,y-330,x1-x0+300,660,90,D1,D3,8);
+ g.beginPath();g.moveTo(x0-120,y-h);g.bezierCurveTo(mix(x0,x1,.3),y-h-30,mix(x0,x1,.7),y-h+30,x1,y-h*.7);g.lineTo(x1,y+h*.7);g.bezierCurveTo(mix(x0,x1,.7),y+h+20,mix(x0,x1,.3),y+h-30,x0-120,y+h);g.closePath();g.fillStyle=BG;g.fill();g.strokeStyle=W;g.lineWidth=10;g.stroke();
+ const b=(o.bulge||0)*40;g.beginPath();g.moveTo(x1,y-h*.75);g.quadraticCurveTo(x1+b,y,x1,y+h*.75);g.lineWidth=18;g.strokeStyle=G;g.stroke();
+ g.globalAlpha=.55;at(x1+150,y,0,1,()=>{g.beginPath();for(let i=0;i<60;i++){const t=i/59*PI*5,r=60-i*.9;g.lineTo(Math.cos(t)*r,S(t)*r)}g.strokeStyle=GD;g.lineWidth=12;g.stroke()});g.globalAlpha=1;
+ if(o.arrows>0){g.globalAlpha=o.arrows;for(let i=0;i<3;i++){const ax=mix(x1-80,x0,((T*.5+i/3)%1));poly([[ax-34,y-h-50],[ax+10,y-h-74],[ax+10,y-h-26]],W)}g.globalAlpha=1}
+ if(o.wax!=null){const wx=o.wax,sq=o.squash||0;for(let i=0;i<5;i++){ell(wx+(i%3-1)*26*(1-sq*.5),y+(i-2)*22,30-sq*6,28,D4,K,5)}}
+ if(o.swab!=null)swab(o.swab,y,PI,520)}

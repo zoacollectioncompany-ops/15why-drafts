@@ -24,7 +24,7 @@ Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatt
 | 3 | Never fall asleep on your arm like this | Radial sinir kol kemiğine sıkışır, bilek düşer (Saturday night palsy) | YAPILDI, 2026-12-28 (E043): JETem 2018 vaka (doaj caec7b37), NHS Borders radial neuropathy |
 | 4 | Never stare at a solar eclipse | Retinada hilal biçiminde yanık | Kaynak bulundu: mountsinai.org 2017, npr.org 2017/12/07, aao.org |
 | 5 | Never sleep in your contact lenses | Kornea enfeksiyonu, 6 vaka | Kaynak bulundu: cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm, NPR 2016 |
-| 6 | Never clean your ears with this | Kulak çubuğu kiri içeri iter; ABD'de günde ~34 çocuk acile | Kaynak bulundu: nationwidechildrens.org 2017, time.com/4771637 |
+| 6 | Never clean your ears like this | Kulak çubuğu kiri içeri iter, kulak zarını zedeleyebilir; ABD'de günde ~34 çocuk acile (1990–2010) | YAPILDI, 2026-12-29 (E044, hook3_v1): nationwidechildrens.org 2017, michiganmedicine.org |
 | 7 | Never pop a pimple here | Burun-ağız üçgeni; damarlar kafanın içine bağlanır (çok nadir) | Kaynak bulundu: health.clevelandclinic.org/danger-triangle, nationalgeographic.com |
 
 3'ten az konu kalınca 5 yeni konu bul, kaynağıyla ekle. Önce data.json'da daha önce işlenmediğini doğrula.
