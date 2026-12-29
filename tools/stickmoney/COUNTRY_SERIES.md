@@ -29,7 +29,7 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 | 5 | Japonya | Never hand cash to a cashier in Japan | Para tepsiye konur | Hazır: japantimes.co.jp/news/2015/05/23/reference/change-trays, explore.com/1636072 |
 | 6 | Hindistan | Never give a round number at an Indian wedding | 500 değil 501: sıfır son, bir başlangıç | Hazır: tribuneindia.com (7-reasons...599818), journeys.dartmouth.edu/folklorearchive (superstition-16) |
 | 7 | İran | Never believe "it's free" in an Iranian shop | Taarof: nezaket reddi, yine de ödenir | Hazır: theculturalatlas.org/iranian-culture/iranian-culture-etiquette, theculturetrip.com (breakdown-tarof-iran-navigate) |
-| 8 | İtalya | Never call this line on an Italian bill a tip | Coperto: oturma ücreti, bahşiş değil | Hazır: thelocal.it/20240612, solosophie.com/?p=31894 |
+| 8 | İtalya | Never call this line on an Italian bill a tip | Coperto: oturma ücreti, bahşiş değil | YAPILDI, 2026-12-30 (YouTube HijHlWqgaVs; "Never tip 20% in Italy", hook3_v1) |
 | 9 | Güney Kore | Never hand over money with one hand in Korea | İki el saygı işareti | YAPILDI, 2026-12-29 (YouTube vyQdm75plp0; "Never pay like this in Korea", hook3_v1) |
 | 10 | Almanya | Never leave the tip on the table in Germany | Tutar garsona söylenir | Hazır: berlin.de (tipping.en), ricksteves.com/travel-tips/money/tipping-in-europe. Japonya'ya çok benzer, en sona |
 | 11 | Myanmar | Never fold a dollar before you go to Myanmar | Kırışık dolar reddedilir | 1 kaynak, 2013: npr.org/sections/money/2013/05/10/182309623. Güncelliğini doğrula |
