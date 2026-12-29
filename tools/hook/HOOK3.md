@@ -58,4 +58,6 @@ Kaynak kuralı aynı: yapmadan önce en az 2 sayfa açılır. Tutmazsa sıradaki
 |---|---|---|
 | Money Mechanics | Kore tek elle ödeme (HAZIR) → İtalya hesaptaki "coperto" → Almanya bahşişi masaya bırakma → Japonya parayı kasiyerin eline verme | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
 | 15 WHY? | Kulak çubuğu → burun çevresindeki sivilceyi sıkmak → göz ovuşturmak → bacak bacak üstüne atmak → tırnak yemek (son üçünün kaynağı henüz aranmadı) | Güneş tutulması, kontak lensle uyumak (herkes yapmıyor) |
-| Casa Lumi | Pirince dik çubuk → çubuktan çubuğa yemek vermek → gece ıslık → gece tırnak kesmek → kendi içkini doldurmak | Yeşil ışık türü bilgi konuları, okul temizliği, dördüncü kat, tuvalet terliği |
+| Casa Lumi | Pirince dik çubuk → çubuktan çubuğa yemek vermek → gece ıslık → gece tırnak kesmek → kendi içkini doldurmak | Okul temizliği, dördüncü kat, tuvalet terliği |
+
+**Casa Lumi, karar bekleyen tür (29 Aralık 2026):** "Yeşil ışık mavi" türü (izleyicinin de her gün kullandığı şeyin Japonya'daki şaşırtıcı anlamı) 24 saatte %57,6 kaldı, 1.050 izlenme. 48 saat ölçümü 30 Aralık 12:30 UTC'de dolar; oraya kadar sıra yukarıdaki gibidir. %50 ve üstü kalırsa bu türden 3 konu "never do this" konularıyla dönüşümlü eklenir. Tek video: işaret, kanıt değil.
