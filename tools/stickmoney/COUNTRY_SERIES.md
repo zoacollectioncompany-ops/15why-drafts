@@ -31,7 +31,7 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 | 7 | İran | Never believe "it's free" in an Iranian shop | Taarof: nezaket reddi, yine de ödenir | Hazır: theculturalatlas.org/iranian-culture/iranian-culture-etiquette, theculturetrip.com (breakdown-tarof-iran-navigate) |
 | 8 | İtalya | Never call this line on an Italian bill a tip | Coperto: oturma ücreti, bahşiş değil | YAPILDI, 2026-12-30 (YouTube HijHlWqgaVs; "Never tip 20% in Italy", hook3_v1) |
 | 9 | Güney Kore | Never hand over money with one hand in Korea | İki el saygı işareti | YAPILDI, 2026-12-29 (YouTube vyQdm75plp0; "Never pay like this in Korea", hook3_v1) |
-| 10 | Almanya | Never leave the tip on the table in Germany | Tutar garsona söylenir | Hazır: berlin.de (tipping.en), ricksteves.com/travel-tips/money/tipping-in-europe. Japonya'ya çok benzer, en sona |
+| 10 | Almanya | Never leave the tip on the table in Germany | Tutar garsona söylenir | YAPILDI, 2026-12-31 (YouTube VVQdvDmWdK4; "Never tip like this in Germany", hook3_v1) |
 | 11 | Myanmar | Never fold a dollar before you go to Myanmar | Kırışık dolar reddedilir | 1 kaynak, 2013: npr.org/sections/money/2013/05/10/182309623. Güncelliğini doğrula |
 | 12 | Kamboçya | Never accept a torn dollar in Cambodia | Yırtık dolar geri alınmaz | 1 kaynak: movetocambodia.com (cambodia-scams-us-dollar...). 11 ile art arda yapma |
 | 13 | Rusya | Never pay a Russian cashier hand to hand | Para kötü enerji taşır inancı | 1 kaynak: rbth.com/articles/2010/09/08. 4 ve 5 ile aralık bırak |
