@@ -25,7 +25,7 @@ Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatt
 | 4 | Never stare at a solar eclipse | Retinada hilal biçiminde yanık | Kaynak bulundu: mountsinai.org 2017, npr.org 2017/12/07, aao.org |
 | 5 | Never sleep in your contact lenses | Kornea enfeksiyonu, 6 vaka | Kaynak bulundu: cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm, NPR 2016 |
 | 6 | Never clean your ears like this | Kulak çubuğu kiri içeri iter, kulak zarını zedeleyebilir; ABD'de günde ~34 çocuk acile (1990–2010) | YAPILDI, 2026-12-29 (E044, hook3_v1): nationwidechildrens.org 2017, michiganmedicine.org |
-| 7 | Never pop a pimple here | Burun-ağız üçgeni; damarlar kafanın içine bağlanır (çok nadir) | Kaynak bulundu: health.clevelandclinic.org/danger-triangle, nationalgeographic.com |
+| 7 | Never pop a pimple right here | Burun-ağız üçgeni; damarlar göz arkasındaki büyük toplardamar boşluğuna bağlanır (çok nadir) | YAPILDI, 2026-12-30 (E045, hook3_v1): health.clevelandclinic.org/danger-triangle, henryford.com 2026/01 |
 
 3'ten az konu kalınca 5 yeni konu bul, kaynağıyla ekle. Önce data.json'da daha önce işlenmediğini doğrula.
 

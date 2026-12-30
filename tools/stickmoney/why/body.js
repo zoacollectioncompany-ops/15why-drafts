@@ -81,3 +81,19 @@ function earXray(x0,x1,y,o={}){const h=110;rr(x0-120,y-330,x1-x0+300,660,90,D1,D
  if(o.arrows>0){g.globalAlpha=o.arrows;for(let i=0;i<3;i++){const ax=mix(x1-80,x0,((T*.5+i/3)%1));poly([[ax-34,y-h-50],[ax+10,y-h-74],[ax+10,y-h-26]],W)}g.globalAlpha=1}
  if(o.wax!=null){const wx=o.wax,sq=o.squash||0;for(let i=0;i<5;i++){ell(wx+(i%3-1)*26*(1-sq*.5),y+(i-2)*22,30-sq*6,28,D4,K,5)}}
  if(o.swab!=null)swab(o.swab,y,PI,520)}
+// ---- E045 face / danger-triangle parts (added 30 Dec 2026)
+// big front face, centre (x,y), radius R; o.wince, o.happy, o.xray (0..1 fades face to show inside), o.tri (0..1 draws triangle), o.pimple (size 0..1)
+function bigFace(x,y,R,o={}){const s=R/300;at(x,y,0,s,()=>{
+ circ(0,0,300,o.xray?mixc2(o.xray):W,K,12);
+ const w=o.wince||0,hp=o.happy;
+ for(const q of[-1,1]){const ex=q*105,ey=-40;
+  if(w>.5){line([[ex-40,ey-10],[ex,ey+6],[ex+40,ey-10]].map(p=>[p[0],p[1]]),14,K);line([[ex-55*q*-1-0,ey-70],[ex+50*q*-1,ey-52]],14,K)}
+  else if(hp){g.strokeStyle=K;g.lineWidth=14;g.lineCap='round';g.beginPath();g.arc(ex,ey+10,30,PI*1.1,PI*1.9);g.stroke()}
+  else{circ(ex,ey,22,K);line([[ex-45,ey-70],[ex+40,ey-75]],12,K)}}
+ line([[0,-10],[-22,90],[12,96]],12,K);
+ if(w>.5)ell(0,170,40,30,K);else if(hp){g.strokeStyle=K;g.lineWidth=14;g.beginPath();g.arc(0,120,70,PI*.2,PI*.8);g.stroke()}else line([[-60,175],[60,175]],12,K);
+ if(o.tri>0){const P=[[0,-70],[-95,185],[95,185]];g.setLineDash([26,18]);g.globalAlpha=o.tri;line([...P,P[0]],12,G);g.setLineDash([]);g.globalAlpha=1}
+ if(o.pimple>0)circ(-62,95,22*o.pimple,G,K,6)})}
+function mixc2(k){const v=Math.round(mix(246,40,k));return `rgb(${v},${v},${Math.round(mix(238,46,k))})`}
+// finger tip (thick rounded line) from bottom ending at (x,y)
+function finger(x,y,a,len=420,w=58){at(x,y,a,1,()=>{line([[0,0],[0,len]],w,W);line([[0,0],[0,len]],w-16,W);g.strokeStyle=K;g.lineWidth=6;g.beginPath();g.arc(0,0,w/2,PI,0);g.stroke();line([[-w/2,0],[-w/2,len]],6,K);line([[w/2,0],[w/2,len]],6,K)})}
