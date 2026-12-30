@@ -35,6 +35,11 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 | 11 | Myanmar | Never fold a dollar before you go to Myanmar | Kırışık dolar reddedilir | 1 kaynak, 2013: npr.org/sections/money/2013/05/10/182309623. Güncelliğini doğrula |
 | 12 | Kamboçya | Never accept a torn dollar in Cambodia | Yırtık dolar geri alınmaz | 1 kaynak: movetocambodia.com (cambodia-scams-us-dollar...). 11 ile art arda yapma |
 | 13 | Rusya | Never pay a Russian cashier hand to hand | Para kötü enerji taşır inancı | 1 kaynak: rbth.com/articles/2010/09/08. 4 ve 5 ile aralık bırak |
+| 14 | Almanya | Never throw this bottle away in Germany | Pfand: tek kullanımlık şişe/kutuda €0,25 depozito, marketteki makineye iade (kapı: herkes şişe atıyor) | Hazır (30 Ara açıldı): allaboutberlin.com/guides/pfand-bottles, uni-wuppertal.de bottle-deposit-system-in-germany |
+| 15 | Hollanda | Never count on your credit card in the Netherlands | Çoğu market/NS kredi kartı almaz; banka kartı (Maestro/PIN) ya da nakit (kapı: herkes kredi kartıyla ödüyor) | Hazır (30 Ara açıldı): dutchreview.com (why-credit-cards-not-accepted-in-netherlands), iamexpat.nl (why-your-foreign-bank-card-isnt-accepted-netherlands) |
+| 16 | İsveç | Never count on cash in Sweden | Bazı dükkân, kafe, otobüs nakit almaz; kart ya da Swish (kapı: ABD'lilerin ~%70'i haftada nakit kullanıyor) | Hazır (30 Ara açıldı): npr.org/2019/02/11/691334123, riksbank.se (can-shops-refuse-to-accept-cash). Rakamı güncelle |
+| 17 | Almanya | Never ask for free tap water in Germany | Restoranda musluk suyu çoğu yerde ücretli ya da istenmez (kapı: herkes restoranda su istiyor) | Hazır (30 Ara açıldı): mashed.com/2116502, the-berliner.com (do-berlin-restaurants-have-to-give-you-tap-wat). 10 ve 14 ile aralık bırak |
+| 18 | Birleşik Krallık | Never tip the bartender in a British pub | Barmene bahşiş adet değil; "and one for yourself" denir, sipariş barda (kapı: herkes barmene bahşiş veriyor) | Hazır (30 Ara açıldı): countrywalkers.com/the-5-rules-of-pub-etiquette-in-england, matadornetwork.com/read/english-pub-rules |
 
 Listede 3'ten az hazır konu kalınca aynı kapıdan geçen 5 yeni konu bul, kaynaklarını aç, buraya ekle.
 
