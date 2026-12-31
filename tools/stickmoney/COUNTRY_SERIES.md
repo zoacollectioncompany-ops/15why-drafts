@@ -26,7 +26,7 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 | 2 | Çin | Never put this number in a red envelope in China | 4, "ölüm" kelimesine benzer; 8 iyi | YAPILDI, 2026-12-27 (YouTube pqjpkcVShGQ; kaynaklar China Highlights + Travel China Guide) |
 | 3 | Portekiz | Never touch the bread first in Portugal | Masaya gelen couvert bedava değil; dokunmazsan genelde ödemezsin | YAPILDI, 2026-12-28 (YouTube Ne4ebpptp0Q) |
 | 4 | Rusya | Never give an empty wallet in Russia | Boş cüzdan yoksulluk çeker; içine para konur | Hazır: theculturetrip.com (11-superstitions-russians-still-believe), news.itmo.ru/en/news/7301 |
-| 5 | Japonya | Never hand cash to a cashier in Japan | Para tepsiye konur | Hazır: japantimes.co.jp/news/2015/05/23/reference/change-trays, explore.com/1636072 |
+| 5 | Japonya | Never hand cash to a cashier in Japan | Para tepsiye konur | YAPILDI, 2027-01-01 (YouTube H9ER0gkRBB8; "Never pay like this in Japan", hook3_v1) |
 | 6 | Hindistan | Never give a round number at an Indian wedding | 500 değil 501: sıfır son, bir başlangıç | Hazır: tribuneindia.com (7-reasons...599818), journeys.dartmouth.edu/folklorearchive (superstition-16) |
 | 7 | İran | Never believe "it's free" in an Iranian shop | Taarof: nezaket reddi, yine de ödenir | Hazır: theculturalatlas.org/iranian-culture/iranian-culture-etiquette, theculturetrip.com (breakdown-tarof-iran-navigate) |
 | 8 | İtalya | Never call this line on an Italian bill a tip | Coperto: oturma ücreti, bahşiş değil | YAPILDI, 2026-12-30 (YouTube HijHlWqgaVs; "Never tip 20% in Italy", hook3_v1) |
