@@ -97,3 +97,10 @@ function bigFace(x,y,R,o={}){const s=R/300;at(x,y,0,s,()=>{
 function mixc2(k){const v=Math.round(mix(246,40,k));return `rgb(${v},${v},${Math.round(mix(238,46,k))})`}
 // finger tip (thick rounded line) from bottom ending at (x,y)
 function finger(x,y,a,len=420,w=58){at(x,y,a,1,()=>{line([[0,0],[0,len]],w,W);line([[0,0],[0,len]],w-16,W);g.strokeStyle=K;g.lineWidth=6;g.beginPath();g.arc(0,0,w/2,PI,0);g.stroke();line([[-w/2,0],[-w/2,len]],6,K);line([[w/2,0],[w/2,len]],6,K)})}
+// E046: side-view eyeball with red cornea dome (thin 0..1, cone 0..1), fist rubbing over a face eye
+function eyeSide(x,y,R,o={}){const th=mix(32,16,o.thin||0),cn=o.cone||0,A=.8,h=mix(60,190,cn),N=40,out=[],inn=[];
+ circ(x,y,R,D1,W,10);line([[x-R*.98,y],[x-R*1.7,y+R*.2]],26,W);line([[x-R*.98,y],[x-R*1.7,y+R*.2]],12,D3);
+ for(let i=0;i<=N;i++){const t=i/N*2-1,a=t*A,f=mix(Math.cos(t*PI/2),1-Math.abs(t),cn),r=R+h*f;out.push([x+Math.cos(a)*r,y+S(a)*r]);const ri=r-th*(1-.5*cn*f);inn.push([x+Math.cos(a)*ri,y+S(a)*ri])}
+ g.beginPath();out.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));for(let i=N;i>=0;i--)g.lineTo(inn[i][0],inn[i][1]);g.closePath();g.fillStyle=G;g.fill();g.strokeStyle=W;g.lineWidth=6;g.stroke();
+ ell(x+R*.72,y,R*.13,R*.38,D3,W,7);line([[x+R*.82,y-R*.55],[x+R*.82,y-R*.25]],10,W);line([[x+R*.82,y+R*.25],[x+R*.82,y+R*.55]],10,W)}
+function fist(x,y,s=1,a=0){at(x,y,a,s,()=>{line([[0,40],[60,420]],70,W);line([[0,40],[60,420]],54,D2);rr(-70,-60,140,130,50,W,K,8);for(let i=0;i<3;i++)line([[-40+i*40,-50],[-40+i*40,-5]],6,K)})}

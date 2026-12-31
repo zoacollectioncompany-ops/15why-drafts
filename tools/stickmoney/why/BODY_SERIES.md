@@ -26,6 +26,12 @@ Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatt
 | 5 | Never sleep in your contact lenses | Kornea enfeksiyonu, 6 vaka | Kaynak bulundu: cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm, NPR 2016 |
 | 6 | Never clean your ears like this | Kulak çubuğu kiri içeri iter, kulak zarını zedeleyebilir; ABD'de günde ~34 çocuk acile (1990–2010) | YAPILDI, 2026-12-29 (E044, hook3_v1): nationwidechildrens.org 2017, michiganmedicine.org |
 | 7 | Never pop a pimple right here | Burun-ağız üçgeni; damarlar göz arkasındaki büyük toplardamar boşluğuna bağlanır (çok nadir) | YAPILDI, 2026-12-30 (E045, hook3_v1): health.clevelandclinic.org/danger-triangle, henryford.com 2026/01 |
+| 8 | Never rub your eyes like this | Kornea incelip koni gibi öne çıkar (keratokonus); kronik ovuşturma bilinen risk etkeni | YAPILDI, 2026-12-31 (E046, hook3_v1): aao.org ask-ophthalmologist keratoconus-2, hopkinsmedicine.org keratoconus |
+| 9 | Never crack your own neck like this | Boyun atardamarında çok nadir yırtılma (vertebral arter diseksiyonu) | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
+| 10 | Never hold your pee for hours | Mesane gerilir, idrar yolu enfeksiyonu riski | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
+| 11 | Never blow your nose this hard | Basınç kulağa ve sinüslere iter (nadir) | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
+| 12 | Never sit on the toilet scrolling | Uzun oturuş, makat damarlarına baskı (hemoroid) | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
+| 13 | Never pick your nose like this | Burun içi Staph taşır, parmakla yayılır, burun içini yaralar | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
 
 3'ten az konu kalınca 5 yeni konu bul, kaynağıyla ekle. Önce data.json'da daha önce işlenmediğini doğrula.
 
