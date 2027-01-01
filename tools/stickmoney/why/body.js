@@ -104,3 +104,27 @@ function eyeSide(x,y,R,o={}){const th=mix(32,16,o.thin||0),cn=o.cone||0,A=.8,h=m
  g.beginPath();out.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));for(let i=N;i>=0;i--)g.lineTo(inn[i][0],inn[i][1]);g.closePath();g.fillStyle=G;g.fill();g.strokeStyle=W;g.lineWidth=6;g.stroke();
  ell(x+R*.72,y,R*.13,R*.38,D3,W,7);line([[x+R*.82,y-R*.55],[x+R*.82,y-R*.25]],10,W);line([[x+R*.82,y+R*.25],[x+R*.82,y+R*.55]],10,W)}
 function fist(x,y,s=1,a=0){at(x,y,a,s,()=>{line([[0,40],[60,420]],70,W);line([[0,40],[60,420]],54,D2);rr(-70,-60,140,130,50,W,K,8);for(let i=0;i<3;i++)line([[-40+i*40,-50],[-40+i*40,-5]],6,K)})}
+// E047: side-view sitter with crossed legs (drop: top foot droops 0..1, wince, press glow), leg x-ray with fibula + peroneal nerve, big foot
+function sitter(x,y,s=1,o={}){at(x,y,0,s,()=>{const dr=o.drop||0,cr=o.uncross||0;
+ rr(-120,20,260,34,14,D3,W,8);rr(-150,-300,34,340,14,D3,W,8);line([[0,54],[0,200]],16,W);line([[-100,210],[100,210]],12,W);
+ const hip=[0,0],sh=[-40,-300],hd=[-20,-410];
+ line([hip,[200,10],[215,220],[275,225]],26,'#8f8f8f');
+ const k2=[mix(205,205,cr),mix(-40,10,cr)],an=[mix(360,220,cr),mix(170,220,cr)],fa=mix(-.35+dr*1.25,0,cr);
+ {const ft=[an[0]+Math.cos(fa)*70,an[1]+S(fa)*70];line([hip,k2,an],40,K);line([an,ft],38,K);line([hip,k2,an],26);line([an,ft],24)}
+ if(o.press>0&&cr<.5){glow(k2[0]+5,k2[1]+30,110*o.press,.3);circ(k2[0]+5,k2[1]+30,16*o.press,G,K,4)}
+ line([sh,hip],34);line([sh,[90,-200],[170,-110]],22);
+ at(hd[0],hd[1],0,1,()=>{circ(0,0,92,W,K,7);const w=o.wince||0;
+  if(w>.5){for(const q of[-1,1])line([[q*30+15,-20],[q*30+30,-8],[q*30+15,4]],9,K);ell(38,46,16,12,K)}
+  else if(o.happy){g.strokeStyle=K;g.lineWidth=9;g.lineCap='round';for(const q of[-1,1]){g.beginPath();g.arc(q*30+20,-4,14,PI*1.1,PI*1.9);g.stroke()}g.beginPath();g.arc(28,30,26,PI*.2,PI*.8);g.stroke()}
+  else{for(const q of[-1,1])circ(q*30+22,-10,10,K);line([[10,44],[46,42]],8,K)}})})}
+function legX(x,y,s=1,o={}){at(x,y,0,s,()=>{const k=o.wrap==null?1:o.wrap,pr=o.press||0,fl=o.flat||0;
+ rr(-170,-420,340,980,160,D1,W,12);
+ rr(-40,-470,130,1000,50,D3,W,8);ell(25,-330,110,60,D3,W,8);
+ rr(-150,-300,52,800,26,D3,W,7);ell(-124,-300,48,44,D3,W,7);
+ const P=[[60,-470],[20,-420],[-90,-390],[-190,-340],[-190,-260],[-130,-220],[-60,-160],[-40,0],[-50,300],[-60,520]];
+ const n=P.length-1,m=k*n,pts=[P[0]];for(let i=1;i<=n;i++){if(i<=m)pts.push(P[i]);else{const f=m-(i-1);if(f>0)pts.push([mix(P[i-1][0],P[i][0],f),mix(P[i-1][1],P[i][1],f)]);break}}
+ if(pts.length>1)line(pts,mix(22,9,fl),G);
+ if(pr>0){const kx=mix(-520,-260,pr);circ(kx,-300,150,D2,W,12);txt('KNEE',kx-10,-300,40,W,'Dela','center',8)}})}
+function bigFoot(x,y,s=1,o={}){at(x,y,0,s,()=>{const d=o.drop||0;line([[0,-520],[0,0]],120,W);line([[0,-520],[0,0]],96,D1);
+ at(0,0,d*.9,1,()=>{rr(-60,-50,360,110,55,D1,W,10);for(let i=0;i<4;i++)circ(300,-40+i*28,12,W);
+  if(o.tingle>0){for(let i=0;i<7;i++){const a=E(0,.3,((T*1.7+i/7)%1));g.globalAlpha=o.tingle*(1-a);const px=20+i*40,py=-70-a*60;line([[px-12,py],[px+12,py]],6,G);line([[px,py-12],[px,py+12]],6,G)}g.globalAlpha=1}})})}

@@ -27,6 +27,7 @@ Dayanak (YouTube Studio, "izlemeye devam"): beden bölümü E040 %47,7 (18 saatt
 | 6 | Never clean your ears like this | Kulak çubuğu kiri içeri iter, kulak zarını zedeleyebilir; ABD'de günde ~34 çocuk acile (1990–2010) | YAPILDI, 2026-12-29 (E044, hook3_v1): nationwidechildrens.org 2017, michiganmedicine.org |
 | 7 | Never pop a pimple right here | Burun-ağız üçgeni; damarlar göz arkasındaki büyük toplardamar boşluğuna bağlanır (çok nadir) | YAPILDI, 2026-12-30 (E045, hook3_v1): health.clevelandclinic.org/danger-triangle, henryford.com 2026/01 |
 | 8 | Never rub your eyes like this | Kornea incelip koni gibi öne çıkar (keratokonus); kronik ovuşturma bilinen risk etkeni | YAPILDI, 2026-12-31 (E046, hook3_v1): aao.org ask-ophthalmologist keratoconus-2, hopkinsmedicine.org keratoconus |
+| 8b | Never cross your legs like this | Üstteki dizin altındaki peroneal sinir fibula başına bastırılır; uyuşma, nadiren düşük ayak | YAPILDI, 2027-01-01 (E047, hook3_v1): medlineplus.gov/ency/article/000791.htm, PMC3907345 (Paediatr Child Health 2013) |
 | 9 | Never crack your own neck like this | Boyun atardamarında çok nadir yırtılma (vertebral arter diseksiyonu) | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
 | 10 | Never hold your pee for hours | Mesane gerilir, idrar yolu enfeksiyonu riski | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
 | 11 | Never blow your nose this hard | Basınç kulağa ve sinüslere iter (nadir) | Kapıdan geçti (31 Ara); kaynak henüz açılmadı |
