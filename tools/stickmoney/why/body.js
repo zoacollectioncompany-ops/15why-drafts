@@ -68,3 +68,63 @@ function armXray(x0,x1,y,k=1,o={}){const h=150;rr(x0,y-h,x1-x0,2*h,h,D1,W,12);
 function signals(P,u,stop=1,n=7){for(let i=0;i<n;i++){const f=((u*.55+i/n)%1);if(f>stop)continue;const q=P[Math.floor(f*(P.length-1))];circ(q[0],q[1],13,W,G,5)}}
 // forearm + hand side view; wrist at (x,y); droop angle a (0 straight, ~1.2 hanging)
 function hand(x,y,a,s=1){at(x,y,0,s,()=>{rr(-560,-46,560,92,46,D1,W,10);at(0,0,a,1,()=>{rr(-20,-50,190,100,44,D1,W,10);for(let i=0;i<3;i++)line([[150,-30+i*28],[230,-26+i*28+a*14]],26,W);line([[60,-44],[130,-86]],24,W)});circ(0,0,20,G,K,5)})}
+// ---- E044 ear / cotton swab parts (added 29 Dec 2026)
+// cotton swab, tip at (x,y), pointing left (angle a), length len
+function swab(x,y,a=0,len=300,s=1){at(x,y,a,s,()=>{line([[30,0],[len,0]],12,W);ell(0,0,38,20,W,K,5);ell(len+20,0,38,20,W,K,5)})}
+// ear on the side of a head at (x,y), facing right; red marks the canal
+function earSide(x,y,s=1){at(x,y,0,s,()=>{g.beginPath();g.ellipse(14,0,34,58,0,-PI/2,PI/2);g.fillStyle=W;g.fill();g.strokeStyle=K;g.lineWidth=7;g.stroke();circ(10,4,11,G,K,4)})}
+// x-ray ear canal: opening at x0 (left), eardrum at x1, centre y; o.wax x-position (null = none), o.swab tip x, o.bulge 0..1, o.arrows (out-flow 0..1)
+function earXray(x0,x1,y,o={}){const h=110;rr(x0-120,y-330,x1-x0+300,660,90,D1,D3,8);
+ g.beginPath();g.moveTo(x0-120,y-h);g.bezierCurveTo(mix(x0,x1,.3),y-h-30,mix(x0,x1,.7),y-h+30,x1,y-h*.7);g.lineTo(x1,y+h*.7);g.bezierCurveTo(mix(x0,x1,.7),y+h+20,mix(x0,x1,.3),y+h-30,x0-120,y+h);g.closePath();g.fillStyle=BG;g.fill();g.strokeStyle=W;g.lineWidth=10;g.stroke();
+ const b=(o.bulge||0)*40;g.beginPath();g.moveTo(x1,y-h*.75);g.quadraticCurveTo(x1+b,y,x1,y+h*.75);g.lineWidth=18;g.strokeStyle=G;g.stroke();
+ g.globalAlpha=.55;at(x1+150,y,0,1,()=>{g.beginPath();for(let i=0;i<60;i++){const t=i/59*PI*5,r=60-i*.9;g.lineTo(Math.cos(t)*r,S(t)*r)}g.strokeStyle=GD;g.lineWidth=12;g.stroke()});g.globalAlpha=1;
+ if(o.arrows>0){g.globalAlpha=o.arrows;for(let i=0;i<3;i++){const ax=mix(x1-80,x0,((T*.5+i/3)%1));poly([[ax-34,y-h-50],[ax+10,y-h-74],[ax+10,y-h-26]],W)}g.globalAlpha=1}
+ if(o.wax!=null){const wx=o.wax,sq=o.squash||0;for(let i=0;i<5;i++){ell(wx+(i%3-1)*26*(1-sq*.5),y+(i-2)*22,30-sq*6,28,D4,K,5)}}
+ if(o.swab!=null)swab(o.swab,y,PI,520)}
+// ---- E045 face / danger-triangle parts (added 30 Dec 2026)
+// big front face, centre (x,y), radius R; o.wince, o.happy, o.xray (0..1 fades face to show inside), o.tri (0..1 draws triangle), o.pimple (size 0..1)
+function bigFace(x,y,R,o={}){const s=R/300;at(x,y,0,s,()=>{
+ circ(0,0,300,o.xray?mixc2(o.xray):W,K,12);
+ const w=o.wince||0,hp=o.happy;
+ for(const q of[-1,1]){const ex=q*105,ey=-40;
+  if(w>.5){line([[ex-40,ey-10],[ex,ey+6],[ex+40,ey-10]].map(p=>[p[0],p[1]]),14,K);line([[ex-55*q*-1-0,ey-70],[ex+50*q*-1,ey-52]],14,K)}
+  else if(hp){g.strokeStyle=K;g.lineWidth=14;g.lineCap='round';g.beginPath();g.arc(ex,ey+10,30,PI*1.1,PI*1.9);g.stroke()}
+  else{circ(ex,ey,22,K);line([[ex-45,ey-70],[ex+40,ey-75]],12,K)}}
+ line([[0,-10],[-22,90],[12,96]],12,K);
+ if(w>.5)ell(0,170,40,30,K);else if(hp){g.strokeStyle=K;g.lineWidth=14;g.beginPath();g.arc(0,120,70,PI*.2,PI*.8);g.stroke()}else line([[-60,175],[60,175]],12,K);
+ if(o.tri>0){const P=[[0,-70],[-95,185],[95,185]];g.setLineDash([26,18]);g.globalAlpha=o.tri;line([...P,P[0]],12,G);g.setLineDash([]);g.globalAlpha=1}
+ if(o.pimple>0)circ(-62,95,22*o.pimple,G,K,6)})}
+function mixc2(k){const v=Math.round(mix(246,40,k));return `rgb(${v},${v},${Math.round(mix(238,46,k))})`}
+// finger tip (thick rounded line) from bottom ending at (x,y)
+function finger(x,y,a,len=420,w=58){at(x,y,a,1,()=>{line([[0,0],[0,len]],w,W);line([[0,0],[0,len]],w-16,W);g.strokeStyle=K;g.lineWidth=6;g.beginPath();g.arc(0,0,w/2,PI,0);g.stroke();line([[-w/2,0],[-w/2,len]],6,K);line([[w/2,0],[w/2,len]],6,K)})}
+// E046: side-view eyeball with red cornea dome (thin 0..1, cone 0..1), fist rubbing over a face eye
+function eyeSide(x,y,R,o={}){const th=mix(32,16,o.thin||0),cn=o.cone||0,A=.8,h=mix(60,190,cn),N=40,out=[],inn=[];
+ circ(x,y,R,D1,W,10);line([[x-R*.98,y],[x-R*1.7,y+R*.2]],26,W);line([[x-R*.98,y],[x-R*1.7,y+R*.2]],12,D3);
+ for(let i=0;i<=N;i++){const t=i/N*2-1,a=t*A,f=mix(Math.cos(t*PI/2),1-Math.abs(t),cn),r=R+h*f;out.push([x+Math.cos(a)*r,y+S(a)*r]);const ri=r-th*(1-.5*cn*f);inn.push([x+Math.cos(a)*ri,y+S(a)*ri])}
+ g.beginPath();out.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));for(let i=N;i>=0;i--)g.lineTo(inn[i][0],inn[i][1]);g.closePath();g.fillStyle=G;g.fill();g.strokeStyle=W;g.lineWidth=6;g.stroke();
+ ell(x+R*.72,y,R*.13,R*.38,D3,W,7);line([[x+R*.82,y-R*.55],[x+R*.82,y-R*.25]],10,W);line([[x+R*.82,y+R*.25],[x+R*.82,y+R*.55]],10,W)}
+function fist(x,y,s=1,a=0){at(x,y,a,s,()=>{line([[0,40],[60,420]],70,W);line([[0,40],[60,420]],54,D2);rr(-70,-60,140,130,50,W,K,8);for(let i=0;i<3;i++)line([[-40+i*40,-50],[-40+i*40,-5]],6,K)})}
+// E047: side-view sitter with crossed legs (drop: top foot droops 0..1, wince, press glow), leg x-ray with fibula + peroneal nerve, big foot
+function sitter(x,y,s=1,o={}){at(x,y,0,s,()=>{const dr=o.drop||0,cr=o.uncross||0;
+ rr(-120,20,260,34,14,D3,W,8);rr(-150,-300,34,340,14,D3,W,8);line([[0,54],[0,200]],16,W);line([[-100,210],[100,210]],12,W);
+ const hip=[0,0],sh=[-40,-300],hd=[-20,-410];
+ line([hip,[200,10],[215,220],[275,225]],26,'#8f8f8f');
+ const k2=[mix(205,205,cr),mix(-40,10,cr)],an=[mix(360,220,cr),mix(170,220,cr)],fa=mix(-.35+dr*1.25,0,cr);
+ {const ft=[an[0]+Math.cos(fa)*70,an[1]+S(fa)*70];line([hip,k2,an],40,K);line([an,ft],38,K);line([hip,k2,an],26);line([an,ft],24)}
+ if(o.press>0&&cr<.5){glow(k2[0]+5,k2[1]+30,110*o.press,.3);circ(k2[0]+5,k2[1]+30,16*o.press,G,K,4)}
+ line([sh,hip],34);line([sh,[90,-200],[170,-110]],22);
+ at(hd[0],hd[1],0,1,()=>{circ(0,0,92,W,K,7);const w=o.wince||0;
+  if(w>.5){for(const q of[-1,1])line([[q*30+15,-20],[q*30+30,-8],[q*30+15,4]],9,K);ell(38,46,16,12,K)}
+  else if(o.happy){g.strokeStyle=K;g.lineWidth=9;g.lineCap='round';for(const q of[-1,1]){g.beginPath();g.arc(q*30+20,-4,14,PI*1.1,PI*1.9);g.stroke()}g.beginPath();g.arc(28,30,26,PI*.2,PI*.8);g.stroke()}
+  else{for(const q of[-1,1])circ(q*30+22,-10,10,K);line([[10,44],[46,42]],8,K)}})})}
+function legX(x,y,s=1,o={}){at(x,y,0,s,()=>{const k=o.wrap==null?1:o.wrap,pr=o.press||0,fl=o.flat||0;
+ rr(-170,-420,340,980,160,D1,W,12);
+ rr(-40,-470,130,1000,50,D3,W,8);ell(25,-330,110,60,D3,W,8);
+ rr(-150,-300,52,800,26,D3,W,7);ell(-124,-300,48,44,D3,W,7);
+ const P=[[60,-470],[20,-420],[-90,-390],[-190,-340],[-190,-260],[-130,-220],[-60,-160],[-40,0],[-50,300],[-60,520]];
+ const n=P.length-1,m=k*n,pts=[P[0]];for(let i=1;i<=n;i++){if(i<=m)pts.push(P[i]);else{const f=m-(i-1);if(f>0)pts.push([mix(P[i-1][0],P[i][0],f),mix(P[i-1][1],P[i][1],f)]);break}}
+ if(pts.length>1)line(pts,mix(22,9,fl),G);
+ if(pr>0){const kx=mix(-520,-260,pr);circ(kx,-300,150,D2,W,12);txt('KNEE',kx-10,-300,40,W,'Dela','center',8)}})}
+function bigFoot(x,y,s=1,o={}){at(x,y,0,s,()=>{const d=o.drop||0;line([[0,-520],[0,0]],120,W);line([[0,-520],[0,0]],96,D1);
+ at(0,0,d*.9,1,()=>{rr(-60,-50,360,110,55,D1,W,10);for(let i=0;i<4;i++)circ(300,-40+i*28,12,W);
+  if(o.tingle>0){for(let i=0;i<7;i++){const a=E(0,.3,((T*1.7+i/7)%1));g.globalAlpha=o.tingle*(1-a);const px=20+i*40,py=-70-a*60;line([[px-12,py],[px+12,py]],6,G);line([[px,py-12],[px,py+12]],6,G)}g.globalAlpha=1}})})}
