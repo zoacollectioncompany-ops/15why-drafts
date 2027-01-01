@@ -1,0 +1,8 @@
+vo/
+st/
+__pycache__/
+*.wav
+*.mp4
+*.jpg
+list.txt
+out.mp4
