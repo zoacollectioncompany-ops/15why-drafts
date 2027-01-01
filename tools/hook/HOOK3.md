@@ -14,10 +14,17 @@ Aynı çizgi adam görünümü, aynı "Never…" kalıbı, YouTube Studio "izlem
 
 Altı video: güçlü işaret, kanıt değil. Kuaishou kayıtlarında (KuaiRand, 1,14 milyon rastgele oynatma) terk en çok 1,2. saniyede; erişimle en güçlü ilişki 3. değil 7. saniyede kalanlarda. Bu yüzden hem 3 hem 7 saniye kuralı var.
 
+1 Ocak 2027 ölçümü (Studio, 4–31 Aralık): hareketi izleyici yapıyorsa Kore %56,3; Japonya para tepsisi %54,2; Almanya %53,4; kolda uyumak %60,2; sivilce %57,7; göz ovuşturmak %51,9; pilavda çubuk %56,0; gece ıslık %52,7; çubuktan çubuğa %47,7. Kuralı geçtiği halde zayıf kalan iki video: kulak çubuğu %39,5 (uyarı zaten biliniyor, çizim cevabı 2. saniyede veriyor) ve İtalya %38,5 (başlık sonucu söylüyor). Nedenler yorumdur. Bu yüzden konu kapısına ikinci soru eklendi.
+%57–60 kalan videolar da 1.100–1.350 izlenmede durdu: açılış gerekli, 10.000 için tek başına yeterli değil.
+
 ## 1. Konu kapısı (senaryodan önce)
 "Sıradan bir ABD'li yetişkin bu hareketi son 30 günde kendisi yaptı mı?" Cevap net EVET değilse konu atlanır, sıradakine geçilir.
 Geçer: ödemek, bahşiş, teşekkür, yemek, uyumak, kaşınmak, telefon, tırnak kesmek, ıslık. Geçmez: kırmızı zarf, düğünde takı, buzlu direk, yalnız o ülkede bulunan nesne.
 Ülke yalnız sahnedir; hareket izleyicinindir.
+
+İkinci soru: "İzleyici bu uyarıyı ya da cevabı zaten biliyor mu?" EVET ise konu, ancak bilinmeyen bir ayrıntı başlığa taşınabiliyorsa yapılır. Başlık ve ilk 6 saniyenin çizimi cevabı vermez.
+
+**Yalnız Casa Lumi, "herkesin eşyası" türü** (yeşil ışık: 29 Aralık %57,6, 31 Aralık %57,7, 1 Ocak %57,8): kapı sorusu "Sıradan bir ABD'li yetişkin bunu son 30 günde gördü ya da kullandı mı?" olur. 1. cümle o eşya + Japonya'daki ters anlamı, 2. cümle bunun izleyiciye bedeli. Bölüm 2 ve 4'teki süre kuralları aynen geçer.
 
 ## 2. Saniye saniye
 | An | Ne olur |
@@ -52,12 +59,21 @@ Kayda `hook3_v1` ve konu kapısının tek cümlelik cevabı yazılır.
 Yalnız Studio "izlemeye devam" oranı, 48 saat ve 200+ görüntülenme sonrası. %50+ aynı tür hareketle 3 video daha; %30–50 konu kalır, açılış değişir; %30 altı o tür bırakılır. Hedef önce %60, sonra %70+.
 Biçim 28 Ocak 2027'ye kadar sabittir; görünüm, seri ya da ses tek bir kötü video yüzünden değiştirilmez, kullanıcıya sorulmadan hiç değiştirilmez.
 
-## 6. Konu kapısından geçen sıra (29 Aralık 2026)
-Kaynak kuralı aynı: yapmadan önce en az 2 sayfa açılır. Tutmazsa sıradaki. 3'ten az kalınca kapıdan geçen 5 yeni konu eklenir.
+## 6. Konu kapısından geçen sıra (1 Ocak 2027)
+Kaynak kuralı aynı: yapmadan önce en az 2 sayfa açılır. Tutmazsa sıradaki. Kayıtta (LOG.csv, content_log.csv, data.json) olan konu atlanır. 3'ten az kalınca kapıdan geçen 5 yeni konu eklenir.
 | Kanal | Sıra | Atlanan |
 |---|---|---|
-| Money Mechanics | Kore tek elle ödeme (HAZIR) → İtalya hesaptaki "coperto" → Almanya bahşişi masaya bırakma → Japonya parayı kasiyerin eline verme | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
-| 15 WHY? | Kulak çubuğu → burun çevresindeki sivilceyi sıkmak → göz ovuşturmak → bacak bacak üstüne atmak → tırnak yemek (son üçünün kaynağı henüz aranmadı) | Güneş tutulması, kontak lensle uyumak (herkes yapmıyor) |
-| Casa Lumi | Pirince dik çubuk → çubuktan çubuğa yemek vermek → gece ıslık → gece tırnak kesmek → kendi içkini doldurmak | Okul temizliği, dördüncü kat, tuvalet terliği |
+| Money Mechanics | Almanya Pfand şişesi → Hollanda kredi kartı → İsveç nakit → Birleşik Krallık barmene bahşiş → Almanya musluk suyu (COUNTRY_SERIES 14, 15, 16, 18, 17; iki Almanya araya girmesin diye bu sırayla) | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
+| 15 WHY? | Boynunu çıtlatmak → tuvalette telefona bakmak → burnunu sert silmek → saatlerce çiş tutmak → tırnak yemek (kaynaklar henüz açılmadı; tırnak yemek bilinen uyarı olduğu için sonda) | Güneş tutulması, kontak lensle uyumak (herkes yapmıyor) |
+| Casa Lumi | ✓ işareti "yanlış" demek → kendi içkini doldurmak → telefon kamerası sessize alınamaz → toplu yerde burun silmek → 🙏 emojisi → trende telefonla konuşmak | Okul temizliği, dördüncü kat, tuvalet terliği, kimono türü (yalnız Japonya'da yapılan) |
 
-**Casa Lumi, karar bekleyen tür (29 Aralık 2026):** "Yeşil ışık mavi" türü (izleyicinin de her gün kullandığı şeyin Japonya'daki şaşırtıcı anlamı) 24 saatte %57,6 kaldı, 1.050 izlenme. 48 saat ölçümü 30 Aralık 12:30 UTC'de dolar; oraya kadar sıra yukarıdaki gibidir. %50 ve üstü kalırsa bu türden 3 konu "never do this" konularıyla dönüşümlü eklenir. Tek video: işaret, kanıt değil.
+### Casa Lumi konu notları (sayfalar 1 Ocak 2027'de açıldı; üretimde yeniden aç)
+"Eşya" ve "never" türleri dönüşümlüdür; "eşya" türü bu 3 videoyla sınanır, 48 saat ölçümü sonrası karar verilir.
+| Konu | Tür | Doğrulanan | Dikkat | Kaynak |
+|---|---|---|---|---|
+| ✓ "yanlış" demek | eşya | Japonya'da doğru cevap ○; ✓ yanlış cevabı gösterebilir | "can mean wrong" de; × de kullanılır | nippon.com/en/guide-to-japan/cs00032 · w3.org/2006/Talks/fundamentos-web-ri/slides/Slide0550.html |
+| Kendi içkini doldurmak | never | Başkasınınkini doldurursun, o da seninkini (oshaku); saygı ve yakınlık | Sofradaki ortak içki için geçerli, her içecek değil | japan.travel/en/us/blog/drinking-the-japanese-way · thetakeout.com/1752994/etiquette-mistake-japanese-restaurants |
+| Kamera sessize alınamaz | eşya | Japonya'da satılan telefonlarda deklanşör sesi kapanmaz; neden gizli çekimi önlemek | "It's the law" DEME: Engadget yasa olmadığını, şirketlerin uygulaması olduğunu yazıyor, BGR ve Tokyo Weekender 2015 düzenlemesini gösteriyor. Yurt dışından gelen telefon etkilenmez | engadget.com/2016-09-30-japans-noisy-iphone-problem.html · bgr.com/2202551/why-you-cant-turn-off-camera-shutter-sound-on-japanese-iphones |
+| Toplu yerde burun silmek | never | Kaba sayılır; hijyen ve dikkat çekmeme | "many people", herkes değil | roughguides.com/japan/customs-etiquette · japantoday.com (nose-blowing-and-face-masks) |
+| 🙏 emojisi | eşya | Japonya'da teşekkür, rica ve özür; "high five" bir internet efsanesi | Dua anlamı da var, yanlış deme | dictionary.com/e/emoji/folded-hands-emoji · npr.org 2014/08/01/336884531 · blog.emojipedia.org/emojiology-folded-hands |
+| Trende telefonla konuşmak | never | Konuşulmaz, telefon sessizde; yüksek sesli özel konuşma kaba | Uzun yol treninde vagon arası serbest | japan-guide.com/e/e2230.html · livejapan.com/en/article-a0002418 |
