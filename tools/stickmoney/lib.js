@@ -97,10 +97,22 @@ function room(o={}){bg();glow(540,620,850,.15);const w=o.win??250;rr(w-170,470,3
 function table(x,y,w,h=230){line([[x-w*.38,y],[x-w*.38,y+h]],16);line([[x+w*.38,y],[x+w*.38,y+h]],16);poly([[x-w/2+34,y-34],[x+w/2-34,y-34],[x+w/2,y+20],[x-w/2,y+20]],D3,W,9)}
 function plate(x,y,s){at(x,y,0,s,()=>{ell(0,0,120,30,W,K,6);ell(0,-4,78,17,D4);line([[-160,-20],[-160,22]],8);line([[160,-20],[160,22]],8)})}
 // end card: signpost + FOLLOW pill. done = countries already covered, last arm is always "NEXT ?"
-function follow(u,p,done){cam(p,1,1.05,()=>{bg();glow(540,760,850,.18);floor(1230,D1,D4);
+// next = country the next episode really covers (mm/NEXT.json): draws the channel line and a green "NEXT: X" arm
+function follow(u,p,done,next){if(next)return followNext(u,p,done,next);cam(p,1,1.05,()=>{bg();glow(540,760,850,.18);floor(1230,D1,D4);
  line([[760,1230],[760,560]],30);const A=[...done,'NEXT ?'];A.forEach((s,i)=>{const k=E(i*.12,.25+i*.12,u),y=640+i*135,n=i==A.length-1;at(760,y,(i%2?1:-1)*.03,k,()=>{poly([[-185,-50],[150,-50],[205,0],[150,50],[-185,50]],n?W:D2,n?K:W,8);txt(s,-14,2,s.length>7?42:50,n?K:W)})});
  man(mix(-120,310,E(0,.8,u)),1245,1.35,{out:'tourist',...(u<.8?{walk:u*9}:{}),eyes:u>.8?'happy':'dot',mouth:'grin',look:.6,aR:u>.8?[165,20]:[90,90],bR:-1});
  const z=E(.05,.3,u)*(1+.03*S(u*6));at(540,370,0,z,()=>{rr(-300,-85,600,170,85,W,K,8);txt('FOLLOW',0,6,104,K)})})}
+function followNext(u,p,done,next){cam(p,1,1.03,()=>{bg();glow(540,760,850,.18);floor(1230,D1,D4);
+ line([[760,1230],[760,620]],30);done.slice(-2).forEach((s,i)=>{const k=E(i*.1,.2+i*.1,u);at(760,700+i*125,(i%2?1:-1)*.03,k,()=>{poly([[-185,-48],[150,-48],[205,0],[150,48],[-185,48]],D2,W,8);fit(s,-14,2,48,300)})});
+ man(mix(-120,270,E(0,.7,u)),1245,1.12,{out:'tourist',...(u<.7?{walk:u*9}:{}),eyes:u>.7?'happy':'dot',mouth:'grin',look:.6,aR:u>.7?[165,20]:[90,90],bR:-1});
+ const n=E(.25,.5,u)*(1+.03*S(u*6));at(700,985,0,n,()=>{poly([[-290,-85],[250,-85],[330,0],[250,85],[-290,85]],G,K,10);txt('NEXT',-20,-46,46,K);fit(next,-20,26,86,480,K)});
+ at(540,265,0,E(0,.25,u),()=>{rr(-300,-80,600,160,80,W,K,8);txt('FOLLOW',0,6,100,K)});
+ ['ONE COUNTRY.','ONE MONEY RULE.','EVERY DAY.'].forEach((s,i)=>at(540,410+i*74,0,E(.05+i*.1,.25+i*.1,u),()=>txt(s,0,0,58,i==2?G:W,'Dela','center',16)))})}
+// white X on the mistake in the first shot (k = 0..1)
+function wrong(x,y,r,k=1){if(k>0)at(x,y,0,k,()=>{for(const[w,c]of[[r*.62,K],[r*.34,W]])for(const q of[-1,1])line([[-r*.7,-r*.7*q],[r*.7,r*.7*q]],w,c)})}
+// opening title; COUNTRY (optional, set by the episode) goes on a big green plate under TITLE
+function title(){const C=typeof COUNTRY=='string'&&COUNTRY;g.font='100px Dela';TITLE.forEach((s,i)=>{g.font='100px Dela';const z=Math.min(102,100*990/g.measureText(s).width);txt(s,540,(C?225:255)+i*123,z,i&&!C?G:W,'Dela','center',30)});
+ if(C){g.font='150px Dela';const z=Math.min(150,150*880/g.measureText(C).width);g.font=z+'px Dela';const w=g.measureText(C).width+90,y=245+TITLE.length*123;rr(540-w/2,y-88,w,176,30,G,K,12);txt(C,540,y+8,z,K)}}
 let T=0,TM,L,W0;
 const cam=(p,z0,z1,f,x=540,y=900)=>{const z=mix(z0,z1,p*p*(3-2*p));g.save();g.translate(x,y);g.scale(z,z);g.translate(-x,-y);f();g.restore()};
 let SH,CAP;
@@ -110,7 +122,7 @@ function setup(tm){TM=tm;L=tm.lines;SH=mk().map(a=>[typeof a[0]=='function'?null
 function render(t){T=t;let i=SH.length-1;while(i&&t<SH[i][0])i--;const a=SH[i][0],b=i<SH.length-1?SH[i+1][0]:TM.dur;
  g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;SH[i][1](t-a,cl((t-a)/(b-a)));
  g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;
- if(t<L[1].s-.08){TITLE.forEach((s,i)=>{g.font='100px Dela';const z=Math.min(102,100*990/g.measureText(s).width);txt(s,540,255+i*123,z,i?G:W,'Dela','center',30)})}
+ if(t<L[1].s-.08)title();
  const k=CAP.find(q=>t>=q.s-.03&&t<q.end-.03);
  if(k){g.font='84px Dela';const tx=k.w.map(w=>w.w.replace(/[.,:]$/,'')),sp=26,wd=tx.map(q=>g.measureText(q).width),tot=wd.reduce((a,b)=>a+b)+sp*(tx.length-1),z=Math.min(1,960/tot)*mix(.94,1,E(k.s-.03,k.s+.09,t));at(540,1440,0,z,()=>{let x=-tot/2;tx.forEach((q,j)=>{txt(q,x,0,84,KEY.test(q)?G:W,'Dela','left',24);x+=wd[j]+sp})})}
  if(typeof over==='function')over(t)}

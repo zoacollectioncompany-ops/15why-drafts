@@ -63,8 +63,8 @@ Biçim 28 Ocak 2027'ye kadar sabittir; görünüm, seri ya da ses tek bir kötü
 Kaynak kuralı aynı: yapmadan önce en az 2 sayfa açılır. Tutmazsa sıradaki. Kayıtta (LOG.csv, content_log.csv, data.json) olan konu atlanır. 3'ten az kalınca kapıdan geçen 5 yeni konu eklenir.
 | Kanal | Sıra | Atlanan |
 |---|---|---|
-| Money Mechanics | Almanya Pfand şişesi → Hollanda kredi kartı → İsveç nakit → Birleşik Krallık barmene bahşiş → Almanya musluk suyu (COUNTRY_SERIES 14, 15, 16, 18, 17; iki Almanya araya girmesin diye bu sırayla) | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
-| 15 WHY? | Boynunu çıtlatmak → tuvalette telefona bakmak → burnunu sert silmek → saatlerce çiş tutmak → tırnak yemek (kaynaklar henüz açılmadı; tırnak yemek bilinen uyarı olduğu için sonda) | Güneş tutulması, kontak lensle uyumak (herkes yapmıyor) |
+| Money Mechanics | ABD bahşiş ekranı (video hazır, 2 Ocak) → Fransa bahşiş → Japonya sipariş etmeden gelen tabak (COUNTRY_SERIES 19, 20, 21) → Almanya Pfand şişesi → Hollanda kredi kartı → İsveç nakit → Birleşik Krallık barmene bahşiş → Almanya musluk suyu (COUNTRY_SERIES 14, 15, 16, 18, 17; iki Almanya araya girmesin diye bu sırayla) | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
+| 15 WHY? | Boynunu çıtlatmak → tuvalette telefona bakmak → burnunu sert silmek → saatlerce çiş tutmak → tırnak yemek (ilk ikisinin kaynakları 1 Ocak'ta açıldı, BODY_SERIES 9 ve 12; kalanlar açılmadı; tırnak yemek bilinen uyarı olduğu için sonda) | Güneş tutulması, kontak lensle uyumak (herkes yapmıyor) |
 | Casa Lumi | ✓ işareti "yanlış" demek → kendi içkini doldurmak → telefon kamerası sessize alınamaz → toplu yerde burun silmek → 🙏 emojisi → trende telefonla konuşmak | Okul temizliği, dördüncü kat, tuvalet terliği, kimono türü (yalnız Japonya'da yapılan) |
 
 ### Casa Lumi konu notları (sayfalar 1 Ocak 2027'de açıldı; üretimde yeniden aç)

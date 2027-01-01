@@ -1,0 +1,13 @@
+{
+ "_": "MM: son yayınlanan videoda seste ve tabelada söylenen sıradaki ülke. Kural: COUNTRY_SERIES.md, Kapanış.",
+ "promised_in": "MM_20270102_A_never-tap-this-america",
+ "next_date": "2027-01-03",
+ "country": "France",
+ "topic": "Fransa'da bahşiş: %15 servis fiyatın içinde, üstüne eklenen küçük ve isteğe bağlı",
+ "opening": "Never add a tip in France yet.",
+ "sources_opened": [
+  "https://www.afar.com/magazine/when-and-how-much-to-tip-in-france",
+  "https://www.connexionfrance.com/ (Make sense of leaving a tip in France)"
+ ],
+ "then": "Japan (otoshi, COUNTRY_SERIES 21)"
+}
