@@ -59,11 +59,15 @@ Kayda `hook3_v1` ve konu kapısının tek cümlelik cevabı yazılır.
 Yalnız Studio "izlemeye devam" oranı, 48 saat ve 200+ görüntülenme sonrası. %50+ aynı tür hareketle 3 video daha; %30–50 konu kalır, açılış değişir; %30 altı o tür bırakılır. Hedef önce %60, sonra %70+.
 Biçim 28 Ocak 2027'ye kadar sabittir; görünüm, seri ya da ses tek bir kötü video yüzünden değiştirilmez, kullanıcıya sorulmadan hiç değiştirilmez.
 
+## 5b. Kapanış (kullanıcı onayı 1 Ocak 2027)
+Money Mechanics ve 15 WHY? videoları sıradaki konuyu söyleyerek biter; söylenen konu sonraki videoda gerçekten yapılır. Kurallar: COUNTRY_SERIES.md ve BODY_SERIES.md "Kapanış", "Söz tutulur", "İlk kare" maddeleri. Söz kaydı: `mm/NEXT.json`, `tools/stickmoney/why/NEXT.json`. Casa Lumi'nin kapanışı değişmedi.
+main'deki COUNTRY_SERIES.md ya da BODY_SERIES.md dosyasında "Kapanış (kullanıcı onayı" maddesi yoksa o dosyanın "## Format" bölümünü bu daldaki hâliyle değiştir (`git show FETCH_HEAD:<yol>`), konu tablosundaki YAPILDI satırlarını koru, video ile birlikte main'e commit'le.
+
 ## 6. Konu kapısından geçen sıra (1 Ocak 2027)
 Kaynak kuralı aynı: yapmadan önce en az 2 sayfa açılır. Tutmazsa sıradaki. Kayıtta (LOG.csv, content_log.csv, data.json) olan konu atlanır. 3'ten az kalınca kapıdan geçen 5 yeni konu eklenir.
 | Kanal | Sıra | Atlanan |
 |---|---|---|
-| Money Mechanics | ABD bahşiş ekranı (video hazır, 2 Ocak) → Fransa bahşiş → Japonya sipariş etmeden gelen tabak (COUNTRY_SERIES 19, 20, 21) → Almanya Pfand şişesi → Hollanda kredi kartı → İsveç nakit → Birleşik Krallık barmene bahşiş → Almanya musluk suyu (COUNTRY_SERIES 14, 15, 16, 18, 17; iki Almanya araya girmesin diye bu sırayla) | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
+| Money Mechanics | Fransa bahşiş → Japonya sipariş etmeden gelen tabak (COUNTRY_SERIES 19, 20, 21) → Almanya Pfand şişesi → Hollanda kredi kartı → İsveç nakit → Birleşik Krallık barmene bahşiş → Almanya musluk suyu (COUNTRY_SERIES 14, 15, 16, 18, 17; iki Almanya araya girmesin diye bu sırayla) | Rusya boş cüzdan, Hindistan düğün parası, İran, Myanmar, Kamboçya |
 | 15 WHY? | Boynunu çıtlatmak → tuvalette telefona bakmak → burnunu sert silmek → saatlerce çiş tutmak → tırnak yemek (ilk ikisinin kaynakları 1 Ocak'ta açıldı, BODY_SERIES 9 ve 12; kalanlar açılmadı; tırnak yemek bilinen uyarı olduğu için sonda) | Güneş tutulması, kontak lensle uyumak (herkes yapmıyor) |
 | Casa Lumi | ✓ işareti "yanlış" demek → kendi içkini doldurmak → telefon kamerası sessize alınamaz → toplu yerde burun silmek → 🙏 emojisi → trende telefonla konuşmak | Okul temizliği, dördüncü kat, tuvalet terliği, kimono türü (yalnız Japonya'da yapılan) |
 
