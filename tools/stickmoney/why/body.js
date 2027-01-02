@@ -128,3 +128,26 @@ function legX(x,y,s=1,o={}){at(x,y,0,s,()=>{const k=o.wrap==null?1:o.wrap,pr=o.p
 function bigFoot(x,y,s=1,o={}){at(x,y,0,s,()=>{const d=o.drop||0;line([[0,-520],[0,0]],120,W);line([[0,-520],[0,0]],96,D1);
  at(0,0,d*.9,1,()=>{rr(-60,-50,360,110,55,D1,W,10);for(let i=0;i<4;i++)circ(300,-40+i*28,12,W);
   if(o.tingle>0){for(let i=0;i<7;i++){const a=E(0,.3,((T*1.7+i/7)%1));g.globalAlpha=o.tingle*(1-a);const px=20+i*40,py=-70-a*60;line([[px-12,py],[px+12,py]],6,G);line([[px,py-12],[px,py+12]],6,G)}g.globalAlpha=1}})})}
+// closing card (from E048): the topic the NEXT episode really covers (tools/stickmoney/why/NEXT.json), e.g. tomorrow(u,['NECK','CRACKING'])
+function tomorrow(u,L2){bg();glow(540,820,900,.16);at(540,560,0,E(0,.2,u),()=>{rr(-330,-75,660,150,75,W,K,8);txt('TOMORROW',0,6,74,K)});
+ L2.forEach((s,i)=>at(540,800+i*170,0,E(.12+i*.12,.34+i*.12,u),()=>fit(s,0,0,150,940,i==L2.length-1?G:W)))}
+// E048: front-view man twisting his own neck (tw -1..1), neck x-ray with vertebrae and two red vertebral arteries
+function cracker(x,y,s=1,o={}){at(x,y,0,s,()=>{const tw=o.tw||0,a=tw*.45,hx=S(a)*60,hy=-330;
+ line([[0,-200],[0,120]],34);line([[-150,-180],[150,-180]],30);line([[0,120],[-70,420]],28);line([[0,120],[70,420]],28);
+ if(o.numb>0){g.globalAlpha=o.numb*.85;line([[150,-180],[210,-260]],34,G);line([[0,120],[70,420]],40,G);g.globalAlpha=1}
+ line([[0,-200],[hx*.5,hy+70]],26);
+ at(hx,hy,a,1,()=>{circ(0,0,110,W,K,8);const w=o.wince||0;
+  if(w>.5){for(const q of[-1,1])line([[q*38-14,-16],[q*38,-4],[q*38-14,8]].map(p=>[q*(p[0]-q*38)+q*38,p[1]]),9,K);ell(0,52,18,14,K)}
+  else if(o.happy){g.strokeStyle=K;g.lineWidth=9;g.lineCap='round';for(const q of[-1,1]){g.beginPath();g.arc(q*38,0,15,PI*1.1,PI*1.9);g.stroke()}g.beginPath();g.arc(0,34,28,PI*.2,PI*.8);g.stroke()}
+  else{for(const q of[-1,1])circ(q*38,-6,11,K);line([[-22,48],[22,48]],8,K)}
+  if(!o.noHands){for(const q of[-1,1]){rr(q*118-30,-40+q*20,60,80,28,W,K,7)}}});
+ if(!o.noHands){const L=[hx+Math.cos(a)*-118,hy+S(a)*-118-10*0],R=[hx+Math.cos(a)*118,hy+S(a)*118];line([[-150,-180],[-210,-260],L],24);line([[150,-180],[210,-260],R],24)}
+ else{line([[-150,-180],[-190,20],[-180,150]],24);line([[150,-180],[190,20],[180,150]],24)}})}
+function neckX(x,y,s=1,o={}){at(x,y,0,s,()=>{const k=o.art==null?1:o.art,tw=o.tw||0;
+ ell(0,-520,250,170,D1,W,10);txt('BRAIN',0,-540,54,W,'Dela','center',10);
+ for(let i=0;i<6;i++){const yy=-300+i*130,sh=S(tw*2+i*.5)*tw*14;rr(-130+sh,yy-45,260,90,26,D3,W,7);circ(-95+sh,yy,18,K,W,4);circ(95+sh,yy,18,K,W,4)}
+ for(const q of[-1,1]){const P=[[q*95,520],[q*95,-300+5*130],[q*95,-300],[q*80,-380],[q*40,-430]].map((p,i)=>[p[0]+(i>0&&i<3?S(tw*2)*tw*14:0),p[1]]);
+  const n=P.length-1,m=k*n,pts=[P[0]];for(let i=1;i<=n;i++){if(i<=m)pts.push(P[i]);else{const f=m-(i-1);if(f>0)pts.push([mix(P[i-1][0],P[i][0],f),mix(P[i-1][1],P[i][1],f)]);break}}
+  if(pts.length>1)line(pts,mix(18,12,Math.abs(tw)),G)}
+ if(o.tear>0){const ty=-100;g.globalAlpha=o.tear;line([[-140,ty-60],[-55,ty-30],[-135,ty],[-55,ty+30],[-135,ty+60]],12,W);circ(-95,ty,30*o.tear,G,W,6);g.globalAlpha=1}
+ if(o.clot>0){const cy=mix(-100,-400,o.clot);circ(mix(-95,-60,o.clot),cy,20,G,W,6)}})}

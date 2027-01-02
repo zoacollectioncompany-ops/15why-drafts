@@ -1,0 +1,11 @@
+{
+ "_": "15 WHY: son yayınlanan bölümde söylenen yarının konusu. Kural: BODY_SERIES.md, Kapanış. promised_in boşsa henüz söz verilmedi.",
+ "promised_in": "E048 (2027-01-02)",
+ "topic": "Never sit on the toilet scrolling (BODY_SERIES 12); kapanışta söylenen: \"Tomorrow: scrolling on the toilet.\"",
+ "sources_opened": [
+  "https://news.harvard.edu/gazette/story/2025/09/does-this-cellphone-habit-raise-risk-of-hemorrhoids",
+  "https://www.axios.com/2025/09/04/hemorrhoids-smartphone-toilet-phone-study-symptoms"
+ ],
+ "source_notes": "125 yetişkin (BIDMC, PLOS One 2025); telefon kullananda hemoroid riski %46 daha yüksek (ilişki, neden değil: 'linked to'); telefon kullananların ~%37'si 5 dk'dan uzun oturuyor, kullanmayanlarda ~%7.",
+ "then": "Sıradaki (HOOK3 §6): tırnak yemek; kaynakları E049 senaryosundan ÖNCE açılmalı. Tutmazsa BODY_SERIES 10/11/13."
+}
