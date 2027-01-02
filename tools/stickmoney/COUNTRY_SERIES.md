@@ -3,14 +3,18 @@
 Kullanıcı kararı, 25 Aralık 2026: Money Mechanics'te artık yalnız bu tarz yapılır; önceki para hikâyesi / çizgi film (cartoon_v2) formatı kapandı.
 Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmesi ve 23 beğeni aldı (kanalın en yükseği). Tek videodur; kanıt değil, güçlü işarettir.
 
+**29 Aralık 2026'dan itibaren önce `tools/hook/HOOK3.md` (ilk 3 saniye kuralı, ZORUNLU): açılış, konu kapısı ve konu sırası oradadır.**
+
 ## Format
 - Tek ülke, tek para kuralı, tek neden. İkinci âdet eklenmez (kullanıcı ilk videoda "bir sürü konu değinilmiş" dedi).
 - 22–32 sn, 75–105 kelime, Kokoro am_michael, `--speed 1.2 --gap 0.16`. make_vo'nun "ADJUST" uyarısı (55–66 sn) burada geçersiz.
 - Açılış cümlesi: "Never <gündelik hareket> in <ülke>." İzleyicinin seyahatte gerçekten yapacağı bir hareket olmalı. Soru yok.
-- İskelet: yasak → hareketi yapınca ne olur (izleyici "you") → "You see," + gerçek neden → bedeli (somut rakam ya da utanç) → doğrusu ne → takip çağrısı.
-- Son cümle hem seste hem ekranda: "Follow, so you don't get the next country wrong." (`follow()` kartı, tabelada yapılan son 2 ülke + NEXT ?).
-- Görüntü: siyah zemin, beyaz çizgi adamlar, renkli tek şey yeşil para. Sarsıntı, ani zoom, whoosh, vurmalı müzik yok. 0. karede başlık + para + hareket birlikte görünür. 1,5–3 sn'de bir yeni plan.
-- Başlık: "Never ... in <Country>" + " #shorts", 4–10 kelime. Ekran başlığı 2 satır (TITLE).
+- İskelet: yasak → BEDELİ (2. cümle, "you") → ikinci düğüm → "You see," + gerçek neden → doğrusu ne → kapanış.
+- **Kapanış (kullanıcı onayı 1 Ocak 2027, ZORUNLU)**, hem seste hem ekranda, hep aynı: "One country. One money rule. Every day. Follow. Next, <sıradaki ülke>." Ekranda `follow(u,p,[<yapılan son 2 ülke>],'<SIRADAKİ ÜLKE>')`.
+- **Söz tutulur:** söylenen ülke, sonraki videoda gerçekten yapılan ülkedir. `mm/NEXT.json` son sözü tutar. Her çalışma (1) önce NEXT.json'daki ülkeyi yapar, (2) bir sonraki konunun en az 2 kaynağını senaryoyu yazmadan ÖNCE açar, (3) o ülkeyi kapanışta söyler, (4) NEXT.json'u video ile aynı commit'te yeniler. Kaynaklar tutmazsa o ülkenin adı söylenmez, sıradaki konuya bakılır. Söz verilen konu o gün yapılamazsa aynı ülkeden başka bir para kuralı yapılır ve kayda `next_changed: <neden>` yazılır.
+- **İlk kare (kullanıcı onayı 1 Ocak 2027, ZORUNLU):** ülke adı en büyük yazıdır. ep.js'te `TITLE=['NEVER TAP THIS']` (hareket, tek satır, en çok 18 harf) ve `COUNTRY='AMERICA'` (yeşil plaka). Yapılan hata ~0,7. saniyede `wrong(x,y,r,k)` ile beyaz çarpı alır ve çarpı hatanın tam üstünde durur. Bayrak yok. Cevap 6. saniyeden önce çizilmez.
+- Görüntü: siyah zemin, beyaz çizgi adamlar, renkli tek şey yeşil (para, ülke plakası, önemli sözcük). Sarsıntı, ani zoom, whoosh, vurmalı müzik yok. 0. karede başlık + para + hareket birlikte görünür. 1,5–3 sn'de bir yeni plan.
+- Başlık: "Never ... in <Country>" + " #shorts", 4–10 kelime. Ekran başlığı: TITLE tek satır + COUNTRY plakası.
 
 ## Doğruluk ve saygı
 - Kural için en az 2 kaynak AÇILIR (resmî turizm kurumu, büyük rehber, yerel gazete öncelikli). Genelleme yumuşatılır: "can", "usually". Kaynaklar açıklamaya yazılır.
@@ -40,17 +44,17 @@ Dayanak: "Never Leave This on a Table in Japan" 12 saatte 1.275 YouTube izlenmes
 | 16 | İsveç | Never count on cash in Sweden | Bazı dükkân, kafe, otobüs nakit almaz; kart ya da Swish (kapı: ABD'lilerin ~%70'i haftada nakit kullanıyor) | Hazır (30 Ara açıldı): npr.org/2019/02/11/691334123, riksbank.se (can-shops-refuse-to-accept-cash). Rakamı güncelle |
 | 17 | Almanya | Never ask for free tap water in Germany | Restoranda musluk suyu çoğu yerde ücretli ya da istenmez (kapı: herkes restoranda su istiyor) | Hazır (30 Ara açıldı): mashed.com/2116502, the-berliner.com (do-berlin-restaurants-have-to-give-you-tap-wat). 10 ve 14 ile aralık bırak |
 | 18 | Birleşik Krallık | Never tip the bartender in a British pub | Barmene bahşiş adet değil; "and one for yourself" denir, sipariş barda (kapı: herkes barmene bahşiş veriyor) | Hazır (30 Ara açıldı): countrywalkers.com/the-5-rules-of-pub-etiquette-in-england, matadornetwork.com/read/english-pub-rules |
-| 19 | ABD | Never tap this tip button in America | Bazı ekranlar önerilen bahşişi vergi eklenmiş tutardan hesaplar | YAPILDI, 2027-01-02. |
+| 19 | ABD | Never tap this tip button in America | Bazı ekranlar önerilen bahşişi vergi eklenmiş tutardan hesaplar | YAPILDI, 2027-01-02 (YouTube _RAEw-CfL9w, hook3_v1). Kaynak: pos.toasttab.com/blog/on-the-line/do-you-tip-on-tax, support.toasttab.com (Calculate-tip-before-or-after-taxes), consumerreports.org/tipping/how-much-to-tip. "Always" deme: ayar restoranın |
 | 20 | Fransa | Never add a tip in France yet | %15 servis yasa gereği fiyatın içinde ("service compris"); fazlası küçük ve isteğe bağlı | Hazır (1 Oca açıldı): afar.com/magazine/when-and-how-much-to-tip-in-france, connexionfrance.com (Make sense of leaving a tip in France). İtalya dersi: cevabı (servis dahil) başlıkta ve ilk 6 sn'de verme |
 | 21 | Japonya | Never say "I didn't order this" in Japan | Otoshi: izakayada sipariş etmeden gelen küçük tabak, kişi başı ~300–700 yen, oturma ücreti yerine geçer | Hazır (1 Oca açıldı): soranews24.com/2025/06/21 (unasked-for restaurant appetizers), gurunavi.com/en/japanfoodie/2017/04/otoshi-faq.html. "Usually" de; bazı yerler başta reddetmeyi kabul eder |
 
 Listede 3'ten az hazır konu kalınca aynı kapıdan geçen 5 yeni konu bul, kaynaklarını aç, buraya ekle.
 
 ## Üretim
-Bölüm klasörü: `tools/stickmoney/episodes/MM_<YYYYMMDD>_A_<konu>/`. Örnek: `MM_20261226_A_never-say-thank-you-poland`.
+Bölüm klasörü: `tools/stickmoney/episodes/MM_<YYYYMMDD>_A_<konu>/`. Güncel örnek (kapanış ve ilk kare dahil): `MM_20270102_A_never-tap-this-america`.
 1. `script.py`: LINES, SAY (rakam okunuşu), PHON (yabancı kelimenin IPA düzeltmesi; `Tokenizer().phonemize(...)` ile okunuşu kontrol et), DARK, BELLS.
 2. `python3 ../../../cartoon/make_vo.py script.py vo --speed 1.2 --gap 0.16`
-3. `ep.js`: TITLE, KEY (yeşil altyazı kelimeleri), CUR (para simgesi ve sayı), mk() (seslendirmeye bağlı planlar). Parçalar `../../lib.js` içinde: man, bill, say, strike, room, table, plate, desk, follow, env, lantern, altar.
+3. `ep.js`: TITLE, COUNTRY, KEY (yeşil altyazı kelimeleri), CUR (para simgesi ve sayı), mk() (seslendirmeye bağlı planlar). Parçalar `../../lib.js` içinde: man, bill, say, strike, room, table, plate, desk, follow, wrong, env, lantern, altar.
 4. `node ../../rend.js still` → `st/` karelerine bak: taşan yazı, kenardan kesilen nesne, aynalanmış para (flip'li kişinin elindeki parada `mir:1`), yüzü kapatan kol. Yakın planda `desk()` kullan ki altyazı gövdeye binmesin.
 5. `../../make.sh out.mp4` (yaklaşık 30 sn). Beklenen: −15…−14 LUFS, tepe ≤ −1 dB, `freeze_` satırı yok.
 6. `captions.json` (CAPTION_STANDARD v1) → caption_check PASS.

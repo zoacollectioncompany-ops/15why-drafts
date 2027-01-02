@@ -128,3 +128,6 @@ function legX(x,y,s=1,o={}){at(x,y,0,s,()=>{const k=o.wrap==null?1:o.wrap,pr=o.p
 function bigFoot(x,y,s=1,o={}){at(x,y,0,s,()=>{const d=o.drop||0;line([[0,-520],[0,0]],120,W);line([[0,-520],[0,0]],96,D1);
  at(0,0,d*.9,1,()=>{rr(-60,-50,360,110,55,D1,W,10);for(let i=0;i<4;i++)circ(300,-40+i*28,12,W);
   if(o.tingle>0){for(let i=0;i<7;i++){const a=E(0,.3,((T*1.7+i/7)%1));g.globalAlpha=o.tingle*(1-a);const px=20+i*40,py=-70-a*60;line([[px-12,py],[px+12,py]],6,G);line([[px,py-12],[px,py+12]],6,G)}g.globalAlpha=1}})})}
+// closing card (from E048): the topic the NEXT episode really covers (tools/stickmoney/why/NEXT.json), e.g. tomorrow(u,['NECK','CRACKING'])
+function tomorrow(u,L2){bg();glow(540,820,900,.16);at(540,560,0,E(0,.2,u),()=>{rr(-330,-75,660,150,75,W,K,8);txt('TOMORROW',0,6,74,K)});
+ L2.forEach((s,i)=>at(540,800+i*170,0,E(.12+i*.12,.34+i*.12,u),()=>fit(s,0,0,150,940,i==L2.length-1?G:W)))}
